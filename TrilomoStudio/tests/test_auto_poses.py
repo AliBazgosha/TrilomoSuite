@@ -69,6 +69,20 @@ class AutoPoseTest(unittest.TestCase):
             self.assertGreater(box[3], box[2], 'a pose box is taller than wide')
         self.assertLess(boxes[0][0], boxes[1][0], 'left to right')
 
+    def test_a_jpg_sheet_on_a_plain_backdrop_in_rows(self):
+        """a real sheet is a JPG on white, drawn in rows: every row is separated and the views follow the sheet order"""
+        image = np.full((900, 900, 3), 222, np.uint8)
+        for top in (30, 330, 630):
+            for left in (30, 200, 370, 540, 710):
+                image[top:top + 250, left:left + 120] = (70, 100, 170)
+                image[top:top + 60, left + 40:left + 80] = (230, 190, 160)
+        boxes = live._pose_boxes_local(Image.fromarray(image))
+        self.assertGreaterEqual(len(boxes), 10, 'all three rows are found (%d)' % len(boxes))
+        views = live._row_views(boxes)
+        self.assertEqual([view for view, _ in views], ['front', '3q_left', '3q_right', 'profile_left', 'back'])
+        for _, box in views:
+            self.assertGreater(box[2], 0.05, 'a row of another row never squeezes this box (%s)' % (box,))
+
     def test_boxes_outside_the_sheet_or_too_flat_are_dropped(self):
         cast = {'lead': {}}
         rows = live._clean_boxes([
