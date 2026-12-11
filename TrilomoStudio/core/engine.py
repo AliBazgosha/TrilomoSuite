@@ -54,6 +54,13 @@ STYLE_MASCOT_OLD = 'Each video has its own protagonist (an animal or a historica
 STYLE_MASCOT_NEW = "Each video has its own protagonist (an animal or a historical person type); the protagonist of the IMAGES is never the channel mascot. (The mascot is a separate 2D overlay added in the edit, so image and video prompts never draw or name it. This is a picture rule only: the short mascot cameos in the SCRIPT are a required part of every Short.)"
 STYLE_V11 = STYLE_V153.replace("where the protagonist's head and face stay PHOTOREALISTIC (real skin/fur, real nose/snout/beak, real ears, real head shape - never cartoonized) and ONLY the EYES, EYEBROWS and MOUTH are flat 2D cartoon stickers: large white oval eyes with thick black outlines, small solid black pupils, simple thick black brows, a minimal single-line mouth; no shading or 3D on those three parts, as if pasted on the real face.", 'where the protagonist has a FLAT 2D CARTOON FACE: large white oval eyes with thick black outlines, small solid black pupils, simple thick black brows, a minimal single-line mouth; no shading or 3D on the face parts, sticker-like, as if pasted on the realistic head.')  # v11.1: old default, migrated automatically
 
+# 1.7: the on-camera narrator has ONE fixed design, written down once, so every episode's character sheet
+# describes the same Lumo instead of the storyboard model inventing a new mascot each time.
+LUMO_LOOK_DEFAULT = ('Lumo, the channel narrator: a short, stocky creature with a big round head, a soft matte felt-like body '
+                     'and simple four-fingered hands; he wears a plain hooded top in the channel palette (mango #F2A33A, lagoon '
+                     'teal #1F7A8C, coral #FF3B30) with no logo and no text; his face is PLAIN in every image - the flat 2D cartoon '
+                     'eyes, brows and mouth are the animated face kit added later; identical silhouette, colours and clothes in every episode.')
+
 DEFAULT_CFG = {
     "library_folders": [os.path.join(HOME, "library")],
     "mine_folders": ["in_house"],            # v11.3: these sub-folders = 🎨 my creations (Flow robot images go to in_house/flow); everything else = 🎭 memes
@@ -84,6 +91,10 @@ DEFAULT_CFG = {
     "evidence_hints": True,               # v7: title scores + saturation + suggestion box (off = exactly v6)
     "ai_rpm": 10,
     "gemini_extra": [],
+    # 1.7: Lumo is the narrator who stands in front of the camera (like the reference channels) instead of a separate
+    # 2D overlay composited in the edit. False = the old overlay pipeline, unchanged.
+    "narrator_on_camera": True,
+    "lumo_look": LUMO_LOOK_DEFAULT,          # 1.7: fixed design of the on-camera narrator (editable in Settings)
     "subs": 0,                               # current subscribers (drives Lumo story milestones)
     "story_phase": "P0",
     "phase_since": 0,                      # backup Gemini keys from other Google accounts, used in order
@@ -261,6 +272,7 @@ CATS_BY = {c['id']: c for c in CH.CATS}
 WEB = Web(CFG, DATA, FFMPEG, NOWIN)
 import flowbot as FLOWB
 import lumoguard as LG
+LG.set_on_camera(CFG.get('narrator_on_camera', True))   # 1.7: Lumo is the narrator on camera - the guard must not scrub him
 import episode as EP
 import ytdl as YTDL
 import vstudio as VS
@@ -2498,7 +2510,9 @@ def batch_run(opts):
                     step('sb', '🎬 استوری‌بورد…')
                     txt = re.sub(r'(?m)^\s*LUMO\s*:\s*', 'LUMO: ', w.get('script', ''))
                     sb = WEB.storyboard(txt, CFG.get('style_guide') or STYLE_DEFAULT,
-                                        {'tier': 'fast', **gpk, 'format': w.get('fmt') or 'short'})
+                                        {'tier': 'fast', **gpk, 'format': w.get('fmt') or 'short',
+                                         'narrator_on_camera': bool(CFG.get('narrator_on_camera', True)),
+                                         'lumo_look': CFG.get('lumo_look') or LUMO_LOOK_DEFAULT})
                     sid = save_script('storyboard', sb.get('title_fa') or it['title'][:60], txt, {'tier': 'fast', 'src_id': wid, 'batch': True}, sb)
                     it['sb_id'] = sid; _bsave()
                 if opts.get('flow'):
@@ -3126,7 +3140,9 @@ class H(BaseHTTPRequestHandler):
                                         'style_guide': CFG.get('style_guide') or STYLE_DEFAULT, 'style_default': STYLE_DEFAULT,
                                         'ai_autotag': bool(CFG.get('ai_autotag')), 'evidence_hints': CFG.get('evidence_hints', True), 'nim_fallback': CFG.get('nim_fallback', True), 'ai_rpm': CFG.get('ai_rpm', 10),
                                         'gemini_extra': ['•' * 8 + x[-4:] for x in CFG.get('gemini_extra') or []],
-                                        'library_folders': CFG.get('library_folders') or []})
+                                       'library_folders': CFG.get('library_folders') or [],
+                                       'narrator_on_camera': bool(CFG.get('narrator_on_camera', True)),
+                                       'lumo_look': CFG.get('lumo_look') or LUMO_LOOK_DEFAULT})
             if u.path == '/api/bookmarks':
                 c = db(); rows = c.execute('SELECT rid,data,note,created FROM bookmarks ORDER BY created DESC').fetchall(); c.close()
                 return self._send(200, [{**json.loads(r['data']), 'bm_note': r['note'], 'bm_created': r['created']} for r in rows])
@@ -3529,6 +3545,11 @@ class H(BaseHTTPRequestHandler):
                         pass
                 if 'proxy' in j:
                     CFG['proxy'] = str(j['proxy'] or '').strip(); WEB.apply_proxy()
+                if 'narrator_on_camera' in j:      # 1.7: Lumo stands in front of the camera as the narrator
+                    CFG['narrator_on_camera'] = bool(j['narrator_on_camera'])
+                    LG.set_on_camera(CFG['narrator_on_camera'])
+                if 'lumo_look' in j:               # 1.7: the narrator's fixed design - one source of truth for every episode
+                    CFG['lumo_look'] = (str(j['lumo_look'] or '').strip() or LUMO_LOOK_DEFAULT)[:1200]
                 if 'library_folders' in j:
                     try:
                         folders = [str(p).strip() for p in (j['library_folders'] or []) if str(p).strip()]
@@ -3906,6 +3927,8 @@ class H(BaseHTTPRequestHandler):
                         res['total_s'] = round(t, 1); res['lib_hits'] = len(used)
                     elif kind == 'storyboard':
                         opts = {'format': 'short', **opts}
+                        opts.setdefault('narrator_on_camera', bool(CFG.get('narrator_on_camera', True)))
+                        opts.setdefault('lumo_look', CFG.get('lumo_look') or LUMO_LOOK_DEFAULT)
                         res = WEB.storyboard(txt, style, opts)
                     elif kind == 'review':
                         res = WEB.script_review(txt, RULES_7, style, len(words), round(len(words) / 2.6), opts, SK.prompt_pack(story_state()))

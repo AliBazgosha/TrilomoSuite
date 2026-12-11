@@ -1340,9 +1340,10 @@ Use only ids from that beat's list. visual may be [] when nothing fits well (fit
         low, target, high = shorts_direction.bounds(seconds)
         rhythm = (f'Estimated duration {seconds:.1f}s. Return exactly {target} shots (minimum {low}, HARD MAXIMUM {high}). '
                   'A Short is edited from a few strong pictures, not a cut every two seconds: hold each shot about 5-6 seconds. '
-                  'This is a simple, deadpan, mostly locked-off channel look, NOT a cinematic trailer. Keep the camera still or almost '
-                  'still and keep one clean composition per shot: no dutch angles, no whip pans, no drifts, no lens zooms, no rack focus, '
-                  'no lens flares and no dramatic hero angles unless the line truly needs one. Never repeat a framing back to back, '
+                  'This is the reference-channel look: flat, deadpan, one clean composition per shot - NOT a cinematic trailer. Camera work '
+                  'stays small and physical and you pick exactly ONE per shot: a slow push-in, a snap punch-in on the reveal word, a slight '
+                  'parallax between the layered planes, or a locked-off frame. No dutch angles, no whip pans, no drifting handheld, no rack '
+                  'focus, no lens flares and no hero angles unless the line truly needs one. Never repeat a framing back to back, '
                   'never use more than one ECU in the whole video, and keep the same screen direction inside one place. '
                   'Split long clauses without repeating or omitting dialogue. Show the action and the reaction inside the same held '
                   'picture instead of adding another cut. Reuse approved sheet poses and describe shifts of weight, silhouette, '
@@ -1353,21 +1354,42 @@ Use only ids from that beat's list. visual may be [] when nothing fits well (fit
             DIR_RULES = _D.PROMPT_RULES
         except Exception:
             DIR_RULES = ''
+        on_camera = bool(opts.get('narrator_on_camera', self.cfg.get('narrator_on_camera', True)))
+        LG.set_on_camera(on_camera)                      # 1.7: the guard must not scrub the narrator out of his own pictures
+        lumo_rule = ('NARRATOR ON CAMERA (hard, overrides the style guide and everything else): Lumo - the channel\'s own cartoon narrator - '
+                     'IS the protagonist and speaks every line. He stands in the picture like the narrator of the reference channels: visible in most '
+                     'shots, in front of the camera, reacting, pointing, holding props, walking into and out of frame. He is drawn by the image engine '
+                     'like any other character (his own character sheet, exactly the same design in every shot) - he is NEVER a separate overlay that '
+                     'is composited in the edit. Therefore: (0) the style guide\'s line that the protagonist of the images is never the mascot is '
+                     'void here - while he is on camera Lumo IS the protagonist; (1) every shot that carries a spoken line shows Lumo, or his point of view when the line '
+                     'describes what he is looking at; (2) his silhouette, colours, clothes and props stay identical to his sheet in every shot; '
+                     '(3) a line marked "LUMO:" is still his own line - keep its words exactly, just write them without the label; '
+                     '(4) his face stays PLAIN in every picture: the eyes, brows and mouth are animated layers added later, so put the acting in '
+                     'face_expression and emotion and show it in the body pose (no drawn cartoon eyes, no sticker mouth); '
+                     '(5) a line starting with "HAND:" is a silent stage direction - never a shot, never part of a "line", never in an image prompt.'
+                     if on_camera else
+                     'LUMO RULE (hard, overrides the style guide and everything else): lines that start with "LUMO:" are spoken by Lumo, the channel\'s '
+                     '2D cartoon mascot. Lumo is NOT generated in Flow or Gemini - he is a separate animated overlay that the editor composites on top of the '
+                     'finished picture later. Therefore: (1) never draw, describe, name or hint at Lumo, a mascot or any cartoon creature standing in for him '
+                     'in ANY image_prompt, video_prompt, character sheet or environment plate; (2) do NOT make a shot for a LUMO line - append its words to the '
+                     '"line" of the previous narrator shot (or of the next one when Lumo speaks first), so that picture simply holds while Lumo talks over it, '
+                     'and keep that shot\'s image about the narrator\'s beat only (leave calm, uncluttered space in a lower corner for the overlay); '
+                     '(3) the protagonist is never Lumo or a mascot, and nobody in a shot looks at or reacts to an invisible mascot; '
+                     '(4) write "line" without the "LUMO:" / "NARRATOR:" labels; '
+                     '(5) a line starting with "HAND:" is a silent stage direction (the Narrator\'s real hand that deals with Lumo, added in the edit): never a '
+                     'shot, never part of any "line", never in an image or video prompt - just skip it.')
+        cast_rule = ('Lumo is the lead actor: give him the id "lead" in the cast of every shot where he is visible and let the other actors '
+                     'react to him.' if on_camera else 'Never include Lumo in the cast.')
+        look = str(opts.get('lumo_look') or self.cfg.get('lumo_look') or '').strip()
+        look_rule = ('LUMO LOOK (fixed - identical in every episode; put it into his sheet_prompt word for word and never redesign him): '
+                     + look[:1200] if (on_camera and look) else '')
         p = f"""You are the director + prompt engineer of a faceless YouTube Shorts channel that generates every shot in GOOGLE FLOW
 (Nano Banana 2.1 for start frames, Veo 3.1 Lite 8s clips with native sound, Omni Flash up to 15s).
 Channel style guide (follow strictly): <<<{style}>>>
 Turn this voice-over script into a shot-by-shot storyboard. {rhythm}
-Keep ONE consistent protagonist across all shots unless the script needs others.
-LUMO RULE (hard, overrides the style guide and everything else): lines that start with "LUMO:" are spoken by Lumo, the channel's
-2D cartoon mascot. Lumo is NOT generated in Flow or Gemini - he is a separate animated overlay that the editor composites on top of the
-finished picture later. Therefore: (1) never draw, describe, name or hint at Lumo, a mascot or any cartoon creature standing in for him
-in ANY image_prompt, video_prompt, character sheet or environment plate; (2) do NOT make a shot for a LUMO line - append its words to the
-"line" of the previous narrator shot (or of the next one when Lumo speaks first), so that picture simply holds while Lumo talks over it,
-and keep that shot's image about the narrator's beat only (leave calm, uncluttered space in a lower corner for the overlay);
-(3) the protagonist is never Lumo or a mascot, and nobody in a shot looks at or reacts to an invisible mascot;
-(4) write "line" without the "LUMO:" / "NARRATOR:" labels;
-(5) a line starting with "HAND:" is a silent stage direction (the Narrator's real hand that deals with Lumo, added in the edit): never a
-shot, never part of any "line", never in an image or video prompt - just skip it.
+{'The protagonist is Lumo himself: the "characters" list starts with him as "lead" (his sheet_prompt describes his cartoon design, materials and clothes) and the character sheet is HIS sheet.' if on_camera else 'Keep ONE consistent protagonist across all shots unless the script needs others.'}
+{lumo_rule}
+{look_rule}
 Group the shots into 1-4 recurring LOCATIONS ("environments"). The character sheet and each environment plate are generated first and then
 attached to every shot as reference images, so each shot's image_prompt must describe the action/camera/expression and say
 "same character as the reference sheet, same location as the reference plate" instead of re-inventing them.
@@ -1411,7 +1433,7 @@ Return ONLY JSON: {{
 Direct each scene before any image or layer is generated: use the same camera, lens, key light and scale for the plate and cutouts. Plan three registered planes in every shot: distinct foreground silhouettes, readable midground shapes extending beneath the foreground, and a continuous background behind both. Keep those depths legible even in close shots. State how foreground order changes during the shot. A stationary supporting actor may remain in the scene only if required.
 Return pose_variants: [] unless explicitly requested. New image variants requested: {bool(opts.get('extra_poses'))}.
 Set shot lengths by the beat: enter the hook fast, escalate on new information or a physical change, and leave time to read the reaction and payoff. Change framing to reveal information, show an action or catch a reaction; avoid alternating wide and close shots mechanically. Reuse the same location and preserve screen direction between cuts.
-Cast 1–3 independently animated leads only when the story needs them. Keep stable distinct IDs, list only visible leads in each shot (or actors: []), and give each their own action, expression, view and direction. Never include Lumo in the cast. Blocking times are fractions of the shot, x is screen center of the actor and y is foot/bottom contact, depth 0 is far and 1 is nearest. Only set speaks for the on-screen owner of the actual spoken line; never lip-sync narration on other actors. Give non-speaking actors intentional reactions.
+    Cast 1–3 independently animated leads only when the story needs them. Keep stable distinct IDs, list only visible leads in each shot (or actors: []), and give each their own action, expression, view and direction. {cast_rule} Blocking times are fractions of the shot, x is screen center of the actor and y is foot/bottom contact, depth 0 is far and 1 is nearest. Only set speaks for the on-screen owner of the actual spoken line; never lip-sync narration on other actors. Give non-speaking actors intentional reactions.
 key_shot = true ONLY for the 2-4 shots that carry the video (the hook, the biggest reveal / payoff, the last shot); their places get a short animated background loop. Most shots are cut-outs animated in After Effects (hands, limbs, face parts), not videos."""
         result = LG.clean_storyboard(self.gemini([{'text': p}], temperature=0.6, models=self._q(opts)), script)
         if paced:

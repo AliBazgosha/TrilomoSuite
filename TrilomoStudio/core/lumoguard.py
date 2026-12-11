@@ -14,6 +14,17 @@ Pure python, no dependencies; the original shots are kept in res['_pre_lumo_guar
 import re
 
 VERSION = 2          # 1.5.4: old storyboards are checked again once (separate layers + a plain face)
+
+# 1.7: Lumo is no longer a separate overlay - he IS the narrator and stands in front of the camera, so the guard stops
+# removing him from the storyboard / prompts. The plain-face rule stays (his eyes / brows / mouth are animated layers).
+ON_CAMERA = False
+
+
+def set_on_camera(value):
+    """True = Lumo is the on-camera narrator (do not scrub him out of the pictures)"""
+    global ON_CAMERA
+    ON_CAMERA = bool(value)
+    return ON_CAMERA
 # 1.5.4: the cartoon eyes / brows / mouth are NEVER drawn by an image engine: they are animated layers (facekit) added in the
 # animation. Every picture of the protagonist (sheet, character alone, old combined shots) asks for a PLAIN face instead.
 PLAIN_MARK = 'PLAIN face'
@@ -103,6 +114,8 @@ def has_lumo(text):
 def scrub(text):
     """drop every phrase / clause that names Lumo or a mascot; the rest of the prompt stays word for word"""
     t = text or ''
+    if ON_CAMERA:                                        # 1.7: he is the narrator on camera, his name belongs in the prompt
+        return t
     if not MASCOT.search(t):
         return t
     t = _PHRASE.sub('', t)
@@ -169,6 +182,8 @@ def _cov(shot_t, line_t):
 
 
 def _is_lumo_shot(x, lumo, narr):
+    if ON_CAMERA:                                        # 1.7: a Lumo line is simply his line, shown on camera
+        return False
     if str(x.get('speaker') or '').lower() == 'lumo' or x.get('lumo_slot') or x.get('lumo'):
         return True
     line = str(x.get('line') or '')
@@ -345,6 +360,8 @@ def direct_storyboard(res):
 
 def skip_shot(x):
     """a shot that must never reach an image engine (defensive: a guarded storyboard has none)"""
+    if ON_CAMERA:
+        return False
     return isinstance(x, dict) and (str(x.get('speaker') or '').lower() == 'lumo' or bool(x.get('lumo_slot'))
                                     or bool(LUMO_PREFIX.match(str(x.get('line') or ''))))
 
@@ -353,7 +370,7 @@ def safe_prompts(items):
     """last gate before Flow / the Gemini app: [{'prompt', ...}] -> scrubbed, Lumo-only items dropped"""
     out = []
     for p in items or []:
-        if not isinstance(p, dict) or p.get('lumo') or p.get('lumo_slot'):
+        if not isinstance(p, dict) or (not ON_CAMERA and (p.get('lumo') or p.get('lumo_slot'))):
             continue
         t = str(p.get('prompt') or '')
         if MASCOT.search(t):
