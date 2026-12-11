@@ -50,6 +50,7 @@ function lvDraw() {
     <span class="pill ${total && nReady === total ? 'ok' : total ? 'warn' : ''}">${fa(nReady)} از ${fa(total)} شات آماده‌اند</span>
     <span class="pill">${fa(nFace)} چهره‌ی ریگ‌شده</span><span class="pill">${fa(nLoop)} پس‌زمینه‌ی زنده</span>
     <span class="grow"></span>
+    <button class="btn sm" data-lv="facepass" ${nFace ? '' : 'disabled'} title="همه‌ی شات‌ها یکی‌یکی: چشم، ابرو و دهان با کیبورد">🎭 پاس چهره</button>
     ${j && j.running ? `<button class="btn sm" disabled><span class="spinner sm"></span> در حال ساخت…</button>` :
       `<button class="btn sm pri" data-lv="build">${ic('spark')} ساخت لایه‌ها</button><button class="btn sm ghost" data-lv="force" title="همه از نو (فایل‌های قبلی بازنویسی می‌شوند)">${ic('refresh')} همه از نو</button>`}
   </div>`;
@@ -151,6 +152,7 @@ document.addEventListener('click', async ev => {
   if (a === 'sheet') return lvSheetOpen();
   if (a === 'pup') return pupOpen(b.dataset.k);
   if (a === 'zones') return zeOpen(b.dataset.k);
+  if (a === 'facepass') return lvFacePass(b.dataset.k || '');
   if (['build', 'force', 'redo', 'one'].includes(a)) {
     const r = await api('/api/live/do', { act: 'build', id: LV.pid, force: a === 'force' || a === 'redo', keys: b.dataset.k ? [b.dataset.k] : [] });
     if (!r.ok) toast(r.err === 'busy' ? 'یک کار دیگر روی این پروژه در حال اجراست' : '⚠️ ' + (r.err || 'خطا'), 4000);
@@ -225,6 +227,109 @@ document.addEventListener('click', event => {
   dialog.onclose = () => { dialog.remove(); LV.sig = ''; lvLoad(); };
   document.body.append(dialog); dialog.showModal(); preview();
 });
+
+/* 1.7: «پاس چهره» - one pass over EVERY rigged face of the episode, keyboard first.
+   The AI draws a plain face; the eyes, brows and mouth are stickers we place by hand. This walks shot by shot so the
+   whole episode is done in a couple of minutes: arrows nudge, [ ] resize, 1..9 pick a state, C copies the previous
+   shot's placement, H hides a part, Space saves and jumps to the next face. */
+const FPK = { names: { eye_L: 'چشم چپ تصویر', eye_R: 'چشم راست تصویر', brow_L: 'ابروی چپ تصویر', brow_R: 'ابروی راست تصویر', mouth: 'دهان' } };
+function lvFaceItems() {
+  const out = [];
+  for (const shot of LV.st?.shots || [])
+    for (const editor of shot.face_editors || []) out.push({ key: shot.key, actor: editor.actor, view: editor.view, pose: editor.pose, eyes: editor.eyes, brows: editor.brows, slots: editor.slots });
+  return out;
+}
+function lvFacePass(startKey) {
+  const items = lvFaceItems();
+  if (!items.length) return toast('هنوز چهره‌ی ریگ‌شده‌ای نیست؛ اول «ساخت لایه‌ها» را بزن.');
+  const cache = new Map();
+  const castName = id => LV.st?.characters?.find(c => c.id === id)?.name || id || 'شخصیت';
+  let i = Math.max(0, items.findIndex(it => it.key === startKey));
+  const copy = slots => Object.fromEntries(Object.entries(slots || {}).map(([k, v]) => [k, { state: v.state || '', dx: +v.dx || 0, dy: +v.dy || 0, scale: v.scale ?? 1, hidden: !!v.hidden }]));
+  let slots = copy(items[i].slots), active = Object.keys(slots)[0] || '';
+  const dialog = document.createElement('dialog');
+  dialog.className = 'card';
+  dialog.style.cssText = 'width:min(96vw,940px);max-height:94vh;overflow:auto';
+  dialog.innerHTML = `<h3 data-fp-title></h3>
+    <p class="faint">چشم‌ها، ابروها و دهان قطعه‌های دستی‌اند. با <b>کلیک روی هر قطعه</b> انتخابش کن، بعد با <b>← →</b> افقی، <b>↑ ↓</b> عمودی (Shift = گام بزرگ)، <b>[ ]</b> اندازه، <b>1..9</b> حالت، <b>H</b> پنهان، <b>C</b> کپی از شات قبل، <b>Space</b> ذخیره و قطعه‌ی بعد.</p>
+    <div class="row" style="align-items:start;gap:16px">
+      <div style="flex:0 0 42%"><img data-fp-img alt="پیش‌نمایش شات" style="width:100%;border-radius:10px"><div class="row" style="margin-top:8px">
+        <button class="btn sm ghost" data-fp-prev>◀ قبلی</button><button class="btn sm ghost" data-fp-next>بعدی ▶</button>
+        <button class="btn sm ghost" data-fp-copy title="جای قطعه‌های شات قبلی را روی این شات بگذار">کپی از قبلی</button></div>
+        <p class="faint" data-fp-help style="margin-top:8px"></p></div>
+      <div style="flex:1 1 auto" data-fp-slots></div>
+    </div>
+    <div class="row" style="margin-top:10px"><button class="btn sm pri" data-fp-save>💾 ذخیره</button><button class="btn sm" data-fp-close>بستن</button><span class="grow"></span><span class="faint" data-fp-pos></span></div>`;
+  const q = sel => dialog.querySelector(sel);
+  const preview = () => { q('[data-fp-img]').src = `/api/live/frame?id=${encodeURIComponent(LV.pid)}&key=${encodeURIComponent(items[i].key)}&w=520&_=${Date.now()}`; };
+  const draw = () => {
+    const it = items[i];
+    q('[data-fp-title]').textContent = `پاس چهره · ${/^shot_\d+$/.test(it.key) ? 'شات ' + fa(+it.key.slice(5)) : it.key} · ${castName(it.actor)}`;
+    q('[data-fp-pos]').textContent = `${fa(i + 1)} از ${fa(items.length)}`;
+    q('[data-fp-help]').textContent = `${LV_VIEWS[it.view] || it.view} · قطعه‌ی فعال: ${FPK.names[active] || '—'}`;
+    q('[data-fp-slots]').innerHTML = Object.entries(slots).map(([name, v]) => {
+      const states = name.startsWith('eye_') ? it.eyes : name.startsWith('brow_') ? it.brows : [];
+      return `<fieldset data-fp-slot="${name}" class="${name === active ? 'fp-on' : ''}" style="cursor:pointer;margin:0 0 8px">
+        <legend>${esc(FPK.names[name] || name)}</legend><div class="row">
+        ${states.length ? `<label>حالت <select data-fp-state>${states.map(s => `<option value="${esc(s)}" ${s === v.state ? 'selected' : ''}>${esc(s)}</option>`).join('')}</select></label>` : '<span class="faint">دهان با لب‌خوانی همان شات حرکت می‌کند</span>'}
+        <span class="faint ltr">${(+v.dx).toFixed(2)} / ${(+v.dy).toFixed(2)} · ${(+v.scale).toFixed(2)}${v.hidden ? ' · پنهان' : ''}</span></div></fieldset>`;
+    }).join('');
+  };
+  const go = delta => {
+    cache.set(i, copy(slots));
+    i = (i + delta + items.length) % items.length;
+    slots = cache.get(i) || copy(items[i].slots);
+    active = Object.keys(slots)[0] || '';
+    draw(); preview();
+  };
+  const save = async () => {
+    const it = items[i];
+    const r = await api('/api/live/do', { act: 'sheet_face', id: LV.pid, key: it.key, actor: it.actor, pose: it.pose, slots }).catch(() => null);
+    if (!r?.ok) { toast(r?.msg || 'ذخیره نشد'); return false; }
+    cache.delete(i); toast('ذخیره شد'); preview(); return true;
+  };
+  const nudge = (dx, dy) => { const v = slots[active]; if (!v) return; v.dx = Math.max(-3, Math.min(3, +(v.dx + dx).toFixed(2))); v.dy = Math.max(-3, Math.min(3, +(v.dy + dy).toFixed(2))); draw(); };
+  dialog.addEventListener('click', e => {
+    const box = e.target.closest('[data-fp-slot]');
+    if (!box) return;
+    active = box.dataset.fpSlot;
+    if (!e.target.closest('select')) draw();
+  });
+  dialog.addEventListener('change', e => {
+    const box = e.target.closest('[data-fp-slot]');
+    if (box && e.target.matches('[data-fp-state]')) { slots[box.dataset.fpSlot].state = e.target.value; }
+  });
+  dialog.addEventListener('keydown', async e => {
+    if (e.target.matches('select,input')) return;
+    const big = e.shiftKey ? 0.1 : 0.02, k = e.key;
+    if (k === 'ArrowLeft') { nudge(-big, 0); e.preventDefault(); }
+    else if (k === 'ArrowRight') { nudge(big, 0); e.preventDefault(); }
+    else if (k === 'ArrowUp') { nudge(0, -big); e.preventDefault(); }
+    else if (k === 'ArrowDown') { nudge(0, big); e.preventDefault(); }
+    else if (k === '[') { const v = slots[active]; if (v) { v.scale = Math.max(.25, +(v.scale - .05).toFixed(2)); draw(); } e.preventDefault(); }
+    else if (k === ']') { const v = slots[active]; if (v) { v.scale = Math.min(3, +(v.scale + .05).toFixed(2)); draw(); } e.preventDefault(); }
+    else if (k === 'h' || k === 'H') { const v = slots[active]; if (v) { v.hidden = !v.hidden; draw(); } e.preventDefault(); }
+    else if (k === 'c' || k === 'C') { q('[data-fp-copy]').click(); e.preventDefault(); }
+    else if (/^[1-9]$/.test(k)) {
+      const it = items[i], v = slots[active];
+      const list = active.startsWith('eye_') ? it.eyes : active.startsWith('brow_') ? it.brows : [];
+      if (v && list[+k - 1]) { v.state = list[+k - 1]; draw(); }
+      e.preventDefault();
+    }
+    else if (k === ' ') { e.preventDefault(); if (await save()) go(1); }
+  });
+  q('[data-fp-prev]').onclick = () => go(-1);
+  q('[data-fp-next]').onclick = () => go(1);
+  q('[data-fp-copy]').onclick = () => {
+    const prev = cache.get((i - 1 + items.length) % items.length) || copy(items[(i - 1 + items.length) % items.length].slots);
+    for (const name of Object.keys(slots)) if (prev[name]) slots[name] = { ...prev[name] };
+    draw(); toast('جای قطعه‌های شات قبلی آمد؛ ذخیره را بزن');
+  };
+  q('[data-fp-save]').onclick = save;
+  q('[data-fp-close]').onclick = () => dialog.close();
+  dialog.onclose = () => { dialog.remove(); LV.sig = ''; lvLoad(); };
+  document.body.append(dialog); dialog.showModal(); draw(); preview(); dialog.focus();
+}
 
 function lvSheetOpen() {
   const cast = LV.st.characters?.length ? LV.st.characters : [{id: 'lead', name: 'شخصیت اصلی'}];

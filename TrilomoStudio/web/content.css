@@ -349,3 +349,6 @@ body:not(.shelf-mine) #cx .mineonly{display:none!important}
 #cx .ov.ytbig{z-index:6;bottom:7px;right:7px;top:auto;left:auto;cursor:pointer;border:0;font-size:12px;padding:1px 8px;opacity:.9}
 #cx .ov.ytbig:hover{opacity:1;background:#c4302b}
 #ytbig.modal.open{display:flex}
+
+/* 1.7: the face pass dialog - the active part is outlined */
+fieldset.fp-on{border-color:var(--acc,#7bd88f)!important;box-shadow:0 0 0 2px rgba(123,216,143,.25)}
