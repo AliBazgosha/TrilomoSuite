@@ -6,6 +6,7 @@ import lumoguard as LG
 import auto
 import cut
 import websearch as WS
+import refprofile as RP
 
 
 def prompt_for(on_camera, **extra):
@@ -80,6 +81,32 @@ class OnCameraTest(unittest.TestCase):
             self.assertIn(move, p)
         self.assertNotIn("no lens zooms", p)                  # a small physical move is allowed now
         self.assertIn("no whip pans", p)                      # trailer moves still are not
+
+    def test_narrator_screen_time_is_a_setting(self):
+        p = prompt_for(True, narrator_presence=40)
+        self.assertIn("NARRATOR SCREEN TIME (hard)", p)
+        self.assertIn("about 40% of the shots", p)
+        self.assertNotIn("NARRATOR SCREEN TIME", prompt_for(False, narrator_presence=40))
+
+    def test_cut_profile_reaches_the_edit(self):
+        cut.X["cfg"] = lambda: {"cut_profile": "mack"}
+        self.assertEqual(cut.cut_profile(), "mack")
+        cut.X["cfg"] = lambda: {"cut_profile": "pinicore"}
+        self.assertEqual(cut.cut_profile(), "pinicore")
+        cut.X.pop("cfg", None)
+        self.assertEqual(cut.cut_profile(), "pinicore")
+        self.assertEqual(RP.split_seconds("pinicore"), 2.0)
+        self.assertEqual(RP.split_seconds("mack"), 4.5)
+
+    def test_reference_rhythm_check_matches_the_measured_channels(self):
+        ok, warn, text = RP.check("pinicore", 28, 52.4)       # the real Pinicore short
+        self.assertTrue(ok, text)
+        ok2, warn2, _ = RP.check("pinicore", 16, 52.4)        # our old slow edit: close, still short
+        self.assertFalse(ok2)
+        self.assertTrue(warn2)
+        ok3, _, _ = RP.check("mack", 9, 67.6)                 # the real Mack Space short
+        self.assertTrue(ok3)
+        self.assertFalse(RP.check("pinicore", 0, 0)[0])
 
 
 if __name__ == "__main__":

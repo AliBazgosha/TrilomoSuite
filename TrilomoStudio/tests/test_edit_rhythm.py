@@ -39,7 +39,17 @@ class EditRhythmTest(unittest.TestCase):
         self.assertGreaterEqual(len(board['shots']), 15)
         self.assertEqual(len({shot['src'] for shot in board['shots']}), 10,
                          'the extra cuts must reuse the storyboard pictures, not add new ones')
-        self.assertEqual(sorted({round(shot['end'] - shot['start'], 2) for shot in board['shots']}), [3.0])
+        # 1.7: the default profile is Pinicore (a cut roughly every 2 s), so a 6 s shot becomes 1.5 s pieces
+        self.assertEqual(sorted({round(shot['end'] - shot['start'], 2) for shot in board['shots']}), [1.5])
+
+    def test_the_mack_profile_holds_longer(self):
+        cut.X['cfg'] = lambda: {'cut_profile': 'mack'}
+        try:
+            board = edl()
+            cut.offline_direct(board, context(10, 6.0), {})
+            self.assertEqual(sorted({round(shot['end'] - shot['start'], 2) for shot in board['shots']}), [3.0])
+        finally:
+            cut.X.pop('cfg', None)
 
     def test_a_locked_shot_is_left_alone(self):
         board = edl(shots=1, seconds=9.0)
