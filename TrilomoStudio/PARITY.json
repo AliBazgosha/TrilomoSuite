@@ -1,0 +1,4084 @@
+{
+ "t": 1796986168,
+ "memevault_dir": "F:\\Projects\\Youtube\\TrilomoStudio\\core",
+ "mascot_dir": "F:\\Projects\\Youtube\\MascotStudio",
+ "total": 571,
+ "mapped": 571,
+ "missing": 0,
+ "groups": {
+  "هسته‌ی محتوا: pages": {
+   "n": 8,
+   "where": "native Trilomo page (credits)",
+   "missing": 0
+  },
+  "هسته‌ی محتوا: sidebar actions": {
+   "n": 4,
+   "where": "Trilomo tab / command (guideOpen)",
+   "missing": 0
+  },
+  "هسته‌ی محتوا: library filters (shelves, kinds, licences)": {
+   "n": 1,
+   "where": "inside the native library page",
+   "missing": 0
+  },
+  "هسته‌ی محتوا: buttons/controls (inside its pages)": {
+   "n": 1,
+   "where": "ported with the pages (web/content.js)",
+   "missing": 0
+  },
+  "هسته‌ی محتوا: API routes": {
+   "n": 122,
+   "where": "passed through unchanged (/cx/ -> core)",
+   "missing": 0
+  },
+  "لومو: studio tabs": {
+   "n": 10,
+   "where": "Trilomo › Lumo (studio page)",
+   "missing": 0
+  },
+  "لومو: studio buttons and controls": {
+   "n": 67,
+   "where": "same control in the Lumo page",
+   "missing": 0
+  },
+  "لومو: studio API and director actions": {
+   "n": 29,
+   "where": "served by the Lumo studio inside Trilomo",
+   "missing": 0
+  },
+  "لومو: After Effects panel functions": {
+   "n": 264,
+   "where": "panel \"Trilomo Lumo\"",
+   "missing": 0
+  },
+  "لومو: panel settings": {
+   "n": 9,
+   "where": "kept (old values are read once)",
+   "missing": 0
+  },
+  "لومو: panel buttons": {
+   "n": 1,
+   "where": "panel \"Trilomo Lumo\"",
+   "missing": 0
+  },
+  "لومو: render engine options": {
+   "n": 26,
+   "where": "lumo/lumo_app.py",
+   "missing": 0
+  },
+  "لومو: lip-sync engine modules": {
+   "n": 18,
+   "where": "lumo/mascot_lipsync",
+   "missing": 0
+  },
+  "لومو: inside Trilomo": {
+   "n": 7,
+   "where": "lumo_bridge.migrate -> TrilomoData/lumo",
+   "missing": 0
+  },
+  "VoiceStudio: API used": {
+   "n": 4,
+   "where": "Trilomo quick voice + episode render",
+   "missing": 0
+  }
+ },
+ "items": [
+  {
+   "group": "هسته‌ی محتوا: pages",
+   "name": "credits",
+   "where": "native Trilomo page (credits)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: pages",
+   "name": "dash",
+   "where": "native Trilomo page (dash)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: pages",
+   "name": "finder",
+   "where": "native Trilomo page (finder)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: pages",
+   "name": "library",
+   "where": "native Trilomo page (library)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: pages",
+   "name": "saved",
+   "where": "native Trilomo page (saved)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: pages",
+   "name": "script",
+   "where": "native Trilomo page (script)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: pages",
+   "name": "settings",
+   "where": "native Trilomo page (settings)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: pages",
+   "name": "studio",
+   "where": "native Trilomo page (studio)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: sidebar actions",
+   "name": "guideOpen",
+   "where": "Trilomo tab / command (guideOpen)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: sidebar actions",
+   "name": "openAiTag",
+   "where": "Trilomo tab / command (openAiTag)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: sidebar actions",
+   "name": "openDl",
+   "where": "Trilomo tab / command (openDl)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: sidebar actions",
+   "name": "rescan",
+   "where": "Trilomo tab / command (rescan)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: library filters (shelves, kinds, licences)",
+   "name": "shelfbar/kinds/lics",
+   "where": "inside the native library page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: buttons/controls (inside its pages)",
+   "name": "410 controls",
+   "where": "ported with the pages (web/content.js)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/ai/stop",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/ai/tag",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/batch",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/batch/start",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/batch/stop",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/bookmark",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/bookmarks",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/bulk",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/copy",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/copyright",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/credits",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/download",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/ep/build",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/ep/check",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/ep/file",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/ep/open",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/ep/state",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/ep/upload",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/ep/voice",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/chrome",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/continue",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/export",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/export_dirs",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/file",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/gem",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/manual",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/pick",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/qc",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/redo",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/reset_selectors",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/retry",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/reveal",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/start",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/state",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/stop",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/xray",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/flow/xray_file",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/gap/",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/gap/pick",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/gap/status",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/item",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/keys",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/mine/upload",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/models",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/packs",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/packs/install",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/packs/stop",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/predict/feed",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/prompt",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/prompts",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/prompts/delete",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/prompts/star",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/refs",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/refs/add",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/refs/del",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/refs/refresh",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/rescan",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/reveal",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/route/info",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/route/save",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/scene/masks",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/script/",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/scripts",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/scripts/delete",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/scripts/import",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/search",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/settings",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/settings/test",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/shutdown",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/similar",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/skill/md",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/skill/state",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/skill/zip",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/stats",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/stats/refresh",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/stats/seen",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/status",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/story",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/story/lore",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/story/lore/delete",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/story/made",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/story/propose",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/story/set",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/tags",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/titles/score",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/version",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/auto",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/check",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/choose",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/choose_many",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/delete",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/file",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/install",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/ref",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/script",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/settings",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/status",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/tpl",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vox/upload",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vs/export",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vs/render",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vs/settings",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vs/status",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/vs/stop",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/web/download",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/web/have",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/web/search",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/web/ytprev",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/write",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/write/cats",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/write/factjury",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/write/formats",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/write/improve",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/write/jury",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/write/rewrite",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/write/variants",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/write/version",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/write/vox",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/yt/cookies",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/yt/import",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/yt/login",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "هسته‌ی محتوا: API routes",
+   "name": "/api/ytdl",
+   "where": "passed through unchanged (/cx/ -> core)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio tabs",
+   "name": "ai",
+   "where": "Trilomo › Lumo (studio page)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio tabs",
+   "name": "face",
+   "where": "Trilomo › Lumo (studio page)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio tabs",
+   "name": "hand",
+   "where": "Trilomo › Lumo (studio page)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio tabs",
+   "name": "light",
+   "where": "Trilomo › Lumo (studio page)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio tabs",
+   "name": "moments",
+   "where": "Trilomo › Lumo (studio page)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio tabs",
+   "name": "moods",
+   "where": "Trilomo › Lumo (studio page)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio tabs",
+   "name": "mouth",
+   "where": "Trilomo › Lumo (studio page)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio tabs",
+   "name": "scene",
+   "where": "Trilomo › Lumo (studio page)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio tabs",
+   "name": "script",
+   "where": "Trilomo › Lumo (studio page)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio tabs",
+   "name": "set",
+   "where": "Trilomo › Lumo (studio page)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "bBuild",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "bHelp",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "bHist",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "bPal",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "bRedo",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "bStop",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "bUndo",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "bUpdate",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "bgMode",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "cAuto",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "help",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "helpClose",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "job",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "left",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "main",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "menu",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "nowBar",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "ovLight",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "ovMsg",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "ovPend",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "ovScene",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "ovTL",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "pAE",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "pM",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "pal",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "palHint",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "palIn",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "palList",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "panes",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "pendN",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "pop",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "qChip",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "side",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "snap",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "stAE",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "stMsg",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "stage",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "status",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tAE",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tDur",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tEnd",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tHome",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tLoop",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tNf",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tNk",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tPf",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tPk",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tPlay",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tRate",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tTime",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tVol",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tZoom",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tabs",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tl",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tlBar",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tlBox",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tlFit",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tlFollow",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tlTip",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tlWrap",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tlZin",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "tlZout",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "toasts",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "top",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "transport",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "ver",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio buttons and controls",
+   "name": "view",
+   "where": "same control in the Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/aeframe",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/ai",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/ai/",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/ai/command",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/audio",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/bg",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/bgprep",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/bye",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/cmd",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/consts.js",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/data",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/diag",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/file",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/pass",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/ping",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/scene/",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/scene/mask",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/script",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/state",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "/api/thumb",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "analyze",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "blur",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "command",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "cut",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "direct",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "key",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "mask",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "send",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: studio API and director actions",
+   "name": "test",
+   "where": "served by the Lumo studio inside Trilomo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "B",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "Cc",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "D",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "P",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "S",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ST_auto",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ST_compose",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ST_detectFace",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ST_detectHand",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ST_hasCodes",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ST_parse",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ST_parseTag",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ST_tagText",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ST_words",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "addEffect",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "addSpecialMarker",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "addText",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "allLightKeyTimes",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "applyLook",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "applyPreset",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "applyStyleLook",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "arFill",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "arIdx",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "arItem",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "arLabel",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "arLoad",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "arSave",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "arSource",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "arVoice",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "audioLayers",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "avatarImg",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "bakeLight",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "bindKind",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "bold",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brAlive",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brBeat",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brBg",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brBgLayer",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brDo",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brErr",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brFindL",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brKeyNames",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brKeysOf",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brMarkerAt",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brNeedsUpdate",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brNum",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brOk",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brRun",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brSeq",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brSlow",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brSrcKind",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brState",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brStep",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brTask",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brVal",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brVoiceMarkers",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "brWrite",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "buildRig",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "buildUI",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "c",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "catalog",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "changed",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "chosenVoice",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "cleanMaps",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "collectKeys",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ctl",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "curStyle",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "dataDirFor",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "dataPathFor",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "detectLight",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "diagMixer",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "doUpdate",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "dotMixer",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "dragEnd",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "dropKeys",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "eff",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ensureControls",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ensureEntrances",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ensureMatchFx",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ensureSpecials",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ensureWipeMatte",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "errText",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "esc",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "faceCol",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "facePickHere",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "fileAge",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "fill",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "fillBg",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "fillList",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "fillMy",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "findComp",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "findFolder",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "findMascot",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "findProp",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "findRec",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "finishPython",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "fitScroll",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "fixLightRig",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "flushLater",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "fmt",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "fx",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "fx1",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "g",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "geoNow",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "getS",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "grid",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "handPage",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "handles",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "has",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "header",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "healthLines",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "heardFiles",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "hit",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "holdKeyAt",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "idxOf",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "img",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "importBuild",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "importOrRefresh",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "isBaked",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "jobUI",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "jsonStr",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "jump",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "keyText",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "later",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "lbSel",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "levels",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "lightDef",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "lightMode",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "lightProps",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "linkMascot",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "lipReport",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "liveOk",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "lkEnd",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "lkVal",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "logMsg",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "lookAt",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "lookText",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "markPending",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "markersJSON",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "mascotLayerFor",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "mine",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "moveKeys",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "moveSel",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "moveTick",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "msDesk",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "msLog",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "myMoods",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "natH",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "newRow",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "nm",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "now",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "num",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "numKeys",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "ok",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "opts",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "orient",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "pad5",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "padEnd",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "padSnap",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "padValue",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "page",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "parseJSON",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "parseTime",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "pass",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "pathRow",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "pathVoice",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "pendingBadges",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "pick",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "place",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "pollJob",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "pollPython",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "presenceWindow",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "prop",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "propsOfCat",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "q",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "readFile",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "redrawEl",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "refresh",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "relayout",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "relinkRig",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "removeKeysAt",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "reportErr",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "resetLight",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "restoreSel",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "rigCurrent",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "rigKeys",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "rigOffGeo",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "rigReset",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "rigToggle",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "rollAssets",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "rowNames",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "runBuild",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "safeName",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "say",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "sc",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "scrollTo",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "scrubEnd",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "scrubTo",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "selIndex",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setHoldKey",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setKey",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setLive",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setLook",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setMark",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setP",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setS",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setScale",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setStrength",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setT",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setTime",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "setVis",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "shortName",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "show",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "showAt",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "sliderRow",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "solverOf",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "special",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "specialWindow",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "startBuild",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "startPython",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "startTimer",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "step",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "stopPython",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "stretchHere",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "stripRange",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "stripTime",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "styleFor",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "styleNow",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "swatch",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "syncFaceExtras",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "syncLive",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "syncPaths",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "syncPlace",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "syncRigBox",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "tab",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "tagged",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "tbtn",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "tc",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "thumbImg",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "tickAt",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "tickList",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "toolDir",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "tr",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "u",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "uiDir",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "uiKey",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "updateNow",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "updatePadLab",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "updateStart",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "vGet",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "vRead",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "vSet",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "vWrite",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "valAt",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "voiceForMascot",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "voiceKey",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "voiceKeyFile",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "voiceKeyUnsaved",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "watchTimer",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "wordAt",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "wrapAll",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "wrapHandler",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "writeAllowed",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: After Effects panel functions",
+   "name": "writeFile",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: panel settings",
+   "name": "autoUpd",
+   "where": "kept (old values are read once)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: panel settings",
+   "name": "lastData",
+   "where": "kept (old values are read once)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: panel settings",
+   "name": "look_",
+   "where": "kept (old values are read once)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: panel settings",
+   "name": "margin",
+   "where": "kept (old values are read once)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: panel settings",
+   "name": "moods",
+   "where": "kept (old values are read once)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: panel settings",
+   "name": "tool",
+   "where": "kept (old values are read once)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: panel settings",
+   "name": "toolFromTxt",
+   "where": "kept (old values are read once)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: panel settings",
+   "name": "workers",
+   "where": "kept (old values are read once)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: panel settings",
+   "name": "zoom",
+   "where": "kept (old values are read once)",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: panel buttons",
+   "name": "51 buttons (older: 51)",
+   "where": "panel \"Trilomo Lumo\"",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--ae",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--ae2",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--anim_fps",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--audio",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--blink_rate",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--emph_min",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--exaggeration",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--fps",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--hand_fps",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--lip_fps",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--lip_offset",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--lumo_spk",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--markers",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--no_auto_emph",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--no_png",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--no_preview",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--out",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--overrides",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--presence",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--script",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--size",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--style",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--timeline",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--transition",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--voices",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: render engine options",
+   "name": "--workers",
+   "where": "lumo/lumo_app.py",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "__init__.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "ae_pack.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "ae_parts.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "align.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "compose.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "passes.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "passlib.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "photo.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "pipeline.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "puppet.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "qc.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "render.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "scripttags.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "speakers.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "timeline.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "ui_catalog.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "views.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: lip-sync engine modules",
+   "name": "visemes.py",
+   "where": "lumo/mascot_lipsync",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: inside Trilomo",
+   "name": "data copied once (copy, never move)",
+   "where": "lumo_bridge.migrate -> TrilomoData/lumo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: inside Trilomo",
+   "name": "drawings + models (read in place or copied in)",
+   "where": "Settings › Lumo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: inside Trilomo",
+   "name": "install the After Effects panel",
+   "where": "Settings › Lumo + Install health",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: inside Trilomo",
+   "name": "panel \"Studio\" button opens Trilomo",
+   "where": "bridge/open_ui.json -> Lumo page",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: inside Trilomo",
+   "name": "Gemini key + model per task",
+   "where": "Settings › Models › director",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: inside Trilomo",
+   "name": "render Lumo for the edit",
+   "where": "Director › Lumo render",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "لومو: inside Trilomo",
+   "name": "paths for the panel",
+   "where": "lumo/paths.json",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "VoiceStudio: API used",
+   "name": "/health",
+   "where": "Trilomo quick voice + episode render",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "VoiceStudio: API used",
+   "name": "/v1/audio/voices",
+   "where": "Trilomo quick voice + episode render",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "VoiceStudio: API used",
+   "name": "/v1/models",
+   "where": "Trilomo quick voice + episode render",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "group": "VoiceStudio: API used",
+   "name": "/v1/audio/speech",
+   "where": "Trilomo quick voice + episode render",
+   "ok": true,
+   "note": ""
+  }
+ ]
+}

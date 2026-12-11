@@ -1,0 +1,14 @@
+MASCOT STUDIO - QUICK DEMO (no voice-over of your own needed)
+
+1. After Effects: File > New > New Project, then Composition > New Composition
+   1920x1080, 30 fps, duration 0:00:26:00
+2. Drag any video (gameplay / footage) into the comp as the background   (optional, the light follows it)
+3. File > Import > demo_voice.wav  ->  drag it into the comp (top layer)
+4. Window > MascotStudio.jsx
+     Script .txt   = demo_script.txt
+     Timeline .txt = demo_timeline.txt
+5. Click the demo_voice layer to select it, then press  "1. Build mascot"
+   A black window opens and works (a few minutes the first time). After Effects waits.
+6. Press Space (or RAM preview). Done.
+
+Optional: "Bake light (fast playback)" for smoother preview.

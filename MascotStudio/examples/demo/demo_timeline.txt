@@ -1,0 +1,21 @@
+# Mascot Studio demo timeline  (goes with demo_voice.wav + demo_script.txt)
+# time  key=value ...      time = mm:ss.cc  (1/100 s)
+00:00.00  face=normal hand=crossed
+00:00.10  face=excited hand=wave            # Hey there! Welcome back...
+00:02.50  face=kawaii hand=explain          # Today we have something
+00:03.90  face=excited hand=both_up         # really exciting
+00:05.40-00:06.80  fx=camfix                # Wait, what?   (special: face pressed to the camera)
+00:05.40  face=shocked hand=relaxed
+00:06.80  face=shocked hand=point_cam       # Did you just skip the intro?
+00:08.80  face=angry hand=facepalm          # Oh, come on!
+00:10.30  face=grumpy hand=crossed          # Okay, okay, I'm not mad.
+00:12.60  face=disappointed hand=relaxed    # I'm just a little disappointed.
+00:14.40  fx=wipe dir=left                  # (special: hand wipes the lens - scene change)
+00:14.70  face=thinking hand=chin           # Anyway,
+00:15.50  face=smug hand=point_side         # look at this.
+00:16.50  face=flattered hand=thumbs_up     # Pretty cool, right?
+00:17.70  face=eyeroll hand=shrug           # I know, I know.
+00:19.20  face=gigachad hand=crossed        # I'm a genius.
+00:20.30  face=normal hand=point_cam        # So, don't forget to subscribe,
+00:22.40  face=kawaii hand=explain          # and I will see you next time.
+00:23.90  face=excited hand=wave            # Bye!

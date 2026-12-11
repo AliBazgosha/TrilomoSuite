@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NANO BANANA PRO — Fine Art Intelligence Atelier</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400;1,600&family=Noto+Serif+Arabic:wght@300;400;500;700&family=Outfit:wght@200;300;400;500;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', '"Noto Serif Arabic"', 'serif'],
+            sans: ['"Outfit"', '"Noto Serif Arabic"', 'sans-serif'],
+            mono: ['Courier New', 'monospace']
+          },
+          colors: {
+            lux: {
+              bg: 'var(--bg-primary)', surf: 'var(--bg-secondary)', canvas: 'var(--canvas-bg)',
+              border: 'var(--border-subtle)', text: 'var(--text-primary)', muted: 'var(--text-secondary)',
+              red: 'var(--accent-red)', redHover: 'var(--accent-red-hover)', green: 'var(--accent-green)',
+              greenHover: 'var(--accent-green-hover)', gold: 'var(--accent-gold)', blue: 'var(--accent-blue)'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg-primary:#f7f5f0; --bg-secondary:#fcfbf9; --canvas-bg:#eae6dc; --border-subtle:#e6e2d8;
+      --text-primary:#2b2724; --text-secondary:#827b70; --accent-red:#9e4747; --accent-red-hover:#7a3535;
+      --accent-green:#546b59; --accent-green-hover:#405244; --accent-gold:#b28a44; --accent-blue:#566a8f;
+      --glass: rgba(252,251,249,.78);
+    }
+    [data-theme="dark"] {
+      --bg-primary:#171614; --bg-secondary:#1e1c1a; --canvas-bg:#11100e; --border-subtle:#2b2825;
+      --text-primary:#e8e4db; --text-secondary:#968f85; --accent-red:#c26767; --accent-red-hover:#d67a7a;
+      --accent-green:#6c8a73; --accent-green-hover:#81a389; --accent-gold:#d0aa63; --accent-blue:#8fa5d6;
+      --glass: rgba(30,28,26,.78);
+    }
+    *{box-sizing:border-box} body{background:var(--bg-primary);color:var(--text-primary);min-height:100vh;overflow-x:hidden;transition:background-color .7s cubic-bezier(.16,1,.3,1),color .7s cubic-bezier(.16,1,.3,1)}
+    #shutter{transition:transform .9s cubic-bezier(.77,0,.175,1)}
+    .editorial-panel{background:var(--bg-secondary);border:1px solid var(--border-subtle);position:relative;transition:all .5s ease;box-shadow:0 18px 70px rgba(0,0,0,.035)}
+    [data-theme="dark"] .editorial-panel{box-shadow:0 18px 80px rgba(0,0,0,.28)}
+    .editorial-panel::before{content:'';position:absolute;inset:4px;border:1px solid var(--border-subtle);pointer-events:none;opacity:.5}
+    .passepartout{background:var(--bg-secondary);padding:24px;border:1px solid var(--border-subtle);box-shadow:0 10px 40px rgba(0,0,0,.03);position:relative}.passepartout::after{content:'';position:absolute;inset:12px;border:1px solid var(--border-subtle);opacity:.35;pointer-events:none}
+    [data-theme="dark"] .passepartout{box-shadow:0 10px 40px rgba(0,0,0,.4)}
+    #canvas-wrapper{transition:aspect-ratio .6s cubic-bezier(.16,1,.3,1);background:var(--canvas-bg);box-shadow:inset 0 0 20px rgba(0,0,0,.05)} [data-theme="dark"] #canvas-wrapper{box-shadow:inset 0 0 20px rgba(0,0,0,.4)}
+    canvas{width:100%;height:100%;object-fit:contain;display:block;transition:filter .5s ease, transform .5s ease}
+    ::-webkit-scrollbar{width:4px;height:4px}::-webkit-scrollbar-track{background:var(--bg-primary)}::-webkit-scrollbar-thumb{background:var(--border-subtle);border-radius:8px}::-webkit-scrollbar-thumb:hover{background:var(--text-secondary)}
+    .pulse-ring{animation:pulse-ring 2.5s cubic-bezier(.16,1,.3,1) infinite}@keyframes pulse-ring{0%{transform:scale(.85);box-shadow:0 0 0 0 var(--border-subtle)}50%{box-shadow:0 0 0 25px transparent}100%{transform:scale(.85);box-shadow:0 0 0 0 transparent}}
+    .scan-line{width:100%;height:1px;background:var(--accent-red);position:absolute;top:0;left:0;animation:scan 4s ease-in-out infinite;z-index:10;display:none;box-shadow:0 0 15px var(--accent-red)}@keyframes scan{0%{top:0;opacity:0}10%{opacity:1}50%{top:100%}90%{opacity:1}100%{top:0;opacity:0}}
+    .dropzone{border:1px dashed var(--border-subtle);transition:all .4s ease}.dropzone.dragover{border-color:var(--accent-red);background:var(--bg-primary)}#ref-strip{border:1px solid var(--border-subtle);background:var(--bg-secondary);padding:8px;margin-top:-1px}#ref-strip .ref-head{display:flex;justify-content:space-between;align-items:center;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-secondary);margin-bottom:6px}#ref-strip .ref-edit{display:flex;gap:4px;align-items:center;cursor:pointer;letter-spacing:0;text-transform:none;font-weight:500}#ref-strip .ref-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:6px}#ref-strip .ref-item{position:relative;border:1px solid var(--border-subtle);background:var(--bg-primary)}#ref-strip .ref-item img{width:100%;aspect-ratio:1;object-fit:cover;display:block}#ref-strip .ref-item select{width:100%;font-size:9px;padding:2px;background:var(--bg-primary);color:var(--text-primary);border:0;border-top:1px solid var(--border-subtle)}#ref-strip .ref-n{position:absolute;top:2px;left:2px;background:var(--text-primary);color:var(--bg-primary);font-size:9px;font-weight:700;min-width:16px;height:16px;line-height:16px;text-align:center}#ref-strip .ref-x,#ref-strip .ref-up{position:absolute;top:2px;width:18px;height:18px;line-height:16px;font-size:13px;background:rgba(0,0,0,.55);color:#fff;border:0;cursor:pointer}#ref-strip .ref-x{right:2px}#ref-strip .ref-x:hover{background:var(--accent-red)}#ref-strip .ref-up{right:22px}#ref-strip .ref-add{border:1px dashed var(--border-subtle);background:transparent;color:var(--text-secondary);font-size:22px;min-height:68px;cursor:pointer}#ref-strip .ref-add:hover{border-color:var(--accent-red);color:var(--accent-red)}#ref-strip .ref-hint{font-size:9px;color:var(--text-secondary);margin-top:6px;line-height:1.7}button,select,input,textarea{transition:all .3s ease}input:focus,textarea:focus,select:focus{border-color:var(--accent-red)!important;outline:none}.atelier-tab{color:var(--text-secondary);border-bottom:1px solid transparent;transition:color .3s,border-color .3s}.atelier-tab.active{color:var(--text-primary);border-bottom:1px solid var(--accent-red)}.atelier-panel{opacity:0;transform:translateY(10px);transition:opacity .4s cubic-bezier(.16,1,.3,1),transform .4s cubic-bezier(.16,1,.3,1);display:none}.atelier-panel.active-panel{display:flex;opacity:1;transform:translateY(0)}
+    .bg-pattern{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}.bg-rect{position:absolute;border:1px solid var(--border-subtle);transition:all .7s ease}.custom-scrollbar::-webkit-scrollbar{height:4px;width:4px}.custom-scrollbar::-webkit-scrollbar-thumb:hover{background:var(--accent-red)}
+    .micro-btn{border:1px solid var(--border-subtle);background:var(--bg-secondary);color:var(--text-primary);padding:.65rem .75rem;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.13em;display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:42px}.micro-btn:hover{border-color:var(--accent-red);background:var(--text-primary);color:var(--bg-primary)}.micro-btn i{color:var(--accent-red)}.micro-btn:hover i{color:var(--bg-primary)}
+    .smart-card{background:linear-gradient(135deg,var(--bg-secondary),var(--bg-primary));border:1px solid var(--border-subtle);padding:14px;position:relative;overflow:hidden}.smart-card::after{content:'';position:absolute;top:-40%;right:-30%;width:90px;height:90px;border:1px solid var(--border-subtle);transform:rotate(35deg);opacity:.35}.chip{border:1px solid var(--border-subtle);padding:.35rem .55rem;font-size:8px;font-weight:800;text-transform:uppercase;letter-spacing:.14em;color:var(--text-secondary);cursor:pointer}.chip:hover,.chip.active{border-color:var(--accent-red);color:var(--accent-red)}
+    .glass{background:var(--glass);backdrop-filter:blur(14px)}.focus-mode header,.focus-mode aside,.focus-mode #history-section{opacity:.08}.focus-mode header:hover,.focus-mode aside:hover,.focus-mode #history-section:hover{opacity:1}.kbd{border:1px solid var(--border-subtle);padding:1px 5px;border-radius:4px;font-size:9px;color:var(--text-secondary)}
+    .before-after{cursor:ew-resize}.modal-open{overflow:hidden}.ltr{direction:ltr}.rtl{direction:rtl}.copyable{cursor:pointer}.copyable:hover{color:var(--accent-red)}
+  </style>
+<style id="tp-style">
+#tp-kind,#tp-engine,#tp-edits,#tp-batch{border:1px solid var(--border-subtle);background:var(--bg-secondary);padding:10px;margin-bottom:4px}
+.tp-lbl{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--text-primary);margin-bottom:8px}
+.tp-kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.tp-kind{display:flex;flex-direction:column;align-items:center;gap:4px;padding:7px 3px;border:1px solid var(--border-subtle);background:var(--bg-primary);color:var(--text-secondary);font-size:9.5px;font-weight:600;line-height:1.3;cursor:pointer;transition:all .2s}
+.tp-kind i{font-size:12px}.tp-kind:hover{color:var(--text-primary);border-color:var(--text-secondary)}
+.tp-kind.on{background:var(--accent-green);border-color:var(--accent-green);color:#fff}
+.tp-opts{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:8px;font-size:10px;color:var(--text-secondary);align-items:center}.tp-opts.col{flex-direction:column;align-items:stretch}
+.tp-opts label{display:flex;gap:6px;align-items:center;justify-content:space-between}
+.tp-opts select{background:var(--bg-primary);color:var(--text-primary);border:1px solid var(--border-subtle);font-size:10px;padding:3px 4px;max-width:170px}
+.tp-chk{justify-content:flex-start!important;cursor:pointer;line-height:1.6}.tp-chk input{accent-color:var(--accent-green)}
+.tp-hint{font-size:9.5px;color:var(--text-secondary);margin-top:7px;line-height:1.7}
+#tp-batch textarea{width:100%;background:var(--bg-primary);color:var(--text-primary);border:1px solid var(--border-subtle);padding:8px;font-size:11px;line-height:1.6;font-family:inherit;direction:auto}
+.tp-row{display:flex;gap:6px;margin-top:8px}
+.tp-btn{flex:1;padding:8px 6px;font-size:10px;font-weight:700;letter-spacing:.06em;border:1px solid var(--border-subtle);background:var(--bg-primary);color:var(--text-primary);cursor:pointer}
+.tp-btn.pri{background:var(--accent-green);border-color:var(--accent-green);color:#fff;flex:2}.tp-btn.ghost{color:var(--text-secondary)}.tp-btn:disabled{opacity:.35;pointer-events:none}
+#tp-tray{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:6px;margin-top:8px}
+.tp-card{border:1px solid var(--border-subtle);background:var(--bg-primary);font-size:9px;position:relative}
+.tp-card img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;cursor:pointer;background:repeating-conic-gradient(#ddd 0 25%,#fff 0 50%) 0 0/12px 12px}
+.tp-ph{aspect-ratio:9/16;display:flex;align-items:center;justify-content:center;color:var(--accent-red);font-size:18px}
+.tp-cl{padding:3px 4px;color:var(--text-secondary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tp-cl b{color:var(--text-primary)}
+.tp-err{padding:0 4px 3px;color:var(--accent-red);font-size:8px;line-height:1.3}
+.tp-cb{display:flex;border-top:1px solid var(--border-subtle)}.tp-cb button{flex:1;padding:3px 0;font-size:11px;color:var(--text-primary);background:transparent;border:0;cursor:pointer}.tp-cb button:hover{background:var(--text-primary);color:var(--bg-primary)}
+.tp-card.err{border-color:var(--accent-red)}
+.tp-spin{width:18px;height:18px;border:2px solid var(--border-subtle);border-top-color:var(--accent-green);border-radius:50%;animation:tpspin 1s linear infinite}@keyframes tpspin{to{transform:rotate(360deg)}}
+#tp-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.tp-act{display:flex;align-items:center;gap:6px;padding:7px 12px;font-size:10px;font-weight:700;border:1px solid var(--border-subtle);background:var(--bg-secondary);color:var(--text-primary);cursor:pointer}
+.tp-act:hover{background:var(--text-primary);color:var(--bg-primary)}.tp-act:disabled{opacity:.35;pointer-events:none}
+.tp-meta{font-size:9px;color:var(--text-secondary);margin-inline-start:auto}
+#tp-old-portals{margin-top:12px}#tp-old-portals summary{cursor:pointer;font-size:9px;color:var(--text-secondary);font-weight:700;letter-spacing:.1em;margin-bottom:8px}
+#tp-key-modal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9999;display:none;align-items:center;justify-content:center;padding:24px}
+.tpk-box{display:flex;gap:18px;background:var(--bg-secondary);border:1px solid var(--border-subtle);padding:16px;max-width:900px;max-height:92vh;color:var(--text-primary)}
+.tpk-img{background:repeating-conic-gradient(#cfcfcf 0 25%,#fff 0 50%) 0 0/18px 18px;display:flex;align-items:center;justify-content:center;max-height:86vh}
+.tpk-img img{max-height:86vh;max-width:52vw;display:block}
+.tpk-side{width:240px;display:flex;flex-direction:column;gap:8px;font-size:11px;line-height:1.7}
+.tpk-sw{display:inline-block;width:12px;height:12px;vertical-align:middle;border:1px solid #0003}
+.tpk-ok{color:var(--accent-green);font-weight:700}.tpk-bad{color:var(--accent-red)}
+.tpk-btn{padding:9px;font-size:11px;font-weight:700;background:var(--accent-green);color:#fff;border:0;cursor:pointer}.tpk-btn.ghost{background:transparent;color:var(--text-primary);border:1px solid var(--border-subtle)}
+</style>
+</head>
+<body class="p-3 md:p-6 lg:h-screen lg:overflow-hidden flex flex-col font-sans">
+  <div class="bg-pattern"><div class="bg-rect top-[10%] left-[5%] w-[30vw] h-[40vh] opacity-40"></div><div class="bg-rect top-[15%] right-[25%] w-[15vw] h-[15vw] opacity-30"></div><div class="bg-rect top-0 right-[15%] w-[2vw] h-full bg-lux-red opacity-[0.05]"></div><div class="bg-rect top-0 left-[20%] w-[5vw] h-full bg-lux-green opacity-[0.05]"></div></div>
+  <div id="shutter" class="fixed inset-0 bg-lux-text z-[80] pointer-events-none transform translate-y-full flex flex-col items-center justify-center"><div class="text-lux-bg font-serif italic text-4xl tracking-widest opacity-0 transition-opacity duration-500" id="shutter-brand">ATELIER BANANA</div><div class="w-px h-12 bg-lux-red mt-6 opacity-0 transition-opacity duration-700 delay-100" id="shutter-line"></div></div>
+  <div id="toast-container" class="fixed bottom-6 left-6 z-[90] flex flex-col gap-3 pointer-events-none"></div>
+
+  <header class="editorial-panel p-4 mb-4 md:mb-6 flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0 w-full relative z-10 shrink-0">
+    <div class="flex items-center gap-4 md:gap-5 px-2"><div class="w-10 h-10 border border-lux-border flex items-center justify-center text-lux-text bg-lux-bg shrink-0"><i class="fa-solid fa-gem text-xs"></i></div><div class="flex flex-col text-center md:text-right" dir="ltr"><h1 class="text-xl md:text-2xl font-serif tracking-[0.1em] text-lux-text uppercase" id="header-title">NANO <span class="italic text-lux-muted">BANANA</span> <span class="text-[10px] text-lux-red align-top">PRO</span></h1><p class="text-[8px] md:text-[9px] tracking-[0.3em] text-lux-muted uppercase font-semibold mt-1" data-i18n="header-subtitle">Fine Art Intelligence Lab</p></div></div>
+    <div class="flex items-center justify-center flex-wrap gap-3 md:gap-4 px-2"><button id="btn-brainstorm" class="px-4 md:px-5 py-2 bg-transparent border border-lux-border text-lux-text hover:bg-lux-text hover:text-lux-bg text-[9px] md:text-[10px] font-bold tracking-[0.15em] uppercase flex items-center gap-2"><i class="fa-solid fa-bolt text-lux-red"></i><span data-i18n="btn-brainstorm">Brainstorm</span></button><button id="btn-smart-open" class="px-4 md:px-5 py-2 bg-lux-text text-lux-bg hover:bg-lux-red text-[9px] md:text-[10px] font-bold tracking-[0.15em] uppercase flex items-center gap-2"><i class="fa-solid fa-crown text-lux-gold"></i><span data-i18n="btn-smart-room">Smart Suite</span></button><button id="btn-help-open" class="px-4 md:px-5 py-2 bg-transparent border border-lux-border text-lux-text hover:bg-lux-text hover:text-lux-bg text-[9px] md:text-[10px] font-bold tracking-[0.15em] uppercase flex items-center gap-2"><i class="fa-solid fa-circle-question text-lux-blue"></i><span data-i18n="btn-help">Help</span></button><div class="hidden md:block w-px h-6 bg-lux-border"></div><button onclick="triggerCinematicSwitch('en')" id="lang-en" class="text-[10px] font-bold tracking-widest text-lux-muted hover:text-lux-text uppercase">EN</button><button onclick="triggerCinematicSwitch('fa')" id="lang-fa" class="text-[10px] font-bold tracking-widest bg-lux-text text-lux-bg px-2 py-0.5 uppercase">FA</button><div class="hidden md:block w-px h-6 bg-lux-border"></div><button id="btn-focus" class="text-lux-text hover:text-lux-red transition-colors text-sm px-2" title="Focus"><i class="fa-solid fa-expand"></i></button><button onclick="triggerThemeSwitch()" class="text-lux-text hover:text-lux-red transition-colors text-sm px-2"><i class="fa-solid fa-circle-half-stroke dark-toggle-icon"></i></button></div>
+  </header>
+
+  <div id="brainstorm-modal" class="fixed inset-0 bg-lux-bg/95 backdrop-blur-sm z-[70] hidden flex-col items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-500">
+    <div class="editorial-panel p-10 w-full max-w-xl text-center"><h3 class="text-3xl font-serif italic mb-6 text-lux-text" data-i18n="brainstorm-title">The Ideation Room</h3><div class="flex flex-col gap-4 mb-6"><input type="text" id="seed-input" class="w-full bg-transparent border-b-2 border-lux-border p-3 text-center text-lux-text text-lg font-serif focus:outline-none focus:border-lux-red placeholder-lux-muted/50" placeholder="Enter a concept..." data-i18n="seed-placeholder"><div class="flex gap-2 justify-center flex-wrap"><button id="btn-generate-ideas" class="px-8 py-3 bg-lux-text text-lux-bg text-xs font-bold uppercase tracking-[0.2em] hover:bg-lux-red transition-colors" data-i18n="btn-generate-ideas">Generate</button><button id="btn-generate-moodboard" class="px-5 py-3 border border-lux-border text-lux-text text-xs font-bold uppercase tracking-[0.2em] hover:bg-lux-text hover:text-lux-bg" data-i18n="btn-moodboard">Moodboard</button></div></div><div id="ideas-container" class="flex flex-col gap-3 max-h-72 overflow-y-auto hidden text-left px-4 custom-scrollbar"></div><button onclick="toggleBrainstormModal(false)" class="mt-8 text-lux-muted hover:text-lux-red text-[10px] uppercase tracking-[0.2em]" data-i18n="btn-close">Close Studio</button></div>
+  </div>
+
+  <div id="json-modal" class="fixed inset-0 bg-lux-bg/95 backdrop-blur-sm z-[70] hidden flex-col items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-500">
+    <div class="editorial-panel p-6 w-full max-w-2xl text-left flex flex-col"><div class="flex justify-between items-center mb-6"><h3 class="text-xl font-serif italic text-lux-text" data-i18n="json-modal-title">JSON Prompt Architect</h3><button onclick="toggleJsonModal(false)" class="text-lux-muted hover:text-lux-red"><i class="fa-solid fa-xmark"></i></button></div><div class="flex items-center gap-3 mb-6 bg-lux-surf p-3 border border-lux-border"><input type="checkbox" id="json-expand-toggle" class="w-4 h-4 accent-lux-red cursor-pointer"><label for="json-expand-toggle" class="text-xs text-lux-text cursor-pointer font-bold uppercase tracking-widest" data-i18n="json-expand-label">Enrich & Expand Idea with AI</label></div><button id="btn-generate-json" class="w-full py-3 mb-4 bg-lux-text text-lux-bg text-xs font-bold uppercase tracking-[0.2em] hover:bg-lux-red transition-colors flex justify-center items-center gap-2" data-i18n="btn-generate-json"><i class="fa-solid fa-code"></i> Generate Blueprint</button><div class="relative w-full border border-lux-border bg-lux-surf"><textarea id="json-output" class="w-full h-64 p-4 text-xs font-mono text-lux-text bg-transparent focus:outline-none custom-scrollbar resize-none ltr" readonly placeholder="..." data-i18n="json-placeholder"></textarea><button id="btn-copy-json" class="absolute top-2 right-2 bg-lux-bg border border-lux-border text-lux-text px-3 py-1 text-[9px] font-bold uppercase tracking-widest hover:bg-lux-text hover:text-lux-bg transition-colors hidden" data-i18n="btn-copy-json"><i class="fa-solid fa-copy"></i> Copy</button><button id="btn-apply-json" class="absolute top-2 left-2 bg-lux-bg border border-lux-border text-lux-text px-3 py-1 text-[9px] font-bold uppercase tracking-widest hover:bg-lux-text hover:text-lux-bg transition-colors hidden" data-i18n="btn-apply-json"><i class="fa-solid fa-wand-magic-sparkles"></i> Use as Prompt</button></div></div>
+  </div>
+
+  <div id="smart-modal" class="fixed inset-0 bg-lux-bg/95 backdrop-blur-sm z-[70] hidden flex-col items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-500">
+    <div class="editorial-panel p-6 w-full max-w-4xl max-h-[90vh] flex flex-col"><div class="flex justify-between items-center mb-4"><div><h3 class="text-2xl font-serif italic text-lux-text" data-i18n="smart-title">VIP Monetization Suite</h3><p class="text-[9px] text-lux-muted uppercase tracking-[.22em] mt-1" data-i18n="smart-subtitle">AI tools built on the same API pipeline</p></div><button onclick="toggleSmartModal(false)" class="text-lux-muted hover:text-lux-red"><i class="fa-solid fa-xmark"></i></button></div><div id="smart-quick-grid" class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-4"></div><div class="relative border border-lux-border bg-lux-surf flex-grow min-h-[280px]"><textarea id="smart-output" class="w-full h-[42vh] p-4 bg-transparent text-lux-text text-xs font-serif leading-loose resize-none custom-scrollbar" placeholder="Smart output..." readonly></textarea><div class="absolute top-2 left-2 flex gap-2"><button id="btn-smart-copy" class="bg-lux-bg border border-lux-border text-lux-text px-3 py-1 text-[9px] font-bold uppercase tracking-widest hover:bg-lux-text hover:text-lux-bg"><i class="fa-solid fa-copy"></i></button><button id="btn-smart-apply" class="bg-lux-bg border border-lux-border text-lux-text px-3 py-1 text-[9px] font-bold uppercase tracking-widest hover:bg-lux-text hover:text-lux-bg"><i class="fa-solid fa-check"></i></button></div></div></div>
+  </div>
+
+
+  <div id="help-modal" class="fixed inset-0 bg-lux-bg/95 backdrop-blur-sm z-[70] hidden flex-col items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-500">
+    <div class="editorial-panel p-6 w-full max-w-5xl max-h-[92vh] flex flex-col">
+      <div class="flex justify-between items-center mb-4 border-b border-lux-border pb-4">
+        <div>
+          <h3 class="text-2xl font-serif italic text-lux-text" data-i18n="help-title">NANO BANANA Guide</h3>
+          <p class="text-[9px] text-lux-muted uppercase tracking-[.22em] mt-1" data-i18n="help-subtitle">Feature map, VIP workflows and FAQ</p>
+        </div>
+        <button onclick="toggleHelpModal(false)" class="text-lux-muted hover:text-lux-red"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="help-content" class="overflow-y-auto custom-scrollbar pr-2 text-lux-text"></div>
+    </div>
+  </div>
+
+  <main class="grid grid-cols-1 lg:grid-cols-12 gap-6 flex-grow lg:overflow-hidden relative z-0">
+    <aside class="lg:col-span-3 flex flex-col gap-5 overflow-y-auto pr-2 pb-6 custom-scrollbar">
+      <div class="flex justify-between border-b border-lux-border text-[9px] font-bold tracking-[0.12em] pb-2 uppercase shrink-0"><button type="button" onclick="switchAtelier('design')" id="tab-design" class="atelier-tab pb-1 active" data-i18n="tab-design">I. Canvas</button><button type="button" onclick="switchAtelier('aesthetics')" id="tab-aesthetics" class="atelier-tab pb-1" data-i18n="tab-aesthetics">II. Studio</button><button type="button" onclick="switchAtelier('portals')" id="tab-portals" class="atelier-tab pb-1" data-i18n="tab-portals">III. Lab</button><button type="button" onclick="switchAtelier('pro')" id="tab-pro" class="atelier-tab pb-1" data-i18n="tab-pro">IV. Pro</button></div>
+      <div id="panel-design" class="atelier-panel active-panel flex-col gap-5">
+        <div id="upload-zone" class="dropzone p-6 flex flex-col items-center justify-center cursor-pointer bg-lux-surf relative min-h-[140px]"><input type="file" id="file-upload" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10" accept="image/*" multiple><div id="upload-placeholder" class="flex flex-col items-center gap-3 text-lux-muted transition-colors"><i class="fa-solid fa-camera-retro text-lg"></i><span class="text-[9px] font-bold text-center uppercase tracking-[0.15em]" data-i18n="upload-placeholder">Upload Reference Source</span></div><img id="upload-preview" class="absolute inset-0 w-full h-full object-cover hidden opacity-40 grayscale hover:grayscale-0 transition-all duration-500"><button id="btn-reverse-prompt" class="absolute bottom-3 bg-lux-surf border border-lux-border text-lux-text px-4 py-1.5 text-[8px] font-bold uppercase tracking-widest hidden z-20 hover:bg-lux-text hover:text-lux-bg transition-all" data-i18n="btn-reverse-prompt">Deconstruct Image</button><button id="btn-clear-upload" class="absolute top-2 right-2 text-lux-muted hover:text-lux-red hidden z-20"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="flex flex-col gap-2"><div class="flex justify-between items-center"><label class="text-[9px] font-bold uppercase tracking-[0.2em] text-lux-text" data-i18n="prompt-label">The Vision</label><div class="flex gap-2 items-center"><button id="btn-open-json-modal" class="text-lux-muted hover:text-lux-text text-[8px] font-bold uppercase tracking-widest border-b border-lux-border transition-colors flex items-center gap-1" data-i18n="btn-open-json"><i class="fa-solid fa-code text-[7px]"></i> JSON</button><span class="text-lux-border text-[8px]">|</span><button id="btn-enhance-prompt" class="text-lux-green hover:text-lux-greenHover text-[8px] font-bold uppercase tracking-widest border-b border-lux-green/30 transition-colors" data-i18n="btn-enhance-prompt">Enhance Literary</button></div></div><textarea id="prompt-input" rows="5" class="w-full bg-lux-surf border border-lux-border p-3 text-lux-text focus:outline-none text-xs font-serif leading-relaxed italic placeholder-lux-muted/40" placeholder="A vivid description of your masterpiece..." data-i18n="prompt-placeholder"></textarea><div class="flex flex-wrap gap-2"><span class="chip" data-quick="cinematic">Cinematic</span><span class="chip" data-quick="luxury">Luxury</span><span class="chip" data-quick="minimal">Minimal</span><span class="chip" data-quick="surreal">Surreal</span></div></div>
+      </div>
+      <div id="panel-aesthetics" class="atelier-panel flex-col gap-5"><div><label class="block text-[9px] font-bold uppercase tracking-[0.2em] text-lux-text mb-2" data-i18n="negative-label">Negative Elements</label><input type="text" id="negative-input" class="w-full bg-lux-surf border border-lux-border p-2.5 text-lux-text focus:outline-none text-xs font-serif italic" placeholder="Elements to exclude..." data-i18n="negative-placeholder"></div><div class="grid grid-cols-1 gap-4"><div><label class="block text-[8px] font-bold text-lux-muted uppercase tracking-widest mb-1.5" data-i18n="ratio-label">Canvas Proportion</label><select id="ratio-input" class="w-full bg-lux-surf border border-lux-border p-2 text-lux-text text-[10px] font-bold uppercase tracking-widest focus:outline-none appearance-none rounded-none cursor-pointer"><option value="1:1" data-en="1:1 Classic Square" data-fa="۱:۱ مربع کلاسیک" selected>1:1 Classic Square</option><option value="16:9" data-en="16:9 Cinematic Landscape" data-fa="۱۶:۹ منظره سینمایی">16:9 Cinematic Landscape</option><option value="9:16" data-en="9:16 Editorial Portrait" data-fa="۹:۱۶ پرتره ژورنالی">9:16 Editorial Portrait</option><option value="4:3" data-en="4:3 Standard Frame" data-fa="۴:۳ کادر استاندارد">4:3 Standard Frame</option><option value="3:4" data-en="3:4 Gallery Portrait" data-fa="۳:۴ پرتره گالری">3:4 Gallery Portrait</option><option value="21:9" data-en="21:9 Ultra-Wide Panavision" data-fa="۲۱:۹ فوق‌عریض پاناویژن">21:9 Ultra-Wide Panavision</option><option value="3:2" data-en="3:2 Photography Sensor" data-fa="۳:۲ سنسور عکاسی">3:2 Photography Sensor</option></select></div><div><label class="block text-[8px] font-bold text-lux-muted uppercase tracking-widest mb-1.5" data-i18n="style-label">Artistic Direction</label><select id="style-input" class="w-full bg-lux-surf border border-lux-border p-2 text-lux-text text-[10px] font-bold uppercase tracking-widest focus:outline-none appearance-none rounded-none cursor-pointer"><option value="AUTO" data-en="AUTO: AI Curator" data-fa="خودکار: انتخابگر هوشمند" class="text-lux-red">AUTO: AI Curator</option><optgroup label="Realism" data-en="Realism" data-fa="واقع‌گرایی"><option value="Hyper-realistic, photorealistic masterpiece, 8k resolution, raw photo" data-en="Hyper-Realistic Photography" data-fa="عکاسی فوق‌واقع‌گرایانه (8K)">Hyper-Realistic Photography</option><option value="Polaroid vintage photo, light leaks, nostalgic" data-en="Vintage Polaroid" data-fa="عکس پولاروید (کلاسیک)">Vintage Polaroid</option></optgroup><optgroup label="Digital & 3D" data-en="Digital & 3D" data-fa="دیجیتال و سه‌بعدی"><option value="Pixar 3D animation, cute, vibrant, detailed 3d render" data-en="Pixar 3D Animation" data-fa="انیمیشن ۳بعدی پیکسار">Pixar 3D Animation</option><option value="Anime style, Studio Ghibli, beautiful background" data-en="Studio Ghibli Anime" data-fa="انیمه استودیو جیبلی">Studio Ghibli Anime</option><option value="Cinematic anime style, Makoto Shinkai" data-en="Cinematic Anime" data-fa="انیمه سینمایی">Cinematic Anime</option><option value="Low poly 3D rendering, geometric shapes" data-en="Low Poly Geometric" data-fa="هندسی Low Poly">Low Poly Geometric</option></optgroup><optgroup label="Fine Art" data-en="Fine Art" data-fa="هنرهای زیبا"><option value="Oil painting masterpiece, classic renaissance" data-en="Renaissance Oil Painting" data-fa="نقاشی رنگ روغن رنسانس">Renaissance Oil Painting</option><option value="Watercolor painting, expressive brush strokes, artistic" data-en="Expressive Watercolor" data-fa="آبرنگ هنری">Expressive Watercolor</option><option value="Pencil sketch, detailed drawing, hatching" data-en="Detailed Pencil Sketch" data-fa="طراحی سیاه قلم">Detailed Pencil Sketch</option></optgroup><optgroup label="Concept & Fantasy" data-en="Concept & Fantasy" data-fa="مفهومی و فانتزی"><option value="Epic fantasy concept art, highly detailed" data-en="Epic Fantasy Concept" data-fa="کانسپت آرت حماسی">Epic Fantasy Concept</option><option value="Cyberpunk aesthetic, neon lights, futuristic" data-en="Futuristic Cyberpunk" data-fa="سایبرپانک آینده‌نگر">Futuristic Cyberpunk</option><option value="Dark fantasy, gothic, highly detailed" data-en="Gothic Dark Fantasy" data-fa="فانتزی تاریک گوتیک">Gothic Dark Fantasy</option><option value="Synthwave 80s retro, neon grid" data-en="80s Synthwave" data-fa="موج‌تلفیقی دهه ۸۰">80s Synthwave</option></optgroup></select></div><div><label class="block text-[8px] font-bold text-lux-muted uppercase tracking-widest mb-1.5" data-i18n="camera-label">Lens & Perspective</label><select id="camera-input" class="w-full bg-lux-surf border border-lux-border p-2 text-lux-text text-[10px] font-bold uppercase tracking-widest focus:outline-none appearance-none rounded-none cursor-pointer"><option value="AUTO" data-en="AUTO: AI Cinematographer" data-fa="خودکار: فیلمبردار هوشمند" class="text-lux-red">AUTO: AI Cinematographer</option><option value="Dynamic angle, cinematic composition" data-en="Dynamic Cinematic" data-fa="سینمایی و پویا">Dynamic Cinematic</option><option value="Dutch angle, canted camera" data-en="Dutch Angle (Tilted)" data-fa="زاویه داچ (مورب)">Dutch Angle</option><option value="Low angle, worm's-eye view" data-en="Low Angle (Heroic)" data-fa="زاویه پایین (حماسی)">Low Angle</option><option value="Drone shot, bird's-eye view, wide landscape" data-en="Aerial Drone Shot" data-fa="نمای هوایی (پهپاد)">Aerial Drone Shot</option><option value="Ultra-wide 12mm lens, sweeping view" data-en="Ultra-Wide 12mm" data-fa="فوق‌عریض ۱۲ میلی‌متری">Ultra-Wide 12mm</option><option value="Isometric view, 3D orthographic" data-en="Isometric 3D" data-fa="ایزومتریک سه‌بعدی">Isometric 3D</option><option value="Macro photography, extreme close-up, depth of field" data-en="Macro Extreme Close-Up" data-fa="ماکرو (بسیار نزدیک)">Macro</option><option value="Eye-level portrait, 85mm lens, bokeh" data-en="85mm Portrait (Bokeh)" data-fa="پرتره ۸۵م.م (بوکه)">85mm Portrait</option><option value="CCTV security camera footage" data-en="CCTV Footage" data-fa="دوربین مداربسته">CCTV</option></select></div><div><label class="block text-[8px] font-bold text-lux-muted uppercase tracking-widest mb-1.5" data-i18n="lighting-label">Illumination</label><select id="lighting-input" class="w-full bg-lux-surf border border-lux-border p-2 text-lux-text text-[10px] font-bold uppercase tracking-widest focus:outline-none appearance-none rounded-none cursor-pointer"><option value="AUTO" data-en="AUTO: AI Gaffer" data-fa="خودکار: نورپرداز هوشمند" class="text-lux-red">AUTO: AI Gaffer</option><option value="Golden hour lighting, warm sunlight" data-en="Golden Hour Sunlight" data-fa="نور خورشید ساعت طلایی">Golden Hour</option><option value="Overcast, soft diffused natural light" data-en="Overcast Soft Light" data-fa="نور نرم هوای ابری">Overcast</option><option value="Moonlight, dark blue night lighting" data-en="Midnight Moonlight" data-fa="مهتاب نیمه‌شب">Moonlight</option><option value="Volumetric lighting, god rays, dramatic shadows" data-en="Volumetric God Rays" data-fa="نور حجمی">Volumetric</option><option value="Silhouette lighting, strong backlight" data-en="Silhouette Backlight" data-fa="ضدنور">Silhouette</option><option value="Rembrandt lighting, chiaroscuro" data-en="Rembrandt Chiaroscuro" data-fa="نورپردازی ربراندت">Rembrandt</option><option value="Cyberpunk neon lighting, vibrant glowing colors" data-en="Cyberpunk Neon" data-fa="نئون سایبرپانک">Cyberpunk Neon</option><option value="Bioluminescent glowing lights, magical aura" data-en="Magical Bioluminescence" data-fa="نور جادویی">Bioluminescence</option><option value="Studio lighting, softbox, high key" data-en="High-Key Studio Softbox" data-fa="نورپردازی نرم استودیویی">Studio Softbox</option><option value="Hard flash photography, raw snapshot" data-en="Hard Flash Raw" data-fa="فلاش سخت واقع‌گرایانه">Hard Flash</option></select></div></div></div>
+      <div id="panel-portals" class="atelier-panel flex-col gap-3"><p class="text-[9px] text-lux-muted uppercase tracking-widest mb-2 font-bold" data-i18n="parallel-intro">Style Override Protocols</p><div class="grid grid-cols-1 gap-3"><button class="portal-btn micro-btn" data-prompt="EXTREME OVERRIDE: Transform this ENTIRE image into a literal Lego construction set. Every single element, subject, and background MUST be made of physical plastic Lego bricks."><span data-i18n="portal-lego">Lego Architecture</span><i class="fa-solid fa-arrow-right"></i></button><button class="portal-btn micro-btn" data-prompt="EXTREME OVERRIDE: Transform this ENTIRE image into a paper origami diorama. Everything MUST be folded paper textures."><span data-i18n="portal-origami">Origami Papercraft</span><i class="fa-solid fa-arrow-right"></i></button><button class="portal-btn micro-btn" data-prompt="EXTREME OVERRIDE: Transform this ENTIRE image into a claymation style. Everything MUST look like tactile modeling clay (Play-Doh)."><span data-i18n="portal-clay">Tactile Claymation</span><i class="fa-solid fa-arrow-right"></i></button><button class="portal-btn micro-btn" data-prompt="EXTREME OVERRIDE: Transform this ENTIRE image into a highly detailed 3D isometric voxel art style (Minecraft style)."><span data-i18n="portal-voxel">Isometric Voxel</span><i class="fa-solid fa-arrow-right"></i></button><button class="portal-btn micro-btn" data-prompt="EXTREME OVERRIDE: Convert the entire image into museum-grade stained glass, lead outlines, translucent colored glass, cathedral glow. No text."><span data-i18n="portal-glass">Stained Glass</span><i class="fa-solid fa-arrow-right"></i></button><button class="portal-btn micro-btn" data-prompt="EXTREME OVERRIDE: Convert the image into luxury fashion editorial campaign imagery, premium materials, high-end art direction, refined color grading, no text or logos."><span data-i18n="portal-fashion">Luxury Editorial</span><i class="fa-solid fa-arrow-right"></i></button></div></div>
+      <div id="panel-pro" class="atelier-panel flex-col gap-3"><p class="text-[9px] text-lux-muted uppercase tracking-widest mb-1 font-bold" data-i18n="pro-intro">VIP-grade smart features</p><div class="grid grid-cols-1 gap-2"><button class="smart-action micro-btn" data-smart="prompt_doctor"><span data-i18n="smart-prompt-doctor">Prompt Doctor</span><i class="fa-solid fa-stethoscope"></i></button><button class="smart-action micro-btn" data-smart="variations"><span data-i18n="smart-variations">3 VIP Variations</span><i class="fa-solid fa-shuffle"></i></button><button class="smart-action micro-btn" data-smart="negative_builder"><span data-i18n="smart-negative">Negative Builder</span><i class="fa-solid fa-ban"></i></button><button class="smart-action micro-btn" data-smart="campaign_pack"><span data-i18n="smart-campaign">Campaign Pack</span><i class="fa-solid fa-bullhorn"></i></button><button class="smart-action micro-btn" data-smart="artist_statement"><span data-i18n="smart-statement">Artist Statement</span><i class="fa-solid fa-feather"></i></button><button class="smart-action micro-btn" data-smart="print_metadata"><span data-i18n="smart-print">Print Metadata</span><i class="fa-solid fa-tags"></i></button></div><div class="border-t border-lux-border pt-3 mt-2"><p class="text-[9px] text-lux-muted uppercase tracking-widest mb-2 font-bold" data-i18n="vip-strategy-intro">VIP Strategy Lab</p><div class="grid grid-cols-1 gap-2"><button class="smart-action micro-btn" data-smart="brand_identity"><span data-i18n="smart-brand">Brand Identity</span><i class="fa-solid fa-fingerprint"></i></button><button class="smart-action micro-btn" data-smart="consistency_bible"><span data-i18n="smart-consistency">Consistency Bible</span><i class="fa-solid fa-book-atlas"></i></button><button class="smart-action micro-btn" data-smart="style_match"><span data-i18n="smart-style-match">Style Match</span><i class="fa-solid fa-swatchbook"></i></button><button class="smart-action micro-btn" data-smart="client_brief"><span data-i18n="smart-client">Client Brief</span><i class="fa-solid fa-briefcase"></i></button><button class="smart-action micro-btn" data-smart="viral_hooks"><span data-i18n="smart-hooks">Viral Hooks</span><i class="fa-solid fa-chart-line"></i></button><button class="smart-action micro-btn" data-smart="collection_builder"><span data-i18n="smart-collection">Collection Builder</span><i class="fa-solid fa-layer-group"></i></button></div></div><div class="border-t border-lux-border pt-3 mt-2"><p class="text-[9px] text-lux-muted uppercase tracking-widest mb-2 font-bold" data-i18n="ai-edit-intro">AI Image Operations</p><div class="grid grid-cols-1 gap-2"><button class="image-edit micro-btn" data-edit="relight"><span data-i18n="edit-relight">Cinematic Relight</span><i class="fa-solid fa-lightbulb"></i></button><button class="image-edit micro-btn" data-edit="background"><span data-i18n="edit-background">Background Swap</span><i class="fa-solid fa-panorama"></i></button><button class="image-edit micro-btn" data-edit="cleanup"><span data-i18n="edit-cleanup">Clean Artifacts</span><i class="fa-solid fa-broom"></i></button><button class="image-edit micro-btn" data-edit="product"><span data-i18n="edit-product">Product Hero Shot</span><i class="fa-solid fa-box-open"></i></button><button class="image-edit micro-btn" data-edit="hands"><span data-i18n="edit-hands">Face & Hands Repair</span><i class="fa-solid fa-hand-sparkles"></i></button><button class="image-edit micro-btn" data-edit="outpaint"><span data-i18n="edit-outpaint">Smart Outpaint</span><i class="fa-solid fa-up-right-and-down-left-from-center"></i></button><button class="image-edit micro-btn" data-edit="season"><span data-i18n="edit-season">Season / Mood Shift</span><i class="fa-solid fa-cloud-sun"></i></button><button class="image-edit micro-btn" data-edit="mockup"><span data-i18n="edit-mockup">Gallery Mockup</span><i class="fa-solid fa-image-portrait"></i></button><button class="image-edit micro-btn" data-edit="cinematic_grade"><span data-i18n="edit-grade">Cinematic Grade</span><i class="fa-solid fa-sliders"></i></button><button class="image-edit micro-btn" data-edit="texture_boost"><span data-i18n="edit-texture">Texture Boost</span><i class="fa-solid fa-mountain-sun"></i></button><button class="image-edit micro-btn" data-edit="ad_variant"><span data-i18n="edit-ad">Ad Creative Variant</span><i class="fa-solid fa-rectangle-ad"></i></button><button class="image-edit micro-btn" data-edit="miniature"><span data-i18n="edit-miniature">Miniature Diorama</span><i class="fa-solid fa-cubes-stacked"></i></button></div></div></div>
+      <button id="btn-generate" class="w-full py-4 mt-auto shrink-0 bg-lux-green hover:bg-lux-greenHover text-white font-bold text-xs uppercase tracking-[0.2em] transition-colors" data-i18n="btn-generate">COMMENCE RENDER</button>
+    </aside>
+
+    <section class="lg:col-span-6 flex flex-col h-full relative z-0 min-h-[300px]">
+      <div class="passepartout flex-grow flex items-center justify-center relative group">
+        <div class="absolute top-6 left-6 flex flex-col gap-2 z-20 opacity-0 group-hover:opacity-100 transition-all duration-300 transform -translate-x-2 group-hover:translate-x-0"><div class="glass border border-lux-border p-1.5 flex flex-col gap-1 shadow-2xl rounded-xl"><button id="btn-denoise" class="tool-btn" disabled><i class="fa-solid fa-droplet"></i><span data-i18n="btn-denoise">Denoise</span></button><button id="btn-sharpen" class="tool-btn" disabled><i class="fa-solid fa-wand-magic-sparkles"></i><span data-i18n="btn-sharpen">Sharpen</span></button><button id="btn-clarity" class="tool-btn" disabled><i class="fa-solid fa-eye"></i><span data-i18n="btn-clarity">Clarity</span></button><button id="btn-compare" class="tool-btn" disabled><i class="fa-solid fa-code-compare"></i><span data-i18n="btn-compare">Compare</span></button><button id="btn-undo" class="tool-btn" disabled><i class="fa-solid fa-rotate-left"></i><span>Undo</span></button></div></div>
+        <div class="absolute top-6 right-6 flex flex-col gap-2 z-20 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-2 group-hover:translate-x-0"><div class="glass border border-lux-border p-1.5 flex flex-col gap-1 shadow-2xl rounded-xl"><button id="btn-ai-upscale" class="tool-btn" disabled><i class="fa-solid fa-microchip"></i><span data-i18n="btn-ai-upscale">Quantum<br>Upscale</span></button><button id="btn-ai-upscale-seamless" class="tool-btn" disabled><i class="fa-solid fa-puzzle-piece"></i><span data-i18n="btn-ai-upscale-seamless">Seamless<br>Upscale</span></button><button id="btn-ai-upscale-ultra" class="tool-btn" disabled><i class="fa-solid fa-maximize"></i><span data-i18n="btn-ai-upscale-ultra">Ultra<br>4X+</span></button><button id="btn-export-pack" class="tool-btn" disabled><i class="fa-solid fa-file-zipper"></i><span data-i18n="btn-export-pack">Export<br>Pack</span></button><button id="btn-download" class="tool-btn" disabled><i class="fa-solid fa-arrow-down"></i><span>Save</span></button></div></div>
+        <style>.tool-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;width:48px;height:48px;background:transparent;color:var(--text-primary);border-radius:10px;font-size:12px}.tool-btn:hover{background:var(--text-primary);color:var(--bg-primary)}.tool-btn:disabled{opacity:.3;pointer-events:none}.tool-btn span{font-size:5.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;text-align:center;line-height:1.1;margin-top:3px}</style>
+        <div id="canvas-wrapper" class="w-full h-full relative overflow-hidden flex items-center justify-center border border-lux-border" style="aspect-ratio:1/1;"><div class="scan-line" id="scan-line"></div><div id="loading-overlay" class="absolute inset-0 bg-lux-bg/90 backdrop-blur-md flex flex-col items-center justify-center z-40 hidden opacity-0 transition-opacity duration-500"><div class="pulse-ring w-16 h-16 border border-lux-red/30 rounded-full flex items-center justify-center mb-6"><div class="w-2 h-2 bg-lux-red rounded-full animate-ping"></div></div><p id="loading-text" class="text-lux-text text-[10px] uppercase tracking-[0.4em] font-sans font-semibold" data-i18n="loading-text">Synthesizing...</p><p id="loading-subtext" class="mt-4 text-lux-muted text-[9px] tracking-[.18em] uppercase"></p></div><canvas id="main-canvas" class="relative z-0 shadow-lg"></canvas></div>
+      </div>
+      <div id="history-section" class="mt-4 flex flex-col gap-2 opacity-0 transition-opacity duration-500 hidden z-10 relative"><div class="flex justify-between items-center border-b border-lux-border pb-1"><h3 class="text-[9px] font-bold uppercase tracking-[0.2em] text-lux-muted" data-i18n="history-title">Session Archive</h3><div class="flex gap-2 text-[9px]"><button id="btn-clear-history" class="text-lux-muted hover:text-lux-red" data-i18n="btn-clear-history">Clear</button><span class="text-lux-border">·</span><span class="text-lux-muted"><span class="kbd">G</span> generate</span></div></div><div id="history-track" class="flex gap-3 overflow-x-auto pb-2 custom-scrollbar"></div></div>
+    </section>
+
+    <aside class="lg:col-span-3 flex flex-col gap-4 overflow-y-auto pl-2 pb-6 custom-scrollbar">
+      <div class="editorial-panel p-6 h-full flex flex-col relative overflow-hidden"><div class="border-b border-lux-border pb-3 mb-5 flex justify-between items-center z-10"><h2 class="text-[10px] font-sans font-bold uppercase tracking-[0.25em] text-lux-muted" data-i18n="oracle-title">Oracle Plaque</h2><button id="btn-analyze" class="px-4 py-1.5 bg-lux-surf border border-lux-border text-lux-text hover:bg-lux-text hover:text-lux-bg disabled:opacity-30 disabled:pointer-events-none transition-all text-[8px] font-bold uppercase tracking-[0.15em]" disabled data-i18n="btn-analyze">Analyze Work</button></div><div id="oracle-content" class="hidden flex-col gap-6 z-10 overflow-y-auto pr-1 custom-scrollbar"><div id="ai-reasoning-box" class="hidden bg-lux-surf p-5 border border-lux-border"><span class="text-[8px] uppercase tracking-[0.2em] text-lux-green font-bold mb-2 block" data-i18n="reasoning-label">Curator's Logic</span><p id="ai-reasoning-text" class="text-xs text-lux-text leading-loose font-serif italic text-justify"></p></div><button id="btn-roast-image" class="w-full border-b border-lux-red/30 hover:border-lux-red text-lux-red py-2 text-[9px] font-bold uppercase tracking-[0.2em] transition-all text-left flex justify-between items-center group" data-i18n="btn-roast-image"><span>Critique Piece</span><i class="fa-solid fa-fire text-lux-bg group-hover:text-lux-red transition-colors"></i></button><div id="oracle-roast-box" class="hidden bg-lux-red/5 p-5 border-l-2 border-lux-red"><span class="text-[8px] uppercase tracking-[0.2em] text-lux-red font-bold mb-2 block" data-i18n="roast-title">Unfiltered Critique</span><p id="oracle-roast-text" class="text-xs text-lux-text font-serif italic leading-relaxed text-justify"></p></div><div><span class="text-[8px] uppercase tracking-[0.2em] text-lux-muted font-bold mb-2 block" data-i18n="story-label">Semiotics & Narrative</span><p id="oracle-story" class="text-sm text-lux-text leading-loose font-serif text-justify px-2"></p></div><div><span class="text-[8px] uppercase tracking-[0.2em] text-lux-muted font-bold mb-3 block" data-i18n="colors-label">Palette DNA</span><div id="oracle-colors" class="flex gap-3 flex-wrap px-2"></div></div><div id="oracle-extra" class="grid grid-cols-1 gap-3"></div></div><div id="oracle-placeholder" class="flex-grow flex flex-col items-center justify-center text-lux-muted/30 z-10"><p class="text-[9px] uppercase font-bold tracking-[0.3em] text-center leading-loose" data-i18n="oracle-placeholder">The plaque remains empty.<br>Render art to begin analysis.</p></div><div class="absolute -bottom-10 -right-10 text-9xl text-lux-border opacity-50 font-serif italic pointer-events-none select-none">NB</div></div>
+    </aside>
+  </main>
+
+<script>
+const apiKey = "";
+let currentBase64Image = null;
+let uploadedBase64Image = null;   // = first reference (kept for older code paths)
+/* ---- MULTI-REFERENCE: every reference image, in order ---- */
+const MAX_REFS = 10;
+let refImages = [];               // [{b64, src, role}]
+const REF_ROLES = [
+  ['auto','خودکار','Auto','use whatever is relevant from it'],
+  ['subject','سوژه / شخصیت','Subject','the main subject / character: keep its identity, shape and appearance exactly'],
+  ['face','چهره','Face','the facial identity: keep this exact face'],
+  ['style','استایل','Style','the art style and rendering technique only (not its content)'],
+  ['background','پس‌زمینه','Background','the background / environment / location'],
+  ['outfit','لباس','Outfit','the clothing / outfit'],
+  ['object','شیء / محصول','Object','this object / product: keep its exact design, shape and details'],
+  ['pose','ژست / کادر','Pose','the body pose and composition'],
+  ['palette','رنگ‌بندی','Palette','the colour palette only'],
+  ['light','نور','Lighting','the lighting and mood']];
+const refRole = k => REF_ROLES.find(r => r[0] === k) || REF_ROLES[0];
+const trR = (fa, en) => currentLang === 'fa' ? fa : en;
+function refPartsLabeled(){            // image parts, each preceded by its label so the model knows which is which
+  const out = [];
+  refImages.forEach((r, i) => { out.push({text: `Reference image ${i + 1} (${refRole(r.role)[2]}): use it for ${refRole(r.role)[3]}.`});
+                                out.push({inlineData: {mimeType: 'image/jpeg', data: r.b64}}); });
+  return out;
+}
+function refGuide(){
+  if (!refImages.length) return '';
+  if (refImages.length === 1) return `\n\nREFERENCE: one reference image is attached; use it for ${refRole(refImages[0].role)[3]}.`;
+  return `\n\nREFERENCE IMAGES: ${refImages.length} reference images are attached, in this order:\n` +
+    refImages.map((r, i) => `- Reference image ${i + 1}: ${refRole(r.role)[3]}`).join('\n') +
+    `\nUse ALL of them together and merge them into ONE single coherent new image (one scene, consistent lighting and perspective). ` +
+    `Do NOT make a collage, grid, split screen or side-by-side panels, and do not simply return one of the inputs.`;
+}
+function readRefFile(file){
+  return new Promise(res => {
+    if (!file || !/^image\//.test(file.type || '')) return res(null);
+    const reader = new FileReader();
+    reader.onload = ev => { const img = new Image();
+      img.onload = () => { const c = document.createElement('canvas'), max = 1600; let w = img.width, h = img.height;
+        if (Math.max(w, h) > max) { const k = max / Math.max(w, h); w = Math.round(w * k); h = Math.round(h * k); }
+        c.width = w; c.height = h; const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, w, h); g.drawImage(img, 0, 0, w, h);
+        const url = c.toDataURL('image/jpeg', .86); res({b64: url.split(',')[1], src: url, role: 'auto'}); };
+      img.onerror = () => res(null); img.src = ev.target.result; };
+    reader.onerror = () => res(null); reader.readAsDataURL(file);
+  });
+}
+async function addRefFiles(files){
+  files = [...(files || [])].filter(f => /^image\//.test(f.type || ''));
+  if (!files.length) return;
+  const room = MAX_REFS - refImages.length;
+  if (room <= 0) return showToast(trR(`حداکثر ${MAX_REFS} رفرنس`, `Maximum ${MAX_REFS} references`), 'error');
+  const got = (await Promise.all(files.slice(0, room).map(readRefFile))).filter(Boolean);
+  refImages.push(...got); syncRefs();
+  if (files.length > room) showToast(trR(`فقط ${room} تا اضافه شد (حداکثر ${MAX_REFS})`, `Only ${room} added (max ${MAX_REFS})`), 'error');
+  else if (got.length) showToast(trR(`${got.length} رفرنس اضافه شد · مجموع ${refImages.length}`, `${got.length} reference(s) added · ${refImages.length} total`), 'success');
+}
+function syncRefs(){
+  uploadedBase64Image = refImages[0] ? refImages[0].b64 : null;
+  const has = refImages.length > 0;
+  el.uploadPreview.classList.add('hidden');                 // the old single big preview is replaced by the strip
+  el.uploadPlaceholder.classList.remove('hidden');
+  el.btnClearUpload.classList.toggle('hidden', !has);
+  el.btnReversePrompt.classList.toggle('hidden', !has);
+  renderRefs();
+}
+function renderRefs(){
+  let box = document.getElementById('ref-strip');
+  if (!box) { box = document.createElement('div'); box.id = 'ref-strip'; el.uploadZone.insertAdjacentElement('afterend', box); }
+  if (!refImages.length) { box.innerHTML = ''; box.style.display = 'none'; return; }
+  box.style.display = '';
+  const opts = k => REF_ROLES.map(r => `<option value="${r[0]}" ${r[0] === k ? 'selected' : ''}>${trR(r[1], r[2])}</option>`).join('');
+  box.innerHTML = `<div class="ref-head"><span>${trR('رفرنس‌ها', 'References')} · ${refImages.length}/${MAX_REFS}</span>
+      <label class="ref-edit"><input type="checkbox" id="ref-in-edits" ${window.__refInEdits ? 'checked' : ''}> ${trR('در ویرایش‌ها هم', 'also in edits')}</label></div>
+    <div class="ref-grid">${refImages.map((r, i) => `<div class="ref-item" data-i="${i}">
+      <img src="${r.src}" alt=""><span class="ref-n">${i + 1}</span>
+      <button class="ref-x" data-ref-x="${i}" title="${trR('حذف', 'Remove')}">×</button>
+      ${i > 0 ? `<button class="ref-up" data-ref-up="${i}" title="${trR('جلوتر', 'Move earlier')}">${trR('›', '‹')}</button>` : ''}
+      <select data-ref-role="${i}" title="${trR('این عکس برای چه باشد؟', 'What is this image for?')}">${opts(r.role)}</select></div>`).join('')}
+      ${refImages.length < MAX_REFS ? `<button class="ref-add" id="ref-add" title="${trR('افزودن', 'Add')}">+</button>` : ''}</div>
+    ${refImages.length > 4 ? `<p class="ref-hint">${trR('نکته: معمولاً با ۲ تا ۴ رفرنس بهترین نتیجه را می‌دهد؛ برای هر کدام نقش انتخاب کن.', 'Tip: 2–4 references usually work best; give each a role.')}</p>` : ''}`;
+}
+
+let currentLang = 'fa';
+let imageHistory = [];
+let undoStack = [];
+let lastGeneratedJsonBlueprint = null;
+let lastSmartJson = null;
+let compareBase64 = null;
+
+const el = {
+  uploadZone: document.getElementById('upload-zone'), fileUpload: document.getElementById('file-upload'), uploadPreview: document.getElementById('upload-preview'), uploadPlaceholder: document.getElementById('upload-placeholder'), btnClearUpload: document.getElementById('btn-clear-upload'), btnReversePrompt: document.getElementById('btn-reverse-prompt'), prompt: document.getElementById('prompt-input'), btnEnhancePrompt: document.getElementById('btn-enhance-prompt'), negative: document.getElementById('negative-input'), camera: document.getElementById('camera-input'), lighting: document.getElementById('lighting-input'), style: document.getElementById('style-input'), ratio: document.getElementById('ratio-input'), btnGen: document.getElementById('btn-generate'), wrapper: document.getElementById('canvas-wrapper'), canvas: document.getElementById('main-canvas'), ctx: document.getElementById('main-canvas').getContext('2d'), scanLine: document.getElementById('scan-line'), overlay: document.getElementById('loading-overlay'), loadingText: document.getElementById('loading-text'), loadingSubtext: document.getElementById('loading-subtext'), btnAiUpscale: document.getElementById('btn-ai-upscale'), btnAiUpscaleSeamless: document.getElementById('btn-ai-upscale-seamless'), btnAiUpscaleUltra: document.getElementById('btn-ai-upscale-ultra'), btnDownload: document.getElementById('btn-download'), btnExportPack: document.getElementById('btn-export-pack'), btnDenoise: document.getElementById('btn-denoise'), btnSharpen: document.getElementById('btn-sharpen'), btnClarity: document.getElementById('btn-clarity'), btnCompare: document.getElementById('btn-compare'), btnUndo: document.getElementById('btn-undo'), historySection: document.getElementById('history-section'), historyTrack: document.getElementById('history-track'), btnBrainstorm: document.getElementById('btn-brainstorm'), modalBrainstorm: document.getElementById('brainstorm-modal'), seedInput: document.getElementById('seed-input'), btnGenerateIdeas: document.getElementById('btn-generate-ideas'), btnGenerateMoodboard: document.getElementById('btn-generate-moodboard'), ideasContainer: document.getElementById('ideas-container'), btnOpenJsonModal: document.getElementById('btn-open-json-modal'), modalJson: document.getElementById('json-modal'), jsonExpandToggle: document.getElementById('json-expand-toggle'), btnGenerateJson: document.getElementById('btn-generate-json'), jsonOutput: document.getElementById('json-output'), btnCopyJson: document.getElementById('btn-copy-json'), btnApplyJson: document.getElementById('btn-apply-json'), btnSmartOpen: document.getElementById('btn-smart-open'), modalSmart: document.getElementById('smart-modal'), smartQuickGrid: document.getElementById('smart-quick-grid'), smartOutput: document.getElementById('smart-output'), btnSmartCopy: document.getElementById('btn-smart-copy'), btnSmartApply: document.getElementById('btn-smart-apply'), btnHelpOpen: document.getElementById('btn-help-open'), modalHelp: document.getElementById('help-modal'), helpContent: document.getElementById('help-content'), btnAnalyze: document.getElementById('btn-analyze'), oracleContent: document.getElementById('oracle-content'), oraclePlaceholder: document.getElementById('oracle-placeholder'), aiReasoningBox: document.getElementById('ai-reasoning-box'), aiReasoningText: document.getElementById('ai-reasoning-text'), oracleStory: document.getElementById('oracle-story'), oracleColors: document.getElementById('oracle-colors'), oracleExtra: document.getElementById('oracle-extra'), btnRoast: document.getElementById('btn-roast-image'), oracleRoastBox: document.getElementById('oracle-roast-box'), oracleRoastText: document.getElementById('oracle-roast-text'), shutter: document.getElementById('shutter'), shutterBrand: document.getElementById('shutter-brand'), shutterLine: document.getElementById('shutter-line')
+};
+
+const aspectMap = {"1:1":"1:1","4:3":"4:3","3:4":"3:4","16:9":"16:9","9:16":"9:16","21:9":"16:9","3:2":"16:9"};
+const TEXT_MODEL_URL = () => `https://generativelanguage.googleapis.com/v1beta/models/@TXT:generateContent?key=${apiKey}`;
+const IMAGE_MODEL_URL = () => `https://generativelanguage.googleapis.com/v1beta/models/@IMG:generateContent?key=${apiKey}`;
+const IMAGEN_URL = () => `https://generativelanguage.googleapis.com/v1beta/models/imagen-4.0-generate-001:predict?key=${apiKey}`;
+
+const translations = {
+  en:{"header-subtitle":"Channel Image Workshop · Trilomo edition","btn-brainstorm":"Ideation","btn-smart-room":"VIP Suite","btn-help":"Guide","upload-placeholder":"Upload References (several allowed)","btn-reverse-prompt":"Deconstruct Image","prompt-label":"The Vision","btn-enhance-prompt":"Enhance Literary","btn-open-json":"JSON Blueprint","prompt-placeholder":"A vivid description of your masterpiece...","negative-label":"Negative Elements","negative-placeholder":"Elements to exclude from the frame...","camera-label":"Lens & Perspective","lighting-label":"Illumination","style-label":"Artistic Direction","ratio-label":"Canvas Proportion","btn-generate":"COMMENCE RENDER","btn-ai-upscale":"Quantum<br>Upscale","btn-ai-upscale-seamless":"Seamless<br>Upscale","btn-ai-upscale-ultra":"Ultra<br>4X+","btn-denoise":"Denoise","btn-sharpen":"Sharpen","btn-clarity":"Clarity","btn-compare":"Compare","btn-export-pack":"Export<br>Pack","history-title":"Session Archive","btn-clear-history":"Clear","oracle-title":"Oracle Plaque","btn-analyze":"Analyze Work","btn-roast-image":"<span>Critique Piece</span><i class='fa-solid fa-fire text-lux-bg group-hover:text-lux-red transition-colors'></i>","oracle-placeholder":"The plaque remains empty.<br>Render art to begin analysis.","brainstorm-title":"The Ideation Room","seed-placeholder":"Enter a concept...","btn-generate-ideas":"Generate Concepts","btn-moodboard":"Moodboard","loading-text":"Synthesizing...","btn-close":"Close Studio","tab-design":"I. Canvas","tab-aesthetics":"II. Studio","tab-portals":"III. Quick edits","tab-pro":"IV. Batch","reasoning-label":"Curator's Logic","roast-title":"Unfiltered Critique","story-label":"Semiotics & Narrative","colors-label":"Palette DNA","parallel-intro":"Style Override Protocols","portal-lego":"Lego Architecture","portal-origami":"Origami Papercraft","portal-clay":"Tactile Claymation","portal-voxel":"Isometric Voxel","portal-glass":"Stained Glass","portal-fashion":"Luxury Editorial","json-modal-title":"JSON Prompt Architect","json-expand-label":"Enrich & Expand Idea with AI","btn-generate-json":"<i class='fa-solid fa-code'></i> Generate Blueprint","json-placeholder":"Awaiting generation...","btn-copy-json":"<i class='fa-solid fa-copy'></i> Copy","btn-apply-json":"<i class='fa-solid fa-wand-magic-sparkles'></i> Use as Prompt","smart-title":"VIP Monetization Suite","smart-subtitle":"VIP-grade AI tools built on the same API pipeline","pro-intro":"VIP-grade smart features","smart-prompt-doctor":"Prompt Doctor","smart-variations":"3 VIP Variations","smart-negative":"Negative Builder","smart-campaign":"Campaign Pack","smart-statement":"Artist Statement","smart-print":"Print Metadata","ai-edit-intro":"AI Image Operations","edit-relight":"Cinematic Relight","edit-background":"Background Swap","edit-cleanup":"Clean Artifacts","edit-product":"Product Hero Shot","help-title":"NANO BANANA Guide","help-subtitle":"Feature map, VIP workflows and FAQ","vip-strategy-intro":"VIP Strategy Lab","smart-brand":"Brand Identity","smart-consistency":"Consistency Bible","smart-style-match":"Style Match","smart-client":"Client Brief","smart-hooks":"Viral Hooks","smart-collection":"Collection Builder","edit-hands":"Face & Hands Repair","edit-outpaint":"Smart Outpaint","edit-season":"Season / Mood Shift","edit-mockup":"Gallery Mockup","edit-grade":"Cinematic Grade","edit-texture":"Texture Boost","edit-ad":"Ad Creative Variant","edit-miniature":"Miniature Diorama"},
+  fa:{"header-subtitle":"کارگاه تصویر کانال ترایلومو","btn-brainstorm":"ایده‌پردازی","btn-smart-room":"سوئیت VIP","btn-help":"راهنما","upload-placeholder":"بارگذاری رفرنس‌ها (چندتایی)","btn-reverse-prompt":"کدگشایی اثر","prompt-label":"تصویر ذهنی (پرامپت)","btn-enhance-prompt":"تکامل ادبی","btn-open-json":"نقشه JSON","prompt-placeholder":"توصیفی شاعرانه و دقیق از شاهکار خود بنویسید...","negative-label":"عناصر حذفی (منفی)","negative-placeholder":"چه چیزهایی در کادر حضور نداشته باشند...","camera-label":"لنز و زاویه دید","lighting-label":"سناریوی نورپردازی","style-label":"جهت‌گیری هنری","ratio-label":"تناسبات بوم","btn-generate":"آغاز رندرینگ اثر","btn-ai-upscale":"ارتقای<br>کوانتومی","btn-ai-upscale-seamless":"ارتقای<br>یکپارچه","btn-ai-upscale-ultra":"ارتقای<br>۴X+","btn-denoise":"کاهش نویز","btn-sharpen":"شارپ‌سازی","btn-clarity":"شفافیت","btn-compare":"مقایسه","btn-export-pack":"پک<br>خروجی","history-title":"آرشیو نشست","btn-clear-history":"پاک‌سازی","oracle-title":"پلاک تفسیر","btn-analyze":"تحلیل اثر","btn-roast-image":"<span>نقد بی‌پرده اثر</span><i class='fa-solid fa-fire text-lux-bg group-hover:text-lux-red transition-colors'></i>","oracle-placeholder":"پلاک تفسیر خالی است.<br>برای شروع، اثری خلق کنید.","brainstorm-title":"اتاق تفکر و ایده‌پردازی","seed-placeholder":"یک مفهوم وارد کنید...","btn-generate-ideas":"خلق کانسپت‌ها","btn-moodboard":"مودبورد","loading-text":"در حال سنتز هنری...","btn-close":"بستن استودیو","tab-design":"بخش ۱: بوم","tab-aesthetics":"بخش ۲: استودیو","tab-portals":"بخش ۳: ویرایش سریع","tab-pro":"بخش ۴: دسته‌ای","reasoning-label":"منطق انتخاب‌های هوشمند","roast-title":"نقد کوبنده هنری","story-label":"نشانه‌شناسی و روایت","colors-label":"دی‌ان‌ای رنگی اثر","parallel-intro":"پروتکل‌های انتقال اجباری استایل","portal-lego":"معماری لگو","portal-origami":"کاردستی اوریگامی","portal-clay":"مدل‌سازی خمیری","portal-voxel":"وکسل آرت ایزومتریک","portal-glass":"شیشه‌رنگی کلیسایی","portal-fashion":"ادیتوریال لوکس","json-modal-title":"معمار پرامپت JSON","json-expand-label":"گسترش و غنی‌سازی ایده با هوش مصنوعی","btn-generate-json":"<i class='fa-solid fa-code'></i> تولید نقشه پرامپت","json-placeholder":"در انتظار تولید کد...","btn-copy-json":"<i class='fa-solid fa-copy'></i> کپی کردن","btn-apply-json":"<i class='fa-solid fa-wand-magic-sparkles'></i> جایگذاری در پرامپت","smart-title":"سوئیت درآمدزای VIP","smart-subtitle":"ابزارهای VIP هوش مصنوعی با همان پایپ‌لاین API فعلی","pro-intro":"قابلیت‌های VIP هوشمند","smart-prompt-doctor":"دکتر پرامپت","smart-variations":"۳ واریانت VIP","smart-negative":"سازنده نگتیو","smart-campaign":"پک کمپین","smart-statement":"استیتمنت هنری","smart-print":"متادیتای فروش","ai-edit-intro":"عملیات تصویری با AI","edit-relight":"نورپردازی سینمایی","edit-background":"تعویض بک‌گراند","edit-cleanup":"پاکسازی آرتیفکت","edit-product":"شات تبلیغاتی محصول","help-title":"راهنمای کامل NANO BANANA","help-subtitle":"نقشه فیچرها، ورک‌فلوهای VIP و سوالات پرتکرار","vip-strategy-intro":"لابراتوار استراتژی VIP","smart-brand":"هویت برند","smart-consistency":"کتابچه ثبات استایل","smart-style-match":"همسان‌سازی استایل","smart-client":"بریف مشتری","smart-hooks":"هوک‌های وایرال","smart-collection":"کالکشن‌ساز","edit-hands":"ترمیم چهره و دست","edit-outpaint":"گسترش هوشمند کادر","edit-season":"تغییر فصل و مود","edit-mockup":"ماکاپ گالری","edit-grade":"کالرگرید سینمایی","edit-texture":"تقویت تکسچر","edit-ad":"واریانت تبلیغاتی","edit-miniature":"دیورامای مینیاتوری"}
+};
+
+function triggerCinematicSwitch(lang){ if(lang===currentLang)return; el.shutter.classList.remove('translate-y-full'); el.shutter.classList.add('translate-y-0'); el.shutterBrand.style.opacity='1'; el.shutterLine.style.opacity='1'; setTimeout(()=>{changeLanguage(lang); el.shutter.classList.remove('translate-y-0'); el.shutter.classList.add('translate-y-full'); el.shutterBrand.style.opacity='0'; el.shutterLine.style.opacity='0';},650); }
+function triggerThemeSwitch(){ el.shutter.classList.remove('translate-y-full'); el.shutter.classList.add('translate-y-0'); el.shutterBrand.style.opacity='1'; el.shutterLine.style.opacity='1'; setTimeout(()=>{const html=document.documentElement; html.setAttribute('data-theme',html.getAttribute('data-theme')==='dark'?'light':'dark'); localStorage.setItem('nano-theme',html.getAttribute('data-theme')); el.shutter.classList.remove('translate-y-0'); el.shutter.classList.add('translate-y-full'); el.shutterBrand.style.opacity='0'; el.shutterLine.style.opacity='0';},650); }
+function changeLanguage(lang){ currentLang=lang; setTimeout(()=>{try{if(typeof renderRefs==='function')renderRefs();if(typeof tpRenderAll==='function')tpRenderAll()}catch(_){}},0); document.documentElement.lang=lang; document.documentElement.dir=lang==='fa'?'rtl':'ltr'; document.body.setAttribute('dir',lang==='fa'?'rtl':'ltr'); document.querySelectorAll('[data-i18n]').forEach(element=>{const key=element.getAttribute('data-i18n'); const val=translations[currentLang][key]; if(!val)return; if(element.tagName==='INPUT'||element.tagName==='TEXTAREA') element.setAttribute('placeholder',val); else element.innerHTML=val;}); [el.camera,el.lighting,el.style,el.ratio].forEach(select=>{Array.from(select.getElementsByTagName('optgroup')).forEach(grp=>{const trans=grp.getAttribute(`data-${currentLang}`); if(trans) grp.label=trans;}); Array.from(select.getElementsByTagName('option')).forEach(opt=>{const trans=opt.getAttribute(`data-${currentLang}`); if(trans) opt.textContent=trans;});}); document.getElementById('lang-fa').className=currentLang==='fa'?'text-[10px] font-bold tracking-widest bg-lux-text text-lux-bg px-2 py-0.5 uppercase transition-all':'text-[10px] font-bold tracking-widest text-lux-muted hover:text-lux-text uppercase transition-all'; document.getElementById('lang-en').className=currentLang==='en'?'text-[10px] font-bold tracking-widest bg-lux-text text-lux-bg px-2 py-0.5 uppercase transition-all':'text-[10px] font-bold tracking-widest text-lux-muted hover:text-lux-text uppercase transition-all'; renderSmartQuickGrid(); renderHelpContent(); }
+function switchAtelier(tabName){ document.querySelectorAll('.atelier-tab').forEach(t=>t.classList.remove('active')); document.getElementById(`tab-${tabName}`).classList.add('active'); const currentPanel=document.querySelector('.atelier-panel.active-panel'); const targetPanel=document.getElementById(`panel-${tabName}`); if(currentPanel===targetPanel)return; if(currentPanel){ currentPanel.style.opacity='0'; currentPanel.style.transform='translateY(10px)'; setTimeout(()=>{currentPanel.classList.remove('active-panel'); showNewPanel();},250);} else showNewPanel(); function showNewPanel(){ targetPanel.classList.add('active-panel'); setTimeout(()=>{targetPanel.style.opacity='1'; targetPanel.style.transform='translateY(0)';},30);} }
+function modalToggle(modal,show){ document.body.classList.toggle('modal-open',show); if(show){modal.classList.remove('hidden'); modal.classList.add('flex'); setTimeout(()=>{modal.style.opacity='1'; modal.style.pointerEvents='auto';},30);} else {modal.style.opacity='0'; modal.style.pointerEvents='none'; setTimeout(()=>{modal.classList.add('hidden'); modal.classList.remove('flex');},400);} }
+function toggleBrainstormModal(show){modalToggle(el.modalBrainstorm,show)} function toggleJsonModal(show){modalToggle(el.modalJson,show)} function toggleSmartModal(show){modalToggle(el.modalSmart,show)} function toggleHelpModal(show){modalToggle(el.modalHelp,show); if(show) renderHelpContent();}
+function showToast(message,type='info'){const container=document.getElementById('toast-container');const toast=document.createElement('div');toast.className='bg-lux-surf text-lux-text px-6 py-4 border border-lux-border flex items-center gap-4 transition-all duration-500 transform translate-y-5 opacity-0 shadow-xl';toast.innerHTML=`<i class="${type==='success'?'fa-solid fa-check text-lux-green':type==='info'?'fa-solid fa-circle-info text-lux-blue':'fa-solid fa-xmark text-lux-red'}"></i><p class="text-[10px] font-bold uppercase tracking-widest font-sans">${message}</p>`;container.appendChild(toast);setTimeout(()=>{toast.style.opacity='1';toast.style.transform='translateY(0)'},30);setTimeout(()=>{toast.style.opacity='0';toast.style.transform='translateY(10px)';setTimeout(()=>toast.remove(),500)},3800)}
+/* fetchWithRetry: see TRILOMO PACK at the end */
+function setLoading(isActive,text='',sub=''){ if(isActive){el.overlay.classList.remove('hidden'); el.loadingText.textContent=text||translations[currentLang]['loading-text']; el.loadingSubtext.textContent=sub; el.scanLine.style.display='block'; setTimeout(()=>el.overlay.style.opacity='1',30);} else {el.overlay.style.opacity='0'; el.scanLine.style.display='none'; setTimeout(()=>el.overlay.classList.add('hidden'),400);} }
+function copyText(text){ const ta=document.createElement('textarea'); ta.value=text; ta.style.position='absolute'; ta.style.left='-9999px'; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); showToast(currentLang==='fa'?'کپی شد.':'Copied.','success'); }catch(e){ showToast('Copy failed.','error'); } ta.remove(); }
+function pushUndo(){ if(currentBase64Image){undoStack.push(currentBase64Image); if(undoStack.length>20)undoStack.shift(); el.btnUndo.disabled=false;} }
+function setButtonsEnabled(enabled){[el.btnAiUpscale,el.btnAiUpscaleSeamless,el.btnAiUpscaleUltra,el.btnDownload,el.btnExportPack,el.btnAnalyze,el.btnDenoise,el.btnSharpen,el.btnClarity,el.btnCompare].forEach(btn=>btn.disabled=!enabled);if(typeof tpActions==='function')tpActions()}
+
+function addToHistory(base64){ if(!base64)return; compareBase64=imageHistory[0]||base64; imageHistory.unshift(base64); if(imageHistory.length>30)imageHistory.pop(); el.historySection.classList.remove('hidden'); setTimeout(()=>el.historySection.style.opacity='1',30); renderHistory(); saveSession(); }
+function renderHistory(){ el.historyTrack.innerHTML=''; imageHistory.forEach((b64,idx)=>{const wrapper=document.createElement('div');wrapper.className='w-16 h-16 shrink-0 relative group cursor-pointer border border-lux-border hover:border-lux-red transition-all shadow-sm'; const img=document.createElement('img'); img.src=`data:image/jpeg;base64,${b64}`; img.className='w-full h-full object-cover'; img.onclick=()=>{drawImageToCanvas(b64,'AUTO',false); showToast(currentLang==='fa'?'اثر بازیابی شد.':'Artwork restored.','success')}; const badge=document.createElement('span');badge.className='absolute bottom-1 left-1 bg-lux-bg/80 text-lux-muted text-[8px] px-1 border border-lux-border'; badge.textContent=idx+1; const dlBtn=document.createElement('button');dlBtn.className='absolute top-1 right-1 w-6 h-6 bg-lux-bg/90 backdrop-blur-sm text-lux-text flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity border border-lux-border';dlBtn.innerHTML='<i class="fa-solid fa-download text-[10px]"></i>';dlBtn.onclick=(e)=>{e.stopPropagation();downloadBase64(b64,`NanoArchive-${Date.now()}.jpg`)}; wrapper.append(img,badge,dlBtn); el.historyTrack.appendChild(wrapper);});}
+function downloadBase64(b64,name){const link=document.createElement('a');link.download=name;link.href=`data:image/jpeg;base64,${b64}`;link.click()}
+function saveSession(){try{localStorage.setItem('nano-session',JSON.stringify({prompt:el.prompt.value,negative:el.negative.value,history:imageHistory.slice(0,6),lang:currentLang,theme:document.documentElement.getAttribute('data-theme')}))}catch(e){}}
+function restoreSession(){try{const s=JSON.parse(localStorage.getItem('nano-session')||'{}'); if(s.theme)document.documentElement.setAttribute('data-theme',s.theme); if(s.prompt)el.prompt.value=s.prompt; if(s.negative)el.negative.value=s.negative; if(s.history?.length){imageHistory=s.history; renderHistory(); el.historySection.classList.remove('hidden'); el.historySection.style.opacity='1'; drawImageToCanvas(s.history[0],'AUTO',false);} if(s.lang)currentLang=s.lang;}catch(e){}}
+
+function applyConvolution(ctx,width,height,matrix,divisor=1){const imgData=ctx.getImageData(0,0,width,height);const data=imgData.data;const side=Math.round(Math.sqrt(matrix.length));const halfSide=Math.floor(side/2);const src=new Uint8ClampedArray(data);for(let y=0;y<height;y++){for(let x=0;x<width;x++){const dstOff=(y*width+x)*4;let r=0,g=0,b=0;for(let cy=0;cy<side;cy++){for(let cx=0;cx<side;cx++){const scy=y+cy-halfSide,scx=x+cx-halfSide;if(scy>=0&&scy<height&&scx>=0&&scx<width){const srcOff=(scy*width+scx)*4;const wt=matrix[cy*side+cx];r+=src[srcOff]*wt;g+=src[srcOff+1]*wt;b+=src[srcOff+2]*wt}}}data[dstOff]=r/divisor;data[dstOff+1]=g/divisor;data[dstOff+2]=b/divisor}}ctx.putImageData(imgData,0,0)}
+function processLocalFilter(type){if(!currentBase64Image)return;pushUndo();setLoading(true,currentLang==='fa'?'اعمال بی‌درنگ فیلتر...':'Applying filter...');setTimeout(()=>{const w=el.canvas.width,h=el.canvas.height;if(type==='sharpen')applyConvolution(el.ctx,w,h,[0,-1,0,-1,5,-1,0,-1,0]);else if(type==='clarity')applyConvolution(el.ctx,w,h,[0,-.5,0,-.5,3,-.5,0,-.5,0]);else if(type==='denoise')applyConvolution(el.ctx,w,h,[1,2,1,2,4,2,1,2,1],16);currentBase64Image=el.canvas.toDataURL('image/jpeg',.95).split(',')[1];addToHistory(currentBase64Image);setLoading(false);showToast(currentLang==='fa'?'فیلتر فوراً اعمال شد.':'Filter applied instantly.','success')},50)}
+async function drawImageToCanvas(base64Data,targetRatioString,recordHistory=true){return new Promise(resolve=>{const img=new Image();img.onload=()=>{const nativeRatio=img.width/img.height;let sW=img.width,sH=img.height,sX=0,sY=0;if(targetRatioString&&targetRatioString!=='AUTO'){const [reqW,reqH]=targetRatioString.split(':').map(Number);const targetRatio=reqW/reqH;if(Math.abs(nativeRatio-targetRatio)>0.01){if(nativeRatio>targetRatio){sW=img.height*targetRatio;sX=(img.width-sW)/2}else{sH=img.width/targetRatio;sY=(img.height-sH)/2}}}el.canvas.width=Math.round(sW);el.canvas.height=Math.round(sH);el.wrapper.style.aspectRatio=`${sW} / ${sH}`;el.ctx.clearRect(0,0,el.canvas.width,el.canvas.height);el.ctx.drawImage(img,sX,sY,sW,sH,0,0,el.canvas.width,el.canvas.height);currentBase64Image=el.canvas.toDataURL('image/jpeg',.95).split(',')[1];if(recordHistory)addToHistory(currentBase64Image);setButtonsEnabled(true);el.canvas.style.filter='blur(10px) brightness(.8)';setTimeout(()=>{el.canvas.style.filter='blur(0) brightness(1)'},50);resolve()};img.src=`data:image/jpeg;base64,${base64Data}`})}
+
+async function buildSmartPrompt(idea,negative,camera,lighting,style,ratio){
+  const url=TEXT_MODEL_URL();
+  const promptData=`Idea: ${idea||'Artistic subject'}\nRatio: ${ratio}\nNegative: ${negative||'None'}\nCamera: ${camera}\nLighting: ${lighting}\nStyle: ${style}`;
+  const sys=`You are an elite AI Art Director.\n1. If Camera, Lighting, or Style is "AUTO", pick the best option fitting the idea.\n2. Combine into a highly detailed English prompt.\n3. Provide brief Persian reasoning.\nOutput JSON ONLY: { "final_english_prompt": "...", "reasoning_fa": "..." }`;
+  const sysR=refImages.length?sys+`\n4. ${refImages.length} reference image(s) are attached in order (each with its role). Look at them. The final prompt MUST explicitly refer to them as "reference image 1", "reference image 2"... and say exactly what to take from EACH one (follow the given roles) and how they combine into ONE single scene. Never describe a collage or panels.`:sys;
+  const partsR=[{text:promptData+(refImages.length?refGuide():'')},...refPartsLabeled()];
+  const payload={contents:[{parts:partsR}],systemInstruction:{parts:[{text:sysR}]},generationConfig:{responseMimeType:'application/json'}};
+  const result=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+  return JSON.parse(result.candidates[0].content.parts[0].text);
+}
+
+el.btnGen.addEventListener('click',()=>generateMain());
+
+async function executeImageEdit(instruction,loadingLabel,aspect){if(!currentBase64Image)return showToast(currentLang==='fa'?'تصویری در بوم نیست':'No image on canvas','error');pushUndo();setLoading(true,loadingLabel);try{const url=IMAGE_MODEL_URL();const useR=window.__refInEdits&&refImages.length;const payload={contents:[{parts:[{text:useR?instruction+`\n\nThe FIRST image is the canvas to edit (keep everything not mentioned). ${refImages.length} extra reference image(s) follow; use them only as references for this edit.`:instruction},{inlineData:{mimeType:'image/jpeg',data:currentBase64Image}},...(useR?refPartsLabeled():[])]}],generationConfig:tpGenCfg(aspect)};const result=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const part=result.candidates[0].content.parts.find(p=>p.inlineData);await drawImageToCanvas(part.inlineData.data,aspect||'AUTO',true);showToast((currentLang==='fa'?'ویرایش هوشمند انجام شد · ':'Smart edit complete · ')+(result.__model||''),'success')}catch(e){console.error(e);showToast(trR('ویرایش نشد: ','Edit failed: ')+String(e&&e.message||e).slice(0,160),'error')}finally{setLoading(false)}}
+
+async function executeUpscale(mode='standard'){if(!currentBase64Image)return;pushUndo();const faText=mode==='seamless'?'ارتقای یکپارچه (تثبیت رنگ)...':'ارتقای کوانتومی (با محافظت مرکزی)...';const enText=mode==='seamless'?'Seamless upscale (Color lock)...':'Quantum upscale (Protected cross)...';setLoading(true,currentLang==='fa'?faText:enText);
+  try{
+    const url=IMAGE_MODEL_URL();
+    const promptText=mode==='seamless'
+      ? 'CRITICAL SEAMLESS UPSCALE: Enhance resolution, fine texture and edge fidelity while preserving EXACT colors, lighting, composition, identity, geometry and borders. No text, no watermark, no signature.'
+      : 'EXTREME AI UPSCALE: increase perceived resolution, micro-detail, realistic texture, natural sharpness. Preserve exact composition, silhouettes, colors and lighting. No new objects, no text, no watermark.';
+    const payload={contents:[{parts:[{text:promptText},{inlineData:{mimeType:'image/jpeg',data:currentBase64Image}}]}],generationConfig:{responseModalities:['IMAGE']}};
+    const res=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    const part=res.candidates[0].content.parts.find(p=>p.inlineData);
+    await drawImageToCanvas(part.inlineData.data,el.ratio.value,true);
+    showToast(currentLang==='fa'?'ارتقا با موفقیت انجام شد.':'Upscale complete.','success');
+  }catch(e){console.error(e);showToast(currentLang==='fa'?'خطا در ارتقا.':'Upscale failed.','error')}finally{setLoading(false)}
+}
+
+function buildUltraTiles(width, height, grid = 3, overlapRatio = 0.16) {
+  const tiles = [];
+  const baseTileW = width / grid;
+  const baseTileH = height / grid;
+  const overlapX = Math.round(baseTileW * overlapRatio);
+  const overlapY = Math.round(baseTileH * overlapRatio);
+
+  for (let row = 0; row < grid; row++) {
+    for (let col = 0; col < grid; col++) {
+      const rawX = Math.round(col * baseTileW);
+      const rawY = Math.round(row * baseTileH);
+      const rawW = Math.round((col === grid - 1 ? width : (col + 1) * baseTileW) - rawX);
+      const rawH = Math.round((row === grid - 1 ? height : (row + 1) * baseTileH) - rawY);
+
+      const sx = Math.max(0, rawX - overlapX);
+      const sy = Math.max(0, rawY - overlapY);
+      const ex = Math.min(width, rawX + rawW + overlapX);
+      const ey = Math.min(height, rawY + rawH + overlapY);
+
+      tiles.push({
+        sx, sy, sw: ex - sx, sh: ey - sy,
+        dx: sx * 2, dy: sy * 2, dw: (ex - sx) * 2, dh: (ey - sy) * 2
+      });
+    }
+  }
+  return tiles;
+}
+
+async function processUltraTile(tileBase64, passIndex, totalPasses) {
+  const url = IMAGE_MODEL_URL();
+  const promptText = `ULTRA UPSCALE PROTOCOL — PASS ${passIndex}/${totalPasses}.
+This image is one overlapping tile from a larger artwork.
+Mission:
+1. Increase perceived resolution and micro-detail strongly.
+2. Preserve exact composition, perspective, geometry, silhouettes, materials, and object identity.
+3. Preserve exact original color relationships, lighting logic, and tonal balance.
+4. Add no new subjects, no extra limbs, no text, no watermark, no signature, no frame.
+5. Tile edges must remain seamless with neighboring tiles.
+6. Enhance textures, edge fidelity, surface definition, fine contrast, and natural sharpness only.`;
+
+  const payload = {
+    contents: [{ parts: [{ text: promptText }, { inlineData: { mimeType: 'image/jpeg', data: tileBase64 } }] }],
+    generationConfig: { responseModalities: ['IMAGE'] }
+  };
+
+  const res = await fetchWithRetry(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  });
+
+  const imagePart = res?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
+  return imagePart?.inlineData?.data || tileBase64;
+}
+
+async function executeUltraUpscale(targetFactor = 4) {
+  if (!currentBase64Image) return;
+  pushUndo();
+
+  const totalPasses = Math.max(1, Math.round(Math.log2(targetFactor)));
+  let workingBase64 = currentBase64Image;
+  setLoading(true, currentLang === 'fa' ? 'ارتقای Ultra 4X+ در چند گذر...' : 'Ultra 4X+ multi-pass upscale...');
+
+  try {
+    for (let pass = 1; pass <= totalPasses; pass++) {
+      el.loadingText.textContent = currentLang === 'fa'
+        ? `ارتقای Ultra — گذر ${pass} از ${totalPasses}`
+        : `Ultra upscale — pass ${pass} of ${totalPasses}`;
+
+      const img = await createImageFromBase64(workingBase64);
+      const w = img.width;
+      const h = img.height;
+      const newW = w * 2;
+      const newH = h * 2;
+
+      const baseCanvas = document.createElement('canvas');
+      baseCanvas.width = newW;
+      baseCanvas.height = newH;
+      const baseCtx = baseCanvas.getContext('2d');
+      baseCtx.imageSmoothingEnabled = true;
+      baseCtx.imageSmoothingQuality = 'high';
+      baseCtx.drawImage(img, 0, 0, newW, newH);
+
+      const resultCanvas = document.createElement('canvas');
+      resultCanvas.width = newW;
+      resultCanvas.height = newH;
+      const rCtx = resultCanvas.getContext('2d');
+      rCtx.drawImage(baseCanvas, 0, 0);
+
+      const grid = Math.max(w, h) <= 1400 ? 3 : 2;
+      const tiles = buildUltraTiles(w, h, grid, 0.16);
+
+      const processedBase64Tiles = await Promise.all(tiles.map(async (tile) => {
+        const tileCanvas = document.createElement('canvas');
+        tileCanvas.width = tile.sw;
+        tileCanvas.height = tile.sh;
+        const tCtx = tileCanvas.getContext('2d');
+        tCtx.drawImage(img, tile.sx, tile.sy, tile.sw, tile.sh, 0, 0, tile.sw, tile.sh);
+        const tileBase64 = tileCanvas.toDataURL('image/jpeg', 0.95).split(',')[1];
+        const enhancedBase64 = await processUltraTile(tileBase64, pass, totalPasses);
+        return { tile, enhancedBase64 };
+      }));
+
+      const processedImages = await Promise.all(processedBase64Tiles.map(item =>
+        createImageFromBase64(item.enhancedBase64).then(image => ({ tile: item.tile, image }))
+      ));
+
+      processedImages.forEach(({ tile, image }) => {
+        rCtx.drawImage(image, 0, 0, image.width, image.height, tile.dx, tile.dy, tile.dw, tile.dh);
+      });
+
+      rCtx.globalCompositeOperation = 'color';
+      rCtx.drawImage(baseCanvas, 0, 0);
+      rCtx.globalCompositeOperation = 'source-over';
+      rCtx.globalAlpha = 0.16;
+      rCtx.drawImage(baseCanvas, 0, 0);
+      rCtx.globalAlpha = 1;
+
+      el.canvas.width = newW;
+      el.canvas.height = newH;
+      el.wrapper.style.aspectRatio = `${newW} / ${newH}`;
+      el.ctx.clearRect(0, 0, newW, newH);
+      el.ctx.drawImage(resultCanvas, 0, 0);
+
+      workingBase64 = resultCanvas.toDataURL('image/jpeg', 0.95).split(',')[1];
+    }
+
+    currentBase64Image = workingBase64;
+    addToHistory(currentBase64Image);
+    showToast(currentLang === 'fa' ? 'ارتقای Ultra 4X+ با موفقیت انجام شد.' : 'Ultra 4X+ upscale completed.', 'success');
+  } catch (e) {
+    console.error(e);
+    showToast(currentLang === 'fa' ? 'خطا در ارتقای Ultra 4X+.' : 'Ultra 4X+ upscale failed.', 'error');
+  } finally {
+    setLoading(false);
+  }
+}
+
+function createImageFromBase64(base64){return new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=reject;img.src=`data:image/jpeg;base64,${base64}`})}
+
+el.btnOpenJsonModal.addEventListener('click',()=>toggleJsonModal(true));
+el.btnGenerateJson.addEventListener('click',async()=>{
+  const idea=el.prompt.value.trim(); if(!idea&&!uploadedBase64Image)return showToast(currentLang==='fa'?'لطفا ایده‌ای بنویسید یا عکسی آپلود کنید.':'Please enter an idea or upload an image.','error');
+  const expand=el.jsonExpandToggle.checked; el.btnGenerateJson.innerHTML='<i class="fa-solid fa-spinner fa-spin"></i>'; el.jsonOutput.value=currentLang==='fa'?'در حال معماری ساختار JSON...':'Architecting JSON structure...'; el.btnCopyJson.classList.add('hidden'); el.btnApplyJson.classList.add('hidden'); lastGeneratedJsonBlueprint=null;
+  try{
+    const promptInstruction=`You are a Master Prompt Engineer. Create a highly detailed and comprehensive JSON structure for an image generation prompt based on the following:\nBase Idea: "${idea}"\nAspect Ratio: "${el.ratio.value}"\nArt Style: "${el.style.value}" (If "AUTO", determine the most fitting style)\nCamera/Lens: "${el.camera.value}" (If "AUTO", determine the most fitting perspective)\nLighting: "${el.lighting.value}" (If "AUTO", determine the most fitting lighting)\nNegative Constraints: "${el.negative.value.trim()}"\nExpand and Enrich Directive: ${expand?'TRUE. Use your creativity to deeply expand the core idea. Add rich atmospheric details, emotional context, precise textures, and intricate storytelling elements to make it a masterpiece.':'FALSE. Strictly structure the provided idea without adding new concepts. Just reformat it beautifully.'}\nOutput STRICTLY in this JSON format and NOTHING else:\n{\n "meta": { "title": "A catchy title", "ratio": "..." },\n "structured_prompt": { "subject_and_action": "...", "environment_and_setting": "...", "lighting_and_atmosphere": "...", "camera_and_perspective": "...", "style_and_medium": "..." },\n "master_prompt_string": "The ultimate combined prompt string combining all elements seamlessly for a text-to-image AI",\n "negative_prompt_string": "The complete negative prompt including user constraints and general bad-quality terms"\n}`;
+    const parts=[{text:promptInstruction}]; if(uploadedBase64Image){parts.push({text:'\nReference image(s) are also provided (in order, with roles). Deeply analyze ALL of them and incorporate their core visual DNA, referring to them as reference image 1, 2... into the JSON prompt structure appropriately.'});refPartsLabeled().forEach(p=>parts.push(p))}
+    const url=TEXT_MODEL_URL(); const payload={contents:[{parts}],generationConfig:{responseMimeType:'application/json'}};
+    const result=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    const parsedJson=JSON.parse(result.candidates[0].content.parts[0].text); el.jsonOutput.value=JSON.stringify(parsedJson,null,4); lastGeneratedJsonBlueprint=parsedJson; el.btnCopyJson.classList.remove('hidden'); el.btnApplyJson.classList.remove('hidden'); showToast(currentLang==='fa'?'نقشه JSON با موفقیت تولید شد.':'JSON Blueprint generated successfully.','success');
+  }catch(e){console.error(e);el.jsonOutput.value=currentLang==='fa'?'خطا در تولید JSON.':'Error generating JSON.';showToast('JSON generation failed.','error')}finally{el.btnGenerateJson.innerHTML=translations[currentLang]['btn-generate-json']}
+});
+el.btnCopyJson.addEventListener('click',()=>copyText(el.jsonOutput.value));
+el.btnApplyJson.addEventListener('click',()=>{try{const blueprint=lastGeneratedJsonBlueprint||JSON.parse(el.jsonOutput.value);const masterPrompt=blueprint?.master_prompt_string||Object.values(blueprint?.structured_prompt||{}).filter(Boolean).join(', ');const negativePrompt=blueprint?.negative_prompt_string||'';if(!masterPrompt)throw new Error('No master prompt');el.prompt.value=masterPrompt;if(negativePrompt)el.negative.value=negativePrompt;toggleJsonModal(false);saveSession();showToast(currentLang==='fa'?'پرامپت از JSON اعمال شد.':'Prompt applied from JSON.','success')}catch(e){showToast(currentLang==='fa'?'JSON معتبر برای اعمال پیدا نشد.':'No valid JSON found to apply.','error')}});
+
+
+const HELP_DATA={
+  fa:{
+    sections:[
+      {title:'شروع سریع',items:['۱) ایده را در بخش «تصویر ذهنی» بنویسید یا یک عکس مرجع آپلود کنید.','۲) اگر مطمئن نیستید چه بنویسید، از «ایده‌پردازی»، «دکتر پرامپت» یا «نقشه JSON» استفاده کنید.','۳) نسبت تصویر، استایل، لنز و نور را انتخاب کنید یا روی AUTO بگذارید تا AI تصمیم بگیرد.','۴) روی «آغاز رندرینگ اثر» بزنید؛ خروجی در بوم و آرشیو نشست ذخیره می‌شود.']},
+      {title:'قابلیت‌های VIP',items:['VIP Suite: ابزارهای تجاری‌سازی مثل کمپین، متادیتای فروش، استیتمنت هنری، هویت برند و کالکشن‌ساز.','VIP Strategy Lab: تبدیل ایده به بریف مشتری، کتابچه ثبات استایل، هوک وایرال، کالکشن قابل فروش و A/B تست پرامپت.','AI Image Operations: نورپردازی سینمایی، تعویض بک‌گراند، پاکسازی آرتیفکت، شات محصول، ترمیم چهره و دست، Outpaint و ماکاپ گالری.','Oracle Plaque: تحلیل نشانه‌شناسی، پالت رنگ، نقاط قوت، پیشنهاد بهبود و نقد بی‌پرده اثر.']},
+      {title:'ورک‌فلوهای پیشنهادی',items:['برای فروش پرینت: Prompt Doctor → Generate → Analyze → Print Metadata → Export Pack.','برای کمپین تبلیغاتی: Product Hero Shot → Campaign Pack → Viral Hooks → Gallery Mockup.','برای ساخت سبک ثابت: Reverse Prompt از تصویر مرجع → Consistency Bible → 3 VIP Variations.','برای خروجی بسیار تمیز: Generate → Cleanup → Face & Hands Repair → Seamless/Ultra Upscale.']},
+      {title:'میانبرها و UX',items:['کلید G: تولید تصویر، کلید B: بازکردن ایده‌پردازی، کلید S: بازکردن VIP Suite.','Focus Mode برای تمرکز روی بوم، Undo برای برگشت، Compare برای مقایسه نسخه قبلی و فعلی.','تاریخچه نشست خروجی‌ها را نگه می‌دارد و با کلیک روی هر تصویر می‌توانید آن را برگردانید.','Drag & Drop برای آپلود سریع تصویر مرجع فعال است.']}
+    ],
+    faq:[
+      ['آیا روش API تغییر کرده؟','خیر. تمام ابزارهای جدید همچنان با همان fetchWithRetry و همان الگوی فراخوانی فعلی کار می‌کنند.'],
+      ['API Key را کجا بگذارم؟','داخل کد مقدار const apiKey = "" را با کلید خودتان پر کنید.'],
+      ['چرا بعضی ابزارها قبل از تولید تصویر غیرفعال‌اند؟','ابزارهای تصویری مثل Relight، Cleanup و Upscale باید یک تصویر روی بوم داشته باشند.'],
+      ['تفاوت JSON Blueprint با Prompt Doctor چیست؟','JSON Blueprint ساختار کامل پرامپت می‌سازد؛ Prompt Doctor پرامپت فعلی را نمره‌دهی و اصلاح می‌کند.'],
+      ['VIP Suite برای چیست؟','برای تبدیل یک ابزار تولید تصویر ساده به محصول پولی: کمپین، فروش، برندینگ، کالکشن، متادیتا و ورک‌فلوهای حرفه‌ای.'],
+      ['آیا متن و لوگو داخل تصویر اضافه می‌شود؟','در پرامپت‌های اصلی به‌صورت سخت‌گیرانه از مدل خواسته شده متن، لوگو، واترمارک و امضا تولید نکند.']
+    ]
+  },
+  en:{
+    sections:[
+      {title:'Quick Start',items:['1) Write your idea in The Vision or upload a reference image.','2) If you are unsure, use Ideation, Prompt Doctor or JSON Blueprint.','3) Choose ratio, style, lens and lighting, or keep AUTO for AI decisions.','4) Press Commence Render; the output is saved to canvas and session archive.']},
+      {title:'VIP Features',items:['VIP Suite: commercialization tools such as campaigns, sales metadata, artist statements, brand identity and collection builder.','VIP Strategy Lab: client brief, style consistency bible, viral hooks, sellable collections and prompt A/B testing.','AI Image Operations: cinematic relight, background swap, artifact cleanup, product shot, face/hands repair, outpaint and gallery mockup.','Oracle Plaque: semiotic analysis, palette, strengths, improvements and unfiltered critique.']},
+      {title:'Recommended Workflows',items:['For print sales: Prompt Doctor → Generate → Analyze → Print Metadata → Export Pack.','For ad campaigns: Product Hero Shot → Campaign Pack → Viral Hooks → Gallery Mockup.','For consistent style: Reverse Prompt → Consistency Bible → 3 VIP Variations.','For a clean final: Generate → Cleanup → Face & Hands Repair → Seamless/Ultra Upscale.']},
+      {title:'Shortcuts & UX',items:['G: generate, B: ideation, S: VIP Suite.','Focus Mode isolates the canvas; Undo restores previous states; Compare previews before/after.','Session Archive stores outputs; click any thumbnail to restore it.','Drag & Drop is enabled for quick reference upload.']}
+    ],
+    faq:[
+      ['Did the API method change?','No. New tools still use the same fetchWithRetry and existing API call pattern.'],
+      ['Where do I put the API key?','Set const apiKey = "" to your own key.'],
+      ['Why are some tools disabled before rendering?','Image operations need an image on the canvas first.'],
+      ['JSON Blueprint vs Prompt Doctor?','JSON Blueprint structures a full prompt; Prompt Doctor scores and repairs your current prompt.'],
+      ['What is VIP Suite for?','It turns the app from an image generator into a paid-product toolkit: campaigns, sales, branding, collections and pro workflows.'],
+      ['Will it add text or logos into images?','Core prompts strongly request no text, logos, watermarks or signatures.']
+    ]
+  }
+};
+function renderHelpContent(){
+  if(!el.helpContent)return; const data=HELP_DATA[currentLang]||HELP_DATA.fa;
+  const sectionHtml=data.sections.map(sec=>`<div class="smart-card"><h4 class="text-lg font-serif italic mb-3 text-lux-text">${sec.title}</h4><ul class="space-y-2 text-xs leading-loose">${sec.items.map(i=>`<li class="flex gap-2"><i class="fa-solid fa-diamond text-[7px] mt-2 text-lux-red"></i><span>${i}</span></li>`).join('')}</ul></div>`).join('');
+  const faqHtml=data.faq.map(([q,a])=>`<details class="border border-lux-border bg-lux-surf p-4 group"><summary class="cursor-pointer text-sm font-bold text-lux-text flex items-center justify-between"><span>${q}</span><i class="fa-solid fa-chevron-down text-lux-muted group-open:rotate-180 transition-transform"></i></summary><p class="mt-3 text-xs leading-loose text-lux-muted font-serif">${a}</p></details>`).join('');
+  el.helpContent.innerHTML=`<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">${sectionHtml}</div><h4 class="text-xl font-serif italic mb-3 text-lux-text">${currentLang==='fa'?'سوالات پرتکرار':'FAQ'}</h4><div class="grid grid-cols-1 md:grid-cols-2 gap-3">${faqHtml}</div>`;
+}
+
+const SMART_FEATURES={
+  prompt_doctor:{fa:'دکتر پرامپت',en:'Prompt Doctor',icon:'fa-stethoscope',instruction:'Diagnose and upgrade the user prompt for premium AI image generation. Output JSON: {"score":0-100,"problems":["..."],"improved_prompt":"...","negative_prompt":"...","why_it_sells":"..."}'},
+  variations:{fa:'۳ واریانت VIP',en:'3 VIP Variations',icon:'fa-shuffle',instruction:'Create 3 commercially distinct VIP image prompt variations from the base concept. Each must have a different market angle and visual identity. Output JSON: {"variations":[{"title":"...","prompt":"...","negative":"...","best_for":"...","commercial_angle":"..."}]}'},
+  negative_builder:{fa:'سازنده نگتیو',en:'Negative Builder',icon:'fa-ban',instruction:'Build a strong negative prompt for this concept and selected style. Output JSON: {"negative_prompt":"...","categories":{"quality":"...","anatomy":"...","composition":"...","text_logo":"...","style_conflicts":"..."}}'},
+  campaign_pack:{fa:'پک کمپین VIP',en:'VIP Campaign Pack',icon:'fa-bullhorn',instruction:'Act as a luxury creative director. Create a campaign package for selling this generated artwork/product. Output JSON: {"name":"...","tagline":"...","caption":"...","hashtags":["..."],"ad_copy_short":"...","ad_copy_long":"...","audience":"...","offer_angle":"...","cta":"..."}'},
+  artist_statement:{fa:'استیتمنت هنری',en:'Artist Statement',icon:'fa-feather',instruction:'Write a gallery-grade artist statement and wall plaque for the current concept/image. Output JSON: {"title":"...","artist_statement":"...","wall_label":"...","symbolism":["..."],"curatorial_note":"..."}'},
+  print_metadata:{fa:'متادیتای فروش',en:'Print Metadata',icon:'fa-tags',instruction:'Create marketplace-ready metadata for selling this as digital art/print. Output JSON: {"seo_title":"...","description":"...","tags":["..."],"alt_text":"...","license_note":"...","price_positioning":"...","print_specs":"..."}'},
+  color_script:{fa:'اسکریپت رنگ',en:'Color Script',icon:'fa-palette',instruction:'Design a professional color script and palette plan for this image concept. Output JSON: {"palette":[{"hex":"#000000","role":"...","emotion":"..."}],"mood":"...","prompt_addon":"...","contrast_strategy":"..."}'},
+  composition:{fa:'مهندسی کادر',en:'Composition Engineer',icon:'fa-crop-simple',instruction:'Create a master composition plan: focal point, leading lines, depth, negative space, camera framing. Output JSON: {"composition_prompt":"...","focal_point":"...","depth_plan":"...","mistakes_to_avoid":["..."],"crop_advice":"..."}'},
+  brand_identity:{fa:'هویت برند',en:'Brand Identity',icon:'fa-fingerprint',instruction:'Turn the artwork/concept into a VIP brand identity direction without adding logos to the image. Output JSON: {"brand_name_options":["..."],"visual_principles":["..."],"tone_of_voice":"...","luxury_positioning":"...","prompt_style_rules":"..."}'},
+  consistency_bible:{fa:'کتابچه ثبات استایل',en:'Consistency Bible',icon:'fa-book-atlas',instruction:'Create a reusable style bible so future images stay consistent. Output JSON: {"style_signature":"...","must_keep":["..."],"must_avoid":["..."],"prompt_template":"...","color_rules":"...","camera_rules":"...","lighting_rules":"..."}'},
+  style_match:{fa:'همسان‌سازی استایل',en:'Style Match',icon:'fa-swatchbook',instruction:'Analyze the current prompt/image and create a style-transfer prompt that preserves subject identity while matching a premium cohesive aesthetic. Output JSON: {"style_match_prompt":"...","style_dna":["..."],"identity_lock":"...","negative_prompt":"..."}'},
+  client_brief:{fa:'بریف مشتری',en:'Client Brief',icon:'fa-briefcase',instruction:'Convert this idea into a professional client-ready creative brief. Output JSON: {"objective":"...","deliverables":["..."],"creative_direction":"...","success_criteria":["..."],"revision_questions":["..."],"timeline":"..."}'},
+  viral_hooks:{fa:'هوک‌های وایرال',en:'Viral Hooks',icon:'fa-chart-line',instruction:'Create viral social hooks for publishing the artwork and process. Output JSON: {"hooks":["..."],"short_captions":["..."],"reel_script":"...","thumbnail_text_ideas":["..."],"posting_strategy":"..."}'},
+  collection_builder:{fa:'کالکشن‌ساز',en:'Collection Builder',icon:'fa-layer-group',instruction:'Expand the concept into a coherent sellable collection/series. Output JSON: {"collection_title":"...","series_concept":"...","pieces":[{"title":"...","prompt":"...","role_in_series":"..."}],"release_strategy":"..."}'},
+  prompt_translator:{fa:'ترجمه پرامپت VIP',en:'VIP Prompt Translator',icon:'fa-language',instruction:'Translate the prompt into polished English optimized for image generation while preserving Persian nuance if present. Output JSON: {"english_prompt":"...","persian_summary":"...","negative_prompt":"...","translation_notes":"..."}'},
+  art_director_score:{fa:'امتیاز مدیر هنری',en:'Art Director Score',icon:'fa-star-half-stroke',instruction:'Score the current concept/image like a senior art director and propose concrete improvements. Output JSON: {"overall_score":0-100,"scores":{"composition":0,"lighting":0,"marketability":0,"originality":0},"fixes":["..."],"next_prompt":"..."}'},
+  storyboard:{fa:'استوری‌بورد',en:'Storyboard',icon:'fa-film',instruction:'Create a 6-shot storyboard based on this concept for reels/ads/video generation. Output JSON: {"shots":[{"shot":1,"visual":"...","camera":"...","motion":"...","prompt":"..."}],"music_mood":"...","edit_rhythm":"..."}'},
+  licensing_pack:{fa:'پک لایسنس',en:'Licensing Pack',icon:'fa-file-contract',instruction:'Create a simple licensing and usage pack for selling the artwork. Output JSON: {"standard_license":"...","extended_license":"...","usage_limits":"...","buyer_faq":[{"q":"...","a":"..."}],"disclaimer":"..."}'},
+  prompt_ab_test:{fa:'A/B تست پرامپت',en:'Prompt A/B Test',icon:'fa-vials',instruction:'Generate two high-quality prompt strategies A and B and predict which will perform better. Output JSON: {"A":{"prompt":"...","why":"..."},"B":{"prompt":"...","why":"..."},"winner":"A or B","test_plan":"..."}'}
+};
+function renderSmartQuickGrid(){ if(!el.smartQuickGrid)return; el.smartQuickGrid.innerHTML=''; Object.entries(SMART_FEATURES).forEach(([key,f])=>{const b=document.createElement('button');b.className='micro-btn';b.innerHTML=`<span>${currentLang==='fa'?f.fa:f.en}</span><i class="fa-solid ${f.icon}"></i>`;b.onclick=()=>runSmartFeature(key);el.smartQuickGrid.appendChild(b)}); }
+async function runSmartFeature(key){
+  const f=SMART_FEATURES[key]; if(!f)return; toggleSmartModal(true); el.smartOutput.value=currentLang==='fa'?'در حال اجرای ابزار هوشمند...':'Running smart tool...'; lastSmartJson=null;
+  try{
+    const context=`Language for explanatory fields: ${currentLang==='fa'?'Persian':'English'}\nBase prompt: ${el.prompt.value.trim()||'No prompt'}\nNegative: ${el.negative.value.trim()||'None'}\nRatio: ${el.ratio.value}\nStyle: ${el.style.value}\nCamera: ${el.camera.value}\nLighting: ${el.lighting.value}`;
+    const parts=[{text:`${f.instruction}\n\nContext:\n${context}\nReturn JSON only.`}]; if(currentBase64Image){parts.push({text:'\nCurrent canvas image is provided. Analyze it and adapt the output to the actual image.'});parts.push({inlineData:{mimeType:'image/jpeg',data:currentBase64Image}})} else if(uploadedBase64Image){parts.push({text:'\nReference image(s) are provided in order. Analyze them all as visual DNA.'});refPartsLabeled().forEach(p=>parts.push(p))}
+    const url=TEXT_MODEL_URL(); const payload={contents:[{parts}],generationConfig:{responseMimeType:'application/json'}};
+    const result=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    lastSmartJson=JSON.parse(result.candidates[0].content.parts[0].text); el.smartOutput.value=JSON.stringify(lastSmartJson,null,2); showToast(currentLang==='fa'?'ابزار هوشمند آماده است.':'Smart feature ready.','success');
+  }catch(e){console.error(e); el.smartOutput.value=currentLang==='fa'?'خطا در اجرای ابزار هوشمند.':'Smart feature failed.'; showToast('Smart feature failed.','error')}
+}
+el.btnSmartOpen.addEventListener('click',()=>toggleSmartModal(true));
+el.btnHelpOpen.addEventListener('click',()=>toggleHelpModal(true));
+el.btnSmartCopy.addEventListener('click',()=>copyText(el.smartOutput.value));
+el.btnSmartApply.addEventListener('click',()=>{try{const j=lastSmartJson||JSON.parse(el.smartOutput.value); const prompt=j.improved_prompt||j.prompt||j.composition_prompt||j.prompt_addon||j.variations?.[0]?.prompt||j.master_prompt_string; const neg=j.negative_prompt||j.variations?.[0]?.negative; if(prompt)el.prompt.value=prompt; if(neg)el.negative.value=neg; saveSession(); showToast(currentLang==='fa'?'خروجی هوشمند اعمال شد.':'Smart output applied.','success')}catch(e){showToast(currentLang==='fa'?'چیزی برای اعمال نیست.':'Nothing to apply.','error')}});
+document.querySelectorAll('.smart-action').forEach(btn=>btn.addEventListener('click',()=>runSmartFeature(btn.dataset.smart)));
+
+const editPrompts={
+  relight:'CINEMATIC RELIGHT: Keep the exact subject, identity, pose, composition and style. Only improve lighting into premium cinematic lighting with controlled highlights, realistic shadows, depth, no text, no watermark.',
+  background:'BACKGROUND SWAP: Keep the main subject perfectly intact and replace only the background with an elegant premium studio/gallery environment that fits the image. Preserve edges, no text, no logos, no watermark.',
+  cleanup:'CLEANUP AND RETOUCH: Remove artifacts, noise, glitches, broken details, unwanted text, watermark, signature and messy edges. Preserve the image content exactly. Natural high-end finish.',
+  product:'PRODUCT HERO SHOT: Transform this into a premium product/brand hero shot while preserving the core object/subject. Add refined studio lighting, luxury set design, commercial polish. No text or logos.',
+  hands:'FACE AND HANDS REPAIR: Preserve the full image, identity, pose, style and composition. Only correct distorted hands, fingers, eyes, facial asymmetry and anatomy artifacts. No beautification that changes identity. No text, no watermark.',
+  outpaint:'SMART OUTPAINT: Extend the canvas naturally beyond the existing borders while preserving perspective, lighting, style and subject. Add plausible surrounding environment. No duplicated subjects, no text, no watermark.',
+  season:'SEASON AND MOOD SHIFT: Preserve the subject and composition but transform atmosphere into a premium seasonal/mood variation with coherent weather, color grading and lighting. No text, no watermark.',
+  mockup:'GALLERY MOCKUP: Place the artwork/concept into a luxurious gallery or premium interior mockup, museum lighting, tasteful frame/presentation, commercial portfolio quality. No readable text, no logos.',
+  cinematic_grade:'CINEMATIC COLOR GRADE: Preserve content exactly. Apply refined filmic color grading, contrast, highlight rolloff, subtle grain and premium editorial finish. No new objects, no text.',
+  texture_boost:'MATERIAL TEXTURE BOOST: Preserve composition and identity. Improve tactile material details, fabric, skin, metal, glass, paper or paint texture while staying natural and artifact-free. No text.',
+  ad_variant:'AD CREATIVE VARIANT: Preserve main subject but re-stage as a polished advertising visual with luxury negative space, premium lighting, high conversion composition. No words, no logos.',
+  miniature:'MINIATURE DIORAMA: Transform the image into an ultra-detailed miniature diorama / tilt-shift collectible scene while preserving subject identity and composition logic. No text.'
+};
+document.querySelectorAll('.image-edit').forEach(btn=>btn.addEventListener('click',()=>executeImageEdit(editPrompts[btn.dataset.edit],currentLang==='fa'?'اجرای ویرایش تصویری هوشمند...':'Running AI image operation...')));
+
+document.querySelectorAll('.portal-btn').forEach(btn=>btn.addEventListener('click',()=>executeImageEdit(btn.getAttribute('data-prompt'),currentLang==='fa'?'اجرای پروتکل تبدیل...':'Executing override protocol...')));
+
+el.fileUpload.addEventListener('change',async function(e){const files=[...(e.target.files||[])];el.fileUpload.value='';await addRefFiles(files)});
+el.uploadZone.parentElement.addEventListener('click',e=>{const t=e.target.closest('[data-ref-x],[data-ref-up],#ref-add');if(!t)return;e.preventDefault();e.stopPropagation();
+  if(t.id==='ref-add')return el.fileUpload.click();
+  if(t.dataset.refX!==undefined){refImages.splice(+t.dataset.refX,1);syncRefs();return}
+  const k=+t.dataset.refUp;[refImages[k-1],refImages[k]]=[refImages[k],refImages[k-1]];syncRefs()});
+el.uploadZone.parentElement.addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.refRole!==undefined){refImages[+t.dataset.refRole].role=t.value}else if(t.id==='ref-in-edits'){window.__refInEdits=t.checked}});
+document.addEventListener('paste',e=>{const fs=[...(e.clipboardData&&e.clipboardData.files||[])].filter(f=>/^image\//.test(f.type));if(!fs.length)return;e.preventDefault();addRefFiles(fs)});
+el.uploadZone.addEventListener('dragover',e=>{e.preventDefault();el.uploadZone.classList.add('dragover')}); el.uploadZone.addEventListener('dragleave',()=>el.uploadZone.classList.remove('dragover')); el.uploadZone.addEventListener('drop',e=>{e.preventDefault();el.uploadZone.classList.remove('dragover'); if(e.dataTransfer.files?.length){addRefFiles(e.dataTransfer.files)}});
+el.btnClearUpload.addEventListener('click',e=>{e.stopPropagation();e.preventDefault();refImages=[];el.fileUpload.value='';syncRefs()});
+el.btnReversePrompt.addEventListener('click',async(e)=>{e.stopPropagation();e.preventDefault();if(!uploadedBase64Image)return;setLoading(true,currentLang==='fa'?'کالبدشکافی لایه‌های بصری...':'Deconstructing visual layers...');try{const url=TEXT_MODEL_URL();const payload={contents:[{parts:[{text:refImages.length>1?"Write ONE image prompt that merges all attached reference images into one scene, saying what comes from each (reference image 1, 2...). JSON only: {'extracted_prompt': '...'}":"Describe image as prompt JSON only: {'extracted_prompt': '...'}"},...refPartsLabeled()]}],generationConfig:{responseMimeType:'application/json'}};const result=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});el.prompt.value=JSON.parse(result.candidates[0].content.parts[0].text).extracted_prompt;saveSession();showToast(currentLang==='fa'?'دی‌ان‌ای تصویر استخراج شد.':'Image DNA extracted.','success')}catch(err){showToast('Reverse prompt failed.','error')}finally{setLoading(false)}});
+el.btnEnhancePrompt.addEventListener('click',async()=>{const currentText=el.prompt.value.trim();if(!currentText)return;setLoading(true,currentLang==='fa'?'ارتقای ساختار ادبی پرامپت...':'Elevating literary structure...');try{const url=TEXT_MODEL_URL();const payload={contents:[{parts:[{text:`Expand to professional detailed prompt: ${currentText}. Output JSON: {"enhanced_prompt": "..."}` }]}],generationConfig:{responseMimeType:'application/json'}};const result=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});el.prompt.value=JSON.parse(result.candidates[0].content.parts[0].text).enhanced_prompt;saveSession();showToast(currentLang==='fa'?'پرامپت با موفقیت فاخر شد.':'Prompt elevated successfully.','success')}catch(err){showToast('Enhancement failed.','error')}finally{setLoading(false)}});
+
+el.btnAnalyze.addEventListener('click',async()=>{if(!currentBase64Image)return;setLoading(true,currentLang==='fa'?'تفسیر مفاهیم عمیق...':'Translating deep concepts...');try{const url=TEXT_MODEL_URL();const payload={contents:[{parts:[{text:`Analyze image in ${currentLang==='fa'?'Persian':'English'} JSON: {"story":"...", "colors":["#hex1","#hex2"], "strengths":["..."], "improvements":["..."], "market_fit":"..."}`},{inlineData:{mimeType:'image/jpeg',data:currentBase64Image}}]}],generationConfig:{responseMimeType:'application/json'}};const result=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const data=JSON.parse(result.candidates[0].content.parts[0].text);el.oracleStory.textContent=data.story||'';el.oracleColors.innerHTML='';(data.colors||[]).forEach(c=>{const block=document.createElement('div');block.className='w-7 h-7 border border-lux-border cursor-pointer hover:scale-110 transition-transform';block.style.backgroundColor=c;block.title=c;block.onclick=()=>copyText(c);el.oracleColors.appendChild(block)});el.oracleExtra.innerHTML='';[['strengths',currentLang==='fa'?'نقاط قوت':'Strengths'],['improvements',currentLang==='fa'?'پیشنهاد بهبود':'Improvements'],['market_fit',currentLang==='fa'?'پتانسیل بازار':'Market Fit']].forEach(([k,t])=>{if(!data[k])return;const box=document.createElement('div');box.className='smart-card text-xs leading-relaxed';box.innerHTML=`<span class="text-[8px] uppercase tracking-[.18em] text-lux-muted font-bold block mb-2">${t}</span><div class="font-serif">${Array.isArray(data[k])?data[k].map(x=>'• '+x).join('<br>'):data[k]}</div>`;el.oracleExtra.appendChild(box)});el.oraclePlaceholder.classList.add('hidden');el.oracleContent.classList.remove('hidden');el.oracleContent.classList.add('flex')}catch(e){console.error(e);showToast('Analysis failed.','error')}finally{setLoading(false)}});
+el.btnRoast.addEventListener('click',async()=>{if(!currentBase64Image)return;setLoading(true,currentLang==='fa'?'نقادی بی‌رحمانه اثر...':'Brutalizing composition...');try{const url=TEXT_MODEL_URL();const langStr=currentLang==='fa'?'Persian':'English';const payload={contents:[{parts:[{text:`Roast this image harshly but usefully as an art critic in ${langStr} JSON: {'roast': '...'}`},{inlineData:{mimeType:'image/jpeg',data:currentBase64Image}}]}],generationConfig:{responseMimeType:'application/json'}};const result=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});el.oracleRoastText.textContent=JSON.parse(result.candidates[0].content.parts[0].text).roast;el.oracleRoastBox.classList.remove('hidden')}catch(err){showToast('Critique failed.','error')}finally{setLoading(false)}});
+
+el.btnGenerateIdeas.addEventListener('click',async()=>{const seed=el.seedInput.value.trim();if(!seed)return;el.btnGenerateIdeas.innerHTML='<i class="fa-solid fa-spinner fa-spin"></i>';try{const url=TEXT_MODEL_URL();const payload={contents:[{parts:[{text:seed}]}],systemInstruction:{parts:[{text:`Generate 3 concepts in ${currentLang}. JSON: {"ideas":["1","2","3"]}`}]},generationConfig:{responseMimeType:'application/json'}};const result=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const ideas=JSON.parse(result.candidates[0].content.parts[0].text).ideas;el.ideasContainer.innerHTML='';ideas.forEach(idea=>{const block=document.createElement('div');block.className='border-b border-lux-border p-3 text-xs text-lux-text cursor-pointer hover:bg-lux-text hover:text-lux-bg transition-colors font-serif italic';block.textContent=idea;block.onclick=()=>{el.prompt.value=idea;toggleBrainstormModal(false);saveSession()};el.ideasContainer.appendChild(block)});el.ideasContainer.classList.remove('hidden')}catch(e){showToast('Ideation failed.','error')}finally{el.btnGenerateIdeas.innerHTML=translations[currentLang]['btn-generate-ideas']}});
+el.btnGenerateMoodboard.addEventListener('click',()=>runSmartFeature('color_script'));
+
+el.btnDenoise.addEventListener('click',()=>processLocalFilter('denoise')); el.btnSharpen.addEventListener('click',()=>processLocalFilter('sharpen')); el.btnClarity.addEventListener('click',()=>processLocalFilter('clarity')); el.btnAiUpscale.addEventListener('click',()=>executeUpscale('standard')); el.btnAiUpscaleSeamless.addEventListener('click',()=>executeUpscale('seamless')); el.btnAiUpscaleUltra.addEventListener('click',()=>executeUltraUpscale(4));
+el.btnDownload.addEventListener('click',()=>tpSaveCurrent());
+el.btnExportPack.addEventListener('click',()=>{if(!currentBase64Image)return;downloadBase64(currentBase64Image,`NanoAtelier-Master-${Date.now()}.jpg`);runSmartFeature('print_metadata');showToast(currentLang==='fa'?'تصویر دانلود شد؛ متادیتا هم آماده می‌شود.':'Image downloaded; metadata is being prepared.','success')});
+el.btnUndo.addEventListener('click',()=>{const b64=undoStack.pop(); if(b64)drawImageToCanvas(b64,'AUTO',false); el.btnUndo.disabled=undoStack.length===0});
+el.btnCompare.addEventListener('mousedown',()=>{if(compareBase64)drawImageToCanvas(compareBase64,'AUTO',false)}); el.btnCompare.addEventListener('mouseup',()=>{if(currentBase64Image)drawImageToCanvas(currentBase64Image,'AUTO',false)});
+el.btnBrainstorm.addEventListener('click',()=>toggleBrainstormModal(true)); document.getElementById('btn-focus').addEventListener('click',()=>document.body.classList.toggle('focus-mode')); document.getElementById('btn-clear-history').addEventListener('click',()=>{imageHistory=[];renderHistory();el.historySection.classList.add('hidden');localStorage.removeItem('nano-session')});
+document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{const m={cinematic:'cinematic composition, dramatic lighting, film still, rich atmosphere',luxury:'luxury editorial, premium materials, refined art direction, elegant minimal branding-free composition',minimal:'minimal composition, negative space, clean forms, gallery-grade restraint',surreal:'surreal poetic atmosphere, dream logic, impossible yet coherent visual metaphor'};el.prompt.value=(el.prompt.value.trim()?el.prompt.value.trim()+', ':'')+m[ch.dataset.quick];saveSession()}));
+[el.prompt,el.negative,el.camera,el.lighting,el.style,el.ratio].forEach(x=>x.addEventListener('change',saveSession));
+document.addEventListener('keydown',e=>{if(e.target.matches('input,textarea'))return; if(e.key.toLowerCase()==='g')el.btnGen.click(); if(e.key.toLowerCase()==='b')toggleBrainstormModal(true); if(e.key.toLowerCase()==='s')toggleSmartModal(true); if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();el.btnUndo.click()}});
+window.addEventListener('DOMContentLoaded',()=>{restoreSession();changeLanguage(currentLang);renderSmartQuickGrid();});
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a178ab0c2d2e9fc3',t:'MTc4MzQ0NjM4MQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+
+<!-- NANO BRUSH EDITOR ADD-ON: appended only; existing API pipeline and original code remain untouched. -->
+<style id="nano-brush-editor-style">
+  .nano-brush-open-btn{position:relative;overflow:hidden}.nano-brush-open-btn::after{content:'';position:absolute;inset:-40%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.22),transparent);transform:translateX(-130%) rotate(18deg);transition:transform .7s cubic-bezier(.16,1,.3,1)}.nano-brush-open-btn:hover::after{transform:translateX(130%) rotate(18deg)}
+  #nano-brush-modal{position:fixed;inset:0;z-index:75;background:var(--bg-primary);display:none;opacity:0;pointer-events:none;transition:opacity .35s cubic-bezier(.16,1,.3,1)}
+  #nano-brush-modal.nano-open{display:flex;opacity:1;pointer-events:auto}
+  .nano-brush-shell{width:100%;height:100%;padding:16px;display:grid;grid-template-columns:minmax(250px,330px) minmax(0,1fr);gap:16px;color:var(--text-primary)}
+  .nano-brush-panel{background:var(--bg-secondary);border:1px solid var(--border-subtle);box-shadow:0 24px 80px rgba(0,0,0,.08);position:relative;overflow:hidden}.nano-brush-panel::before{content:'';position:absolute;inset:5px;border:1px solid var(--border-subtle);opacity:.42;pointer-events:none}
+  [data-theme="dark"] .nano-brush-panel{box-shadow:0 24px 90px rgba(0,0,0,.35)}
+  .nano-brush-sidebar{padding:22px;display:flex;flex-direction:column;gap:16px;overflow-y:auto}.nano-brush-stage{padding:16px;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;overflow:hidden}
+  .nano-brush-canvas-wrap{position:relative;max-width:100%;max-height:100%;width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--canvas-bg);border:1px solid var(--border-subtle);touch-action:none;overflow:hidden}
+  .nano-brush-stack{position:relative;display:block;max-width:100%;max-height:100%;box-shadow:0 18px 55px rgba(0,0,0,.18);line-height:0}.nano-brush-stack canvas{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;touch-action:none}.nano-brush-stack canvas:first-child{position:relative}
+  #nano-brush-overlay-canvas{cursor:crosshair}.nano-brush-field{border:1px solid var(--border-subtle);background:var(--bg-primary);padding:11px 12px;color:var(--text-primary);width:100%;font-size:12px;line-height:1.8;resize:vertical;min-height:104px}.nano-brush-field:focus{border-color:var(--accent-red)!important;outline:none;box-shadow:0 0 0 3px rgba(158,71,71,.08)}
+  .nano-brush-label{font-size:8px;font-weight:900;text-transform:uppercase;letter-spacing:.2em;color:var(--text-secondary);display:block;margin-bottom:7px}.nano-brush-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.nano-brush-tool,.nano-brush-preset,.nano-brush-action{border:1px solid var(--border-subtle);background:var(--bg-secondary);color:var(--text-primary);min-height:38px;padding:9px 10px;font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.12em;display:flex;align-items:center;justify-content:center;gap:7px;transition:all .25s ease}.nano-brush-tool:hover,.nano-brush-preset:hover,.nano-brush-action:hover{border-color:var(--accent-red);background:var(--text-primary);color:var(--bg-primary)}.nano-brush-tool.nano-active,.nano-brush-preset.nano-active{border-color:var(--accent-red);color:var(--accent-red);box-shadow:inset 0 0 0 1px var(--accent-red)}
+  .nano-brush-swatch{width:28px;height:28px;border-radius:999px;border:2px solid var(--bg-secondary);box-shadow:0 0 0 1px var(--border-subtle);cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}.nano-brush-swatch:hover{transform:translateY(-2px) scale(1.04)}.nano-brush-swatch.nano-active{box-shadow:0 0 0 2px var(--accent-red),0 8px 20px rgba(0,0,0,.18)}
+  .nano-brush-range{width:100%;accent-color:var(--accent-red);cursor:pointer}.nano-brush-meter{font-size:10px;font-weight:900;color:var(--text-primary);min-width:36px;text-align:left}.nano-brush-mini{font-size:9px;color:var(--text-secondary);line-height:1.8}.nano-brush-divider{height:1px;background:var(--border-subtle);width:100%;margin:2px 0}.nano-brush-close{position:absolute;top:18px;inset-inline-end:18px;width:40px;height:40px;border:1px solid var(--border-subtle);background:var(--bg-secondary);z-index:5;color:var(--text-primary)}.nano-brush-close:hover{background:var(--text-primary);color:var(--bg-primary)}
+  .nano-brush-floating{position:absolute;top:18px;left:18px;z-index:8;display:flex;gap:8px;align-items:center;direction:ltr}.nano-brush-chip{background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--border-subtle);padding:8px 10px;font-size:9px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--text-primary)}
+  @media (max-width: 900px){.nano-brush-shell{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);padding:10px}.nano-brush-sidebar{max-height:42vh;padding:18px}.nano-brush-stage{min-height:50vh;padding:10px}.nano-brush-floating{top:10px;left:10px}.nano-brush-close{top:10px;inset-inline-end:10px}.nano-brush-tool,.nano-brush-preset,.nano-brush-action{flex:1 1 calc(50% - 8px)}}
+</style>
+
+<div id="nano-brush-modal" aria-hidden="true">
+  <button type="button" id="nano-brush-close" class="nano-brush-close" title="Close"><i class="fa-solid fa-xmark"></i></button>
+  <div class="nano-brush-shell">
+    <aside class="nano-brush-panel nano-brush-sidebar custom-scrollbar">
+      <div>
+        <div class="text-[10px] font-bold uppercase tracking-[.24em] text-lux-muted mb-1">NANO MASK ATELIER</div>
+        <h3 class="font-serif italic text-2xl text-lux-text" id="nano-brush-title">قلم و پاک‌کن ویرایش</h3>
+        <p class="nano-brush-mini mt-3" id="nano-brush-help">روی تصویر با قلم رنگی ناحیه هدف را مشخص کن، دستور دقیق بده و همان تصویر با همان پایپ‌لاین API ویرایش می‌شود.</p>
+      </div>
+      <div class="nano-brush-divider"></div>
+
+      <div>
+        <span class="nano-brush-label" id="nano-tool-label">ابزار</span>
+        <div class="nano-brush-row">
+          <button type="button" class="nano-brush-tool nano-active" id="nano-tool-brush"><i class="fa-solid fa-pen-nib"></i><span>قلم</span></button>
+          <button type="button" class="nano-brush-tool" id="nano-tool-eraser"><i class="fa-solid fa-eraser"></i><span>پاک‌کن</span></button>
+        </div>
+      </div>
+
+      <div>
+        <span class="nano-brush-label" id="nano-color-label">رنگ قلم</span>
+        <div class="nano-brush-row" id="nano-color-swatches"></div>
+      </div>
+
+      <div>
+        <div class="nano-brush-row" style="justify-content:space-between"><span class="nano-brush-label" id="nano-brush-size-label">سایز قلم</span><span class="nano-brush-meter" id="nano-brush-size-value">28px</span></div>
+        <input id="nano-brush-size" class="nano-brush-range" type="range" min="2" max="96" value="28" />
+      </div>
+
+      <div>
+        <div class="nano-brush-row" style="justify-content:space-between"><span class="nano-brush-label" id="nano-eraser-size-label">سایز پاک‌کن</span><span class="nano-brush-meter" id="nano-eraser-size-value">34px</span></div>
+        <input id="nano-eraser-size" class="nano-brush-range" type="range" min="4" max="140" value="34" />
+        <div class="nano-brush-row mt-2">
+          <button type="button" class="nano-brush-tool nano-active" id="nano-erase-stroke"><i class="fa-solid fa-bezier-curve"></i><span>حذف استروک</span></button>
+          <button type="button" class="nano-brush-tool" id="nano-erase-area"><i class="fa-solid fa-circle-dot"></i><span>حذف منطقه</span></button>
+        </div>
+      </div>
+
+      <div class="nano-brush-divider"></div>
+      <div>
+        <span class="nano-brush-label" id="nano-presets-label">پریست / دستور</span>
+        <div class="grid grid-cols-1 gap-2" id="nano-presets">
+          <button type="button" class="nano-brush-preset" data-mode="remove"><i class="fa-solid fa-scissors"></i><span>پاک کردن انتخاب</span></button>
+          <button type="button" class="nano-brush-preset" data-mode="add"><i class="fa-solid fa-plus"></i><span>اضافه کردن به ناحیه</span></button>
+          <button type="button" class="nano-brush-preset" data-mode="change"><i class="fa-solid fa-wand-magic-sparkles"></i><span>تغییر/بازطراحی ناحیه</span></button>
+          <button type="button" class="nano-brush-preset" data-mode="insert"><i class="fa-solid fa-door-open"></i><span>وارد کردن به فضا</span></button>
+          <button type="button" class="nano-brush-preset" data-mode="custom"><i class="fa-solid fa-align-left"></i><span>دستور با جزئیات</span></button>
+        </div>
+      </div>
+
+      <div>
+        <span class="nano-brush-label" id="nano-instruction-label">دستور ویرایش</span>
+        <textarea id="nano-brush-instruction" class="nano-brush-field" placeholder="مثلاً: فقط ناحیه رنگی را حذف کن و با بافت طبیعی پس‌زمینه پر کن..."></textarea>
+      </div>
+
+      <div class="nano-brush-row">
+        <button type="button" id="nano-brush-undo" class="nano-brush-action"><i class="fa-solid fa-rotate-left"></i><span>Undo</span></button>
+        <button type="button" id="nano-brush-clear" class="nano-brush-action"><i class="fa-solid fa-trash-can"></i><span>پاکسازی مارک‌ها</span></button>
+      </div>
+      <button type="button" id="nano-brush-apply" class="nano-brush-action" style="min-height:48px;background:var(--accent-green);color:#fff;border-color:var(--accent-green)"><i class="fa-solid fa-cloud-arrow-up"></i><span>اجرای ویرایش با AI</span></button>
+      <p class="nano-brush-mini" id="nano-brush-note">نکته: رنگ‌های مختلف را برای تفکیک نواحی استفاده کن؛ توضیح تو برای مدل اولویت دارد.</p>
+    </aside>
+
+    <section class="nano-brush-panel nano-brush-stage">
+      <div class="nano-brush-floating"><div class="nano-brush-chip" id="nano-pointer-chip">Mouse + Touch Ready</div><div class="nano-brush-chip" id="nano-mask-chip">0 Strokes</div></div>
+      <div class="nano-brush-canvas-wrap" id="nano-brush-wrap">
+        <div class="nano-brush-stack" id="nano-brush-stack">
+          <canvas id="nano-brush-image-canvas"></canvas>
+          <canvas id="nano-brush-overlay-canvas"></canvas>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script id="nano-brush-editor-script">
+(function(){
+  const brushState={open:false,tool:'brush',color:'#e53935',brushSize:28,eraserSize:34,eraseMode:'stroke',drawing:false,activeStroke:null,strokes:[],mode:'remove',lastCanvasB64:null};
+  const colors=['#e53935','#ff9800','#ffd54f','#43a047','#00acc1','#1e88e5','#8e24aa','#f06292','#ffffff','#111111'];
+  const faTemplates={
+    remove:'فقط ناحیه‌هایی را که با قلم رنگی مشخص شده‌اند حذف کن و جای آن‌ها را با بافت طبیعی، نور، پرسپکتیو و جزئیات سازگار همان تصویر پر کن. هویت، ترکیب‌بندی و سایر بخش‌ها کاملاً حفظ شوند. هیچ متن، لوگو، واترمارک یا امضا اضافه نشود.',
+    add:'در ناحیه‌های رنگی مشخص‌شده یک عنصر جدیدِ کاملاً طبیعی و هماهنگ با نور، پرسپکتیو، عمق میدان، جنس متریال و سبک تصویر اضافه کن. بقیه تصویر بدون تغییر بماند. هیچ متن، لوگو یا واترمارک اضافه نشود.',
+    change:'فقط ناحیه‌های رنگی را بازطراحی/تغییر بده و آن‌ها را با نسخه‌ای تمیزتر، طبیعی‌تر و هماهنگ‌تر جایگزین کن. ساختار اصلی تصویر، هویت سوژه و نواحی بدون علامت دقیقاً حفظ شوند. بدون متن و واترمارک.',
+    insert:'عنصر یا جزئیاتی را طبق توضیح من وارد فضای تصویر کن؛ از نواحی رنگی به‌عنوان محل ورود/قرارگیری استفاده کن و آن را با نور، سایه، مقیاس، پرسپکتیو و بافت محیط کاملاً ادغام کن. بدون تغییر ناخواسته در بقیه تصویر.',
+    custom:'دستور کامل خودت را با جزئیات بنویس: چه چیزی اضافه شود، چه چیزی کم شود، کدام بخش تغییر کند، محدودیت‌ها چیست و کدام قسمت‌ها باید دست‌نخورده بمانند.'
+  };
+  const enTemplates={
+    remove:'Remove only the regions marked with colored brush strokes and fill them naturally using matching background texture, lighting, perspective and detail. Preserve identity, composition and all unmarked areas exactly. No text, logos, watermarks or signatures.',
+    add:'Add a new element only inside the colored marked regions, fully integrated with the image lighting, perspective, depth of field, material texture and style. Keep the rest unchanged. No text, logos or watermarks.',
+    change:'Redesign/change only the colored marked regions and replace them with a cleaner, more natural and coherent version. Preserve the main image structure, subject identity and unmarked regions exactly. No text or watermark.',
+    insert:'Insert the requested object/detail into the scene using the colored regions as placement guidance. Match lighting, shadow, scale, perspective and environment texture. Avoid unintended changes elsewhere.',
+    custom:'Write your full detailed instruction: what to add, remove or change, exact constraints, and what must remain untouched.'
+  };
+  function $(id){return document.getElementById(id)}
+  const modal=$('nano-brush-modal'), baseCanvas=$('nano-brush-image-canvas'), overlay=$('nano-brush-overlay-canvas'), stack=$('nano-brush-stack');
+  const bctx=baseCanvas.getContext('2d'), octx=overlay.getContext('2d');
+
+  function t(fa,en){return (typeof currentLang!=='undefined'&&currentLang==='fa')?fa:en}
+  function addBrushButton(){
+    if($('btn-nano-brush-editor'))return;
+    const btn=document.createElement('button');
+    btn.id='btn-nano-brush-editor'; btn.className='tool-btn nano-brush-open-btn'; btn.disabled=!currentBase64Image;
+    btn.innerHTML='<i class="fa-solid fa-pen-ruler"></i><span data-i18n="btn-nano-brush-editor">Brush<br>Edit</span>';
+    btn.title='Brush / Mask Edit'; btn.addEventListener('click',openBrushEditor);
+    const rightPanel=document.querySelector('.absolute.top-6.right-6 .glass');
+    const leftPanel=document.querySelector('.absolute.top-6.left-6 .glass');
+    (rightPanel||leftPanel||document.body).appendChild(btn);
+  }
+  function setBrushButtonEnabled(enabled){const btn=$('btn-nano-brush-editor'); if(btn)btn.disabled=!enabled;}
+  function patchExistingHooks(){
+    const oldSetButtons=typeof setButtonsEnabled==='function'?setButtonsEnabled:null;
+    if(oldSetButtons&&!oldSetButtons.__nanoBrushPatched){
+      const patched=function(enabled){oldSetButtons(enabled);setBrushButtonEnabled(enabled)}; patched.__nanoBrushPatched=true; setButtonsEnabled=patched;
+    }
+    const oldDraw=typeof drawImageToCanvas==='function'?drawImageToCanvas:null;
+    if(oldDraw&&!oldDraw.__nanoBrushPatched){
+      const patchedDraw=async function(){const r=await oldDraw.apply(this,arguments);setBrushButtonEnabled(!!currentBase64Image);return r}; patchedDraw.__nanoBrushPatched=true; drawImageToCanvas=patchedDraw;
+    }
+  }
+  function updateLanguage(){try{if(typeof renderRefs==='function'&&typeof refImages!=='undefined')setTimeout(()=>{renderRefs();if(typeof tpRenderAll==='function')tpRenderAll()},0)}catch(_){}
+    $('nano-brush-title').textContent=t('قلم و پاک‌کن ویرایش','Brush & Eraser Editor');
+    $('nano-brush-help').textContent=t('روی تصویر با قلم رنگی ناحیه هدف را مشخص کن، دستور دقیق بده و همان تصویر با همان پایپ‌لاین API ویرایش می‌شود.','Mark target regions with colored brush strokes, write a precise instruction, and edit the same image through the existing API pipeline.');
+    $('nano-tool-label').textContent=t('ابزار','Tool'); $('nano-color-label').textContent=t('رنگ قلم','Brush Colors'); $('nano-brush-size-label').textContent=t('سایز قلم','Brush Size'); $('nano-eraser-size-label').textContent=t('سایز پاک‌کن','Eraser Size'); $('nano-presets-label').textContent=t('پریست / دستور','Preset / Instruction'); $('nano-instruction-label').textContent=t('دستور ویرایش','Edit Instruction');
+    $('nano-pointer-chip').textContent=t('بهینه برای ماوس + تاچ','Mouse + Touch Ready'); $('nano-brush-note').textContent=t('نکته: رنگ‌های مختلف را برای تفکیک نواحی استفاده کن؛ توضیح تو برای مدل اولویت دارد.','Tip: use different colors to separate regions; your written instruction has priority.');
+    $('nano-tool-brush').querySelector('span').textContent=t('قلم','Brush'); $('nano-tool-eraser').querySelector('span').textContent=t('پاک‌کن','Eraser'); $('nano-erase-stroke').querySelector('span').textContent=t('حذف استروک','Stroke Erase'); $('nano-erase-area').querySelector('span').textContent=t('حذف منطقه','Area Erase');
+    const names={remove:[t('پاک کردن انتخاب','Remove Marked Area'),'fa-scissors'],add:[t('اضافه کردن به ناحیه','Add to Area'),'fa-plus'],change:[t('تغییر/بازطراحی ناحیه','Change Region'),'fa-wand-magic-sparkles'],insert:[t('وارد کردن به فضا','Insert into Scene'),'fa-door-open'],custom:[t('دستور با جزئیات','Detailed Custom Instruction'),'fa-align-left']};
+    document.querySelectorAll('#nano-presets .nano-brush-preset').forEach(p=>{const m=p.dataset.mode;p.querySelector('span').textContent=names[m][0]});
+    $('nano-brush-undo').querySelector('span').textContent=t('Undo','Undo'); $('nano-brush-clear').querySelector('span').textContent=t('پاکسازی مارک‌ها','Clear Marks'); $('nano-brush-apply').querySelector('span').textContent=t('اجرای ویرایش با AI','Run AI Edit');
+    $('nano-brush-instruction').placeholder=t('مثلاً: فقط ناحیه رنگی را حذف کن و با بافت طبیعی پس‌زمینه پر کن...','Example: remove only the colored region and naturally fill it with the background texture...');
+  }
+  function renderSwatches(){const box=$('nano-color-swatches');box.innerHTML='';colors.forEach(c=>{const s=document.createElement('button');s.type='button';s.className='nano-brush-swatch'+(c===brushState.color?' nano-active':'');s.style.background=c;s.title=c;s.addEventListener('click',()=>{brushState.color=c;document.querySelectorAll('.nano-brush-swatch').forEach(x=>x.classList.remove('nano-active'));s.classList.add('nano-active')});box.appendChild(s)})}
+  function setMode(mode){brushState.mode=mode;document.querySelectorAll('#nano-presets .nano-brush-preset').forEach(p=>p.classList.toggle('nano-active',p.dataset.mode===mode));const templates=(typeof currentLang!=='undefined'&&currentLang==='fa')?faTemplates:enTemplates;if(mode!=='custom'||!$('nano-brush-instruction').value.trim())$('nano-brush-instruction').value=templates[mode]||'';}
+  function resizeStageToImage(img){
+    const wrap=$('nano-brush-wrap'); const maxW=Math.max(260,wrap.clientWidth-28), maxH=Math.max(260,wrap.clientHeight-28); const scale=Math.min(maxW/img.width,maxH/img.height,1);
+    stack.style.width=Math.round(img.width*scale)+'px'; stack.style.height=Math.round(img.height*scale)+'px'; stack.style.aspectRatio=img.width+'/'+img.height;
+  }
+  function loadBaseImage(){return new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>{baseCanvas.width=overlay.width=img.width;baseCanvas.height=overlay.height=img.height;bctx.clearRect(0,0,img.width,img.height);bctx.drawImage(img,0,0);resizeStageToImage(img);renderOverlay();resolve()};img.onerror=reject;img.src='data:image/jpeg;base64,'+currentBase64Image})}
+  function openBrushEditor(){if(!currentBase64Image)return showToast(t('ابتدا یک تصویر تولید یا انتخاب کن.','Create or select an image first.'),'error');brushState.strokes=[];brushState.activeStroke=null;brushState.lastCanvasB64=currentBase64Image;updateLanguage();renderSwatches();setMode(brushState.mode||'remove');modal.classList.add('nano-open');modal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');loadBaseImage().then(()=>showToast(t('فضای قلم آماده است.','Brush workspace ready.'),'success')).catch(()=>showToast(t('بارگذاری فضای قلم ناموفق بود.','Brush workspace failed to load.'),'error'))}
+  function closeBrushEditor(){modal.classList.remove('nano-open');modal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open')}
+  function updateStrokeCount(){const n=brushState.strokes.filter(s=>s.kind==='brush').length;$('nano-mask-chip').textContent=t(`${n} استروک`,`${n} Strokes`)}
+  function drawStroke(ctx,s){if(!s.points.length)return;ctx.save();ctx.lineCap='round';ctx.lineJoin='round';ctx.lineWidth=s.size;ctx.strokeStyle=s.color;ctx.globalAlpha=s.kind==='brush'?0.82:1;if(s.kind==='eraseArea')ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.moveTo(s.points[0].x,s.points[0].y);for(let i=1;i<s.points.length;i++){const p=s.points[i-1],q=s.points[i];ctx.quadraticCurveTo(p.x,p.y,(p.x+q.x)/2,(p.y+q.y)/2)}ctx.stroke();ctx.restore()}
+  function renderOverlay(){octx.clearRect(0,0,overlay.width,overlay.height);brushState.strokes.forEach(s=>drawStroke(octx,s));updateStrokeCount()}
+  function canvasPoint(e){const rect=overlay.getBoundingClientRect();return {x:(e.clientX-rect.left)*(overlay.width/rect.width),y:(e.clientY-rect.top)*(overlay.height/rect.height)}}
+  function nearStroke(stroke,pt,radius){return stroke.points.some(p=>Math.hypot(p.x-pt.x,p.y-pt.y)<=radius+stroke.size*.55)}
+  function eraseStrokeAt(pt){const before=brushState.strokes.length;brushState.strokes=brushState.strokes.filter(s=>!(s.kind==='brush'&&nearStroke(s,pt,brushState.eraserSize)));if(before!==brushState.strokes.length)renderOverlay()}
+  function pointerDown(e){e.preventDefault();overlay.setPointerCapture(e.pointerId);const pt=canvasPoint(e);brushState.drawing=true;if(brushState.tool==='eraser'&&brushState.eraseMode==='stroke'){eraseStrokeAt(pt);brushState.activeStroke=null;return}brushState.activeStroke={kind:brushState.tool==='brush'?'brush':'eraseArea',color:brushState.color,size:brushState.tool==='brush'?brushState.brushSize:brushState.eraserSize,points:[pt]};brushState.strokes.push(brushState.activeStroke);renderOverlay()}
+  function pointerMove(e){if(!brushState.drawing)return;e.preventDefault();const pt=canvasPoint(e);if(brushState.tool==='eraser'&&brushState.eraseMode==='stroke'){eraseStrokeAt(pt);return}if(brushState.activeStroke){brushState.activeStroke.points.push(pt);renderOverlay()}}
+  function pointerUp(e){brushState.drawing=false;brushState.activeStroke=null;try{overlay.releasePointerCapture(e.pointerId)}catch(_){} }
+  function makeGuideBase64(){const c=document.createElement('canvas');c.width=baseCanvas.width;c.height=baseCanvas.height;const ctx=c.getContext('2d');ctx.drawImage(baseCanvas,0,0);ctx.save();ctx.fillStyle='rgba(0,0,0,.22)';ctx.fillRect(0,0,c.width,c.height);ctx.restore();ctx.drawImage(overlay,0,0);return c.toDataURL('image/jpeg',.92).split(',')[1]}
+  function makeMaskBase64(){const c=document.createElement('canvas');c.width=overlay.width;c.height=overlay.height;const ctx=c.getContext('2d');ctx.fillStyle='#000';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(overlay,0,0);return c.toDataURL('image/jpeg',.92).split(',')[1]}
+  async function applyBrushEdit(){
+    if(!currentBase64Image)return;const instruction=$('nano-brush-instruction').value.trim();if(!instruction)return showToast(t('دستور ویرایش را بنویس.','Write an edit instruction.'),'error');
+    const hasMarks=brushState.strokes.some(s=>s.kind==='brush'); if(!hasMarks)return showToast(t('اول روی تصویر با قلم ناحیه هدف را مشخص کن.','First mark a target region with the brush.'),'error');
+    pushUndo(); closeBrushEditor(); setLoading(true,t('اجرای ویرایش موضعی با راهنمای قلم...','Running localized brush-guided edit...'));
+    try{
+      const guideBase64=makeGuideBase64(); const maskBase64=makeMaskBase64(); const url=IMAGE_MODEL_URL();
+      const promptText=`BRUSH-GUIDED LOCAL IMAGE EDIT.
+Use image 1 as the clean original. Use image 2 as a visual guide: colored brush strokes identify the exact target areas; different colors may indicate different zones. Use image 3 as a high-contrast mark reference. Follow the user's instruction with priority:
+${instruction}
+Strict rules:
+- Edit only marked/painted areas unless the instruction explicitly says otherwise.
+- Preserve all unmarked regions, identity, composition, camera, lighting logic, texture continuity and style.
+- Integrate additions/removals with realistic shadows, perspective, scale and edges.
+- Do not add text, captions, logos, watermarks, signatures, borders or UI marks.
+- Return a clean final image only, without visible brush strokes.`;
+      const payload={contents:[{parts:[{text:promptText},{inlineData:{mimeType:'image/jpeg',data:currentBase64Image}},{inlineData:{mimeType:'image/jpeg',data:guideBase64}},{inlineData:{mimeType:'image/jpeg',data:maskBase64}}]}],generationConfig:{responseModalities:['IMAGE']}};
+      const result=await fetchWithRetry(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+      const part=result?.candidates?.[0]?.content?.parts?.find(p=>p.inlineData); if(!part)throw new Error('No image part returned');
+      await drawImageToCanvas(part.inlineData.data,el.ratio.value,true); showToast(t('ویرایش قلمی با موفقیت اعمال شد.','Brush edit applied successfully.'),'success');
+    }catch(err){console.error(err);showToast(t('ویرایش قلمی ناموفق بود.','Brush edit failed.'),'error')}finally{setLoading(false)}
+  }
+  function bind(){
+    addBrushButton(); patchExistingHooks(); updateLanguage(); renderSwatches(); setMode('remove'); setBrushButtonEnabled(!!currentBase64Image);
+    $('nano-brush-close').addEventListener('click',closeBrushEditor); modal.addEventListener('click',e=>{if(e.target===modal)closeBrushEditor()});
+    $('nano-tool-brush').addEventListener('click',()=>{brushState.tool='brush';$('nano-tool-brush').classList.add('nano-active');$('nano-tool-eraser').classList.remove('nano-active')});
+    $('nano-tool-eraser').addEventListener('click',()=>{brushState.tool='eraser';$('nano-tool-eraser').classList.add('nano-active');$('nano-tool-brush').classList.remove('nano-active')});
+    $('nano-erase-stroke').addEventListener('click',()=>{brushState.eraseMode='stroke';$('nano-erase-stroke').classList.add('nano-active');$('nano-erase-area').classList.remove('nano-active')});
+    $('nano-erase-area').addEventListener('click',()=>{brushState.eraseMode='area';$('nano-erase-area').classList.add('nano-active');$('nano-erase-stroke').classList.remove('nano-active')});
+    $('nano-brush-size').addEventListener('input',e=>{brushState.brushSize=+e.target.value;$('nano-brush-size-value').textContent=brushState.brushSize+'px'});
+    $('nano-eraser-size').addEventListener('input',e=>{brushState.eraserSize=+e.target.value;$('nano-eraser-size-value').textContent=brushState.eraserSize+'px'});
+    document.querySelectorAll('#nano-presets .nano-brush-preset').forEach(p=>p.addEventListener('click',()=>setMode(p.dataset.mode)));
+    $('nano-brush-undo').addEventListener('click',()=>{brushState.strokes.pop();renderOverlay()}); $('nano-brush-clear').addEventListener('click',()=>{brushState.strokes=[];renderOverlay()}); $('nano-brush-apply').addEventListener('click',applyBrushEdit);
+    overlay.addEventListener('pointerdown',pointerDown,{passive:false}); overlay.addEventListener('pointermove',pointerMove,{passive:false}); overlay.addEventListener('pointerup',pointerUp,{passive:false}); overlay.addEventListener('pointercancel',pointerUp,{passive:false});
+    window.addEventListener('resize',()=>{if(brushState.open&&currentBase64Image)loadBaseImage()});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('nano-open'))closeBrushEditor(); if(!e.target.matches('input,textarea')&&e.key.toLowerCase()==='m')$('btn-nano-brush-editor')?.click()});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bind);else bind();
+})();
+</script>
+
+<script id="trilomo-pack">
+/* ======================================================================================================
+   TRILOMO PACK (Atelier v2) — the Atelier tuned for our channel pipeline
+   - current Gemini image models with automatic fallback (+ remembers the one that works), native aspect + 2K
+   - exact prompts (no "8K masterpiece" rewrite unless asked), Persian -> faithful English
+   - shot types of our pipeline: character on a chroma screen (plain face), empty background plate, full shot,
+     character sheet, Shorts cover, free
+   - Lumo is never drawn by AI (guard), chroma key -> transparent PNG in the browser (same maths as Trilomo layers.py),
+     1440x2560 export, canvas -> reference, quick edits for our work, batch shot list + ZIP
+   ====================================================================================================== */
+const TP_DEF = {kind: 'char', rewrite: false, translate: true, plain: true, screen: 'auto', size: '2K', model: 'auto', pos: 'center',
+                export2k: true, ratio: '9:16', vars: 1, par: 2};
+const TP = Object.assign({}, TP_DEF, (() => { try { return JSON.parse(localStorage.getItem('atelier-tp') || '{}'); } catch (_) { return {}; } })());
+let TPX = null;                                   // transient override (Trilomo robot): never saved
+const tpGet = k => (TPX && k in TPX) ? TPX[k] : TP[k];
+function tpSave() { try { localStorage.setItem('atelier-tp', JSON.stringify(TP)); } catch (_) {} }
+
+const IMG_MODELS = ['gemini-3-pro-image', 'gemini-nano-banana-2.1', 'gemini-3.1-flash-image', 'gemini-2.5-flash-image', 'gemini-2.5-flash-image-preview'];
+const TXT_MODELS = ['gemini-3.5-flash', 'gemini-3-flash', 'gemini-2.5-flash', 'gemini-2.5-flash-preview-09-2025', 'gemini-flash-latest'];
+const MS = Object.assign({good: {}, dead: {}, nosize: {}, nocfg: {}}, (() => { try { return JSON.parse(localStorage.getItem('atelier-models') || '{}'); } catch (_) { return {}; } })());
+function msSave() { try { localStorage.setItem('atelier-models', JSON.stringify(MS)); } catch (_) {} }
+const tpSleep = ms => new Promise(r => setTimeout(r, ms));
+let tpLast = {IMG: '', TXT: ''};
+
+function tpChain(kind) {
+  const all = kind === 'IMG' ? IMG_MODELS : TXT_MODELS;
+  if (kind === 'IMG' && tpGet('model') && tpGet('model') !== 'auto') return [tpGet('model')];
+  const now = Date.now(), good = MS.good[kind];
+  const live = all.filter(m => !(MS.dead[m] > now));
+  const order = good && live.includes(good) ? [good, ...live.filter(m => m !== good)] : live;
+  return order.length ? order : all.slice();        // everything marked dead: try again anyway
+}
+function tpPickImage(data) {
+  const parts = (data && data.candidates && data.candidates[0] && data.candidates[0].content && data.candidates[0].content.parts) || [];
+  const imgs = parts.filter(p => p.inlineData && !p.thought);
+  return imgs.length ? imgs[imgs.length - 1] : null;
+}
+function tpNoImageWhy(data) {
+  const c = data && data.candidates && data.candidates[0];
+  const pf = data && data.promptFeedback && data.promptFeedback.blockReason;
+  const txt = ((c && c.content && c.content.parts) || []).map(p => p.text || '').join(' ').trim();
+  if (pf) return 'BLOCKED:' + pf;
+  return (c && c.finishReason && c.finishReason !== 'STOP' ? c.finishReason + ' ' : '') + (txt ? '«' + txt.slice(0, 140) + '»' : 'no image in the answer');
+}
+async function tpPlainFetch(url, options, maxRetries) {
+  const delays = [1000, 2000, 4000, 8000, 16000];
+  for (let i = 0; i < maxRetries; i++) {
+    try { const r = await fetch(url, options); if (!r.ok) throw new Error(`HTTP Error: ${r.status}`); return await r.json(); }
+    catch (e) { if (i === maxRetries - 1) throw e; await tpSleep(delays[i]); }
+  }
+}
+/* every Gemini call of the app goes through here: model chain, imageConfig repair, quota back-off, clear errors */
+async function fetchWithRetry(url, options, maxRetries = 4) {
+  const m = String(url).match(/models\/@(IMG|TXT):/);
+  if (!m) return tpPlainFetch(url, options, maxRetries);
+  const kind = m[1], wantImg = kind === 'IMG';
+  const body0 = JSON.parse(options.body || '{}');
+  let lastErr = null, blocked = 0;
+  for (const model of tpChain(kind)) {
+    const b = JSON.parse(JSON.stringify(body0));
+    const gc = b.generationConfig || {};
+    if (wantImg && gc.imageConfig) {
+      if (MS.nocfg[model]) delete gc.imageConfig;
+      else if (MS.nosize[model] || /2\.5-flash-image/.test(model)) delete gc.imageConfig.imageSize;
+      if (gc.imageConfig && !Object.keys(gc.imageConfig).length) delete gc.imageConfig;
+    }
+    let nextModel = false;
+    for (let attempt = 0; attempt < 4 && !nextModel; attempt++) {
+      let resp, txt = '', data = null;
+      try { resp = await fetch(String(url).replace('@' + kind, model), Object.assign({}, options, {body: JSON.stringify(b)})); txt = await resp.text(); try { data = JSON.parse(txt); } catch (_) {} }
+      catch (e) { lastErr = e; await tpSleep(1500 * (attempt + 1)); continue; }
+      if (resp.ok) {
+        if (wantImg) {
+          const img = tpPickImage(data);
+          if (!img) {
+            const why = tpNoImageWhy(data); lastErr = new Error(model + ': ' + why);
+            if (/^BLOCKED/.test(why) || (/SAFETY|PROHIBITED|BLOCK|RECITATION|SPII/.test(why) && ++blocked >= 2)) throw lastErr;   // refused content: say so, do not walk every model
+            nextModel = true; break;
+          }
+          data.candidates[0].content.parts = [img].concat(data.candidates[0].content.parts.filter(p => p.text && !p.thought));
+        } else if (!(data && data.candidates && data.candidates[0] && data.candidates[0].content)) {
+          lastErr = new Error(model + ': ' + tpNoImageWhy(data)); nextModel = true; break;
+        }
+        if (MS.good[kind] !== model) { MS.good[kind] = model; msSave(); }
+        tpLast[kind] = model; data.__model = model; tpStatus(); return data;
+      }
+      const msg = String((data && data.error && data.error.message) || txt || '').slice(0, 300);
+      lastErr = new Error(`${model}: HTTP ${resp.status} ${msg.slice(0, 160)}`); lastErr.status = resp.status;
+      if (wantImg && resp.status === 400 && gc.imageConfig) {
+        if (gc.imageConfig.imageSize && /size/i.test(msg)) { delete gc.imageConfig.imageSize; MS.nosize[model] = 1; msSave(); continue; }
+        if (/image_?config|aspect|imageconfig/i.test(msg)) { delete gc.imageConfig; MS.nocfg[model] = 1; msSave(); continue; }
+      }
+      const modelish = /not found|not supported|unsupported|unknown model|is not available|permission|not allowed|access|does not exist|invalid model/i.test(msg);
+      if (resp.status === 404 || ((resp.status === 400 || resp.status === 403) && modelish)) { MS.dead[model] = Date.now() + 6 * 3600e3; msSave(); nextModel = true; break; }
+      if (resp.status === 400) throw lastErr;                                  // a problem with the request, not the model
+      if (resp.status === 403) { nextModel = true; break; }
+      if (resp.status === 429) { await tpSleep(4000 * (attempt + 1)); if (attempt === 3) { MS.dead[model] = Date.now() + 10 * 60e3; msSave(); } continue; }
+      await tpSleep(1500 * (attempt + 1));                                     // 5xx
+    }
+  }
+  throw lastErr || new Error('no model answered');
+}
+
+/* ---------------------------------------------------------------- our prompt rules (same text as Trilomo) */
+const TP_HEX = {green: '#00B140', blue: '#0047BB', magenta: '#FF00FF'};
+const TP_GREENISH = /\b(green|frog|toad|lizard|gecko|iguana|turtle|tortoise|snake|leaf|leaves|plant|grass|cactus|alien|hulk|grinch|shrek|lime|emerald|jade|mint|olive|pickle|broccoli|lettuce|cucumber|parrot|mantis|caterpillar)\b|سبز|قورباغه|مارمولک|لاک‌پشت|مار\b|برگ|چمن|کاکتوس|طوطی|آخوندک/i;
+const TP_BLUISH = /\b(blue|navy|cobalt|azure|denim|jeans|smurf|sapphire|teal|cyan|police uniform)\b|آبی|سرمه‌ای|فیروزه‌ای/i;
+const TP_PLAIN = 'Face: photorealistic head (real skin / fur / feathers, real nose / snout / beak, real ears, real head shape) with a PLAIN face: ' +
+  'NO eyes, NO eyebrows and NO mouth drawn at all - no cartoon stickers, no painted or drawn facial features; the skin / fur stays ' +
+  'smooth and evenly lit where they would be (an animal keeps its real snout, muzzle or beak, closed). The eyes, brows and mouth are added later as separate animated layers.';
+const TP_POS = {left: 'the left third', center: 'the centre', right: 'the right third'};
+const TP_KINDS = [
+  ['char', 'کاراکتر روی پرده', 'Character on screen', 'fa-person'],
+  ['bg', 'پس‌زمینه‌ی خالی', 'Empty background', 'fa-mountain-sun'],
+  ['shot', 'شات کامل', 'Full shot', 'fa-film'],
+  ['sheet', 'برگه‌ی کاراکتر', 'Character sheet', 'fa-table-cells'],
+  ['thumb', 'کاور شورتس', 'Shorts cover', 'fa-star'],
+  ['free', 'آزاد', 'Free', 'fa-feather']];
+const tpKindName = k => { const r = TP_KINDS.find(x => x[0] === k) || TP_KINDS[5]; return trR(r[1], r[2]); };
+const LUMO_TEST = /\b(lumo|lumo's|mascots?)\b|لومو|ماسکوت|مسکات/i;
+const LUMO_ALL = /\b(lumo|lumo's|mascots?)\b|لومو|ماسکوت|مسکات/gi;
+function tpLumo(t) { if (!LUMO_TEST.test(t || '')) return [t, false]; return [String(t).replace(LUMO_ALL, '').replace(/\s{2,}/g, ' ').trim(), true]; }
+function tpScreenFor(t) { const s = tpGet('screen'); if (s && s !== 'auto') return s; if (!TP_GREENISH.test(t || '')) return 'green'; return TP_BLUISH.test(t || '') ? 'magenta' : 'blue'; }
+function tpStylePhrase() {
+  const v = [el.style.value, el.camera.value, el.lighting.value].filter(x => x && x !== 'AUTO');
+  return v.length ? v.join(', ') : '';
+}
+function tpRatioWord(r) { return r === '9:16' ? 'vertical 9:16' : r === '16:9' ? 'horizontal 16:9' : r + ''; }
+const TP_FA = /[\u0600-\u06FF]/;
+async function tpEnglish(t) {
+  if (!t || !tpGet('translate') || !TP_FA.test(t)) return t;
+  const sys = 'Translate this image description into natural, precise English for an image model. Translate faithfully: keep every detail, ' +
+              'add NOTHING (no style words, no quality words, no embellishment). Keep English words as they are. Output only the translation.';
+  const r = await fetchWithRetry(TEXT_MODEL_URL(), {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({contents: [{parts: [{text: t}]}], systemInstruction: {parts: [{text: sys}]}})});
+  return ((r.candidates[0].content.parts || []).map(p => p.text || '').join('').trim()) || t;
+}
+function tpCompose(core, kind, ratio, neg) {
+  if (tpGet('raw')) return {prompt: core + refGuide(), screen: null};
+  const scr = tpScreenFor(core), hex = TP_HEX[scr], plain = tpGet('plain') ? ' ' + TP_PLAIN : '';
+  let p;
+  if (kind === 'char') p = `${core}. Show ONLY this one subject, full figure with nothing cropped, centred with margin on every side.${plain} ` +
+      `No props unless held, no floor, no scenery, no cast shadow, no reflections. Background: a perfectly flat uniform solid ${scr} chroma screen (${hex}) ` +
+      `filling the whole frame, no ${scr} anywhere on the subject, crisp clean edges, soft even studio light. Photorealistic, real textures.`;
+  else if (kind === 'bg') p = `Empty location plate with NO people, NO animals and NO characters in it: ${core}. Leave ${TP_POS[tpGet('pos')] || TP_POS.center} of the frame ` +
+      `calm and uncluttered where a character will be composited later, with a clear floor area for its feet. Photorealistic, natural light, realistic depth of field, documentary look.`;
+  else if (kind === 'shot') p = `${core}. Photorealistic documentary wildlife / nature photography look, natural light, real textures and true-to-life colours, ` +
+      `one clear focal subject, composed for a vertical short video.`;
+  else if (kind === 'sheet') p = `Character reference sheet: ${core}. The same single character shown four times side by side on a plain light-grey background: ` +
+      `front view, three-quarter view, side view and back view, full body, identical proportions, colours and markings in every view, neutral standing pose, even studio light.${plain} No text, no labels, no grid lines.`;
+  else if (kind === 'thumb') p = `${core}. Bold, high-contrast, eye-catching cover image for a vertical YouTube Short: one clear focal subject large in the frame, ` +
+      `strong emotion, clean uncluttered background, vivid but realistic colours.`;
+  else p = core;
+  const st = tpStylePhrase(); if (st) p += ` Style: ${st}.`;
+  if (neg) p += ` Avoid: ${neg}.`;
+  p += refGuide();
+  p += ` Single ${tpRatioWord(ratio)} image, no text, no watermark, no logo, no borders, no collage${kind === 'sheet' ? '' : ', no split screen'}.`;
+  return {prompt: p, screen: kind === 'char' ? scr : null};
+}
+function tpGenCfg(aspect) {
+  const ic = {};
+  if (aspect && aspect !== 'AUTO') ic.aspectRatio = aspect;
+  if (tpGet('size')) ic.imageSize = tpGet('size');
+  const g = {responseModalities: ['IMAGE']};
+  if (Object.keys(ic).length) g.imageConfig = ic;
+  return g;
+}
+function tpSlug(t) {
+  const w = String(t || '').replace(/[^A-Za-z0-9 ]+/g, ' ').trim().split(/\s+/).filter(x => x.length > 2 && !/^(the|and|with|from|into|onto|next|over|under|its|his|her|for|very|some|this|that|show|only|one|empty|location|plate|character|reference|sheet|photorealistic)$/i.test(x)).slice(0, 3);
+  return w.length ? w.map(x => x[0].toUpperCase() + x.slice(1).toLowerCase()).join('_') : 'Atelier';
+}
+function tpStamp() { const d = new Date(), z = n => String(n).padStart(2, '0'); return `${d.getFullYear()}${z(d.getMonth() + 1)}${z(d.getDate())}${z(d.getHours())}${z(d.getMinutes())}${z(d.getSeconds())}`; }
+
+/* one image -> {b64, prompt, kind, screen, model, core}; does not touch the canvas */
+async function tpRender(o) {
+  let idea = String(o.prompt || '').trim(), lum;
+  [idea, lum] = tpLumo(idea);
+  if (lum) showToast(trR('لومو هیچ‌وقت با هوش مصنوعی کشیده نمی‌شود (لایه‌ی جدا دارد). اسمش از پرامپت حذف شد.', 'Lumo is never drawn by AI (separate layer). Removed from the prompt.'), 'error');
+  if (!idea && !refImages.length) throw new Error(trR('ایده‌ای ننوشتی', 'No idea given'));
+  const kind = o.kind || tpGet('kind');
+  let ratio = o.ratio || el.ratio.value || '9:16';
+  if (kind === 'sheet' && ratio === '9:16') ratio = '16:9';
+  let core = idea, reasoning = '';
+  if (tpGet('rewrite') && !tpGet('raw')) {
+    const s = await buildSmartPrompt(idea, el.negative.value, el.camera.value, el.lighting.value, el.style.value, ratio);
+    core = s.final_english_prompt || idea; reasoning = s.reasoning_fa || '';
+  } else core = await tpEnglish(idea || 'the subject of the reference images');
+  const neg = await tpEnglish(el.negative.value.trim());
+  const c = tpCompose(core, kind, ratio, neg);
+  const parts = [{text: c.prompt}, ...refPartsLabeled()];
+  const res = await fetchWithRetry(IMAGE_MODEL_URL(), {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({contents: [{parts}], generationConfig: tpGenCfg(ratio)})});
+  return {b64: res.candidates[0].content.parts[0].inlineData.data, prompt: c.prompt, kind, screen: c.screen, model: res.__model, core, ratio, reasoning};
+}
+let tpCur = null;                                  // what is on the canvas: {prompt, kind, screen, core, ratio, model}
+async function generateMain(o = {}) {
+  const prompt = o.prompt != null ? o.prompt : el.prompt.value;
+  if (!String(prompt).trim() && !refImages.length) return showToast(trR('لطفا ایده خود را وارد کنید.', 'Please enter an idea.'), 'error');
+  pushUndo();
+  const kind = o.kind || tpGet('kind');
+  setLoading(true, refImages.length > 1 ? trR(`ترکیب ${refImages.length} رفرنس و رندر...`, `Merging ${refImages.length} references...`) : trR('در حال ساخت: ', 'Rendering: ') + tpKindName(kind),
+             trR('موتور: ', 'engine: ') + (tpGet('model') === 'auto' ? (MS.good.IMG || IMG_MODELS[0]) : tpGet('model')));
+  try {
+    const r = await tpRender({prompt, kind, ratio: o.ratio});
+    if (r.reasoning) { el.aiReasoningText.textContent = r.reasoning; el.aiReasoningBox.classList.remove('hidden'); }
+    await drawImageToCanvas(r.b64, r.ratio, true);
+    tpCur = r; tpActions();
+    showToast(trR('ساخته شد · ', 'Done · ') + r.model + (r.kind === 'char' ? trR(' · برای PNG شفاف «✂» را بزن', ' · press ✂ for a transparent PNG') : ''), 'success');
+    return r;
+  } catch (e) { console.error(e); showToast(trR('ساخت نشد: ', 'Failed: ') + String(e && e.message || e).slice(0, 170), 'error'); }
+  finally { setLoading(false); }
+}
+
+/* ---------------------------------------------------------------- chroma key (port of Trilomo layers.chroma_key) */
+function tpBorderKey(px, W, H, band = 6) {
+  const R = [], G = [], B = []; const step = Math.max(1, Math.round((W + H) / 1500));
+  const take = (x, y) => { const i = (y * W + x) * 4, r = px[i], g = px[i + 1], b = px[i + 2]; if (Math.max(r, g, b) - Math.min(r, g, b) > 70) { R.push(r); G.push(g); B.push(b); } };
+  let n = 0;
+  for (let y = 0; y < H; y += step) for (let k = 0; k < band; k++) { take(k, y); take(W - 1 - k, y); n += 2; }
+  for (let x = 0; x < W; x += step) for (let k = 0; k < band; k++) { take(x, k); take(x, H - 1 - k); n += 2; }
+  if (R.length < 0.3 * n) return [null, null];
+  const med = a => { a.sort((p, q) => p - q); return a[a.length >> 1]; };
+  const r = med(R), g = med(G), b = med(B);
+  const kind = (g > r + 40 && g > b + 20) ? 'green' : (b > r + 40 && b > g + 10) ? 'blue' : (r > g + 60 && b > g + 60) ? 'magenta' : null;
+  return [kind, [r, g, b]];
+}
+function tpChromaKey(src, want) {
+  const W = src.width, H = src.height, ctx = src.getContext('2d', {willReadFrequently: true});
+  const d = ctx.getImageData(0, 0, W, H), px = d.data;
+  let [kind, col] = tpBorderKey(px, W, H); const border = !!kind;
+  if (!kind) { kind = want || 'green'; const h = TP_HEX[kind]; col = [parseInt(h.substr(1, 2), 16), parseInt(h.substr(3, 2), 16), parseInt(h.substr(5, 2), 16)]; }
+  const ycc = (r, g, b) => { const y = .299 * r + .587 * g + .114 * b; return [(b - y) * .564, (r - y) * .713]; };
+  const [kcb, kcr] = ycc(col[0], col[1], col[2]), kd = Math.hypot(kcb, kcr), lo = kd * .22, hi = kd * .48;
+  let bg = 0, semi = 0;
+  for (let i = 0; i < px.length; i += 4) {
+    let r = px[i], g = px[i + 1], b = px[i + 2];
+    const [cb, cr] = ycc(r, g, b), dist = Math.hypot(cb - kcb, cr - kcr);
+    let t = Math.min(1, Math.max(0, (dist - lo) / Math.max(1e-6, hi - lo))); const a = t * t * (3 - 2 * t);
+    if (kind === 'green') g = Math.min(g, Math.max(r, b));
+    else if (kind === 'blue') b = Math.min(b, Math.max(r, g));
+    else { const sp = Math.max(0, Math.min(r, b) - g); r -= sp; b -= sp; }
+    const A = Math.round(a * 255);
+    px[i] = r; px[i + 1] = g; px[i + 2] = b; px[i + 3] = A;
+    if (A < 16) bg++; else if (A < 240) semi++;
+  }
+  const out = document.createElement('canvas'); out.width = W; out.height = H; out.getContext('2d').putImageData(d, 0, 0);
+  const n = W * H, info = {kind, key: col, border, bg_share: bg / n, semi: semi / n};
+  info.ok = border && info.bg_share > .08 && info.bg_share < .97 && info.semi < .12;
+  return {canvas: out, info};
+}
+function tpCanvasFromB64(b64) {
+  return new Promise((res, rej) => { const im = new Image(); im.onload = () => { const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; c.getContext('2d').drawImage(im, 0, 0); res(c); }; im.onerror = rej; im.src = 'data:image/png;base64,' + b64; });
+}
+function tpSized(src, ratio) {                     // our delivery size: 2K = 1440 x 2560 (cover, high quality)
+  let W, H; const [a, b] = String(ratio || '').split(':').map(Number);
+  if (ratio === '9:16') { W = 1440; H = 2560; } else if (ratio === '16:9') { W = 2560; H = 1440; }
+  else if (a && b) { if (a >= b) { W = 2560; H = Math.round(2560 * b / a); } else { H = 2560; W = Math.round(2560 * a / b); } }
+  else return src;
+  const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
+  g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
+  const s = Math.max(W / src.width, H / src.height), w = src.width * s, h = src.height * s;
+  g.drawImage(src, (W - w) / 2, (H - h) / 2, w, h); return c;
+}
+function tpDownloadCanvas(c, name) {
+  c.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }, 'image/png');
+}
+function tpName(meta, W, H, tag) { return `${tpSlug(meta && (meta.core || meta.prompt))}${tag ? '_' + tag : ''}_${W}x${H}_${tpStamp()}.png`; }
+function tpSaveCurrent() {
+  if (!currentBase64Image) return;
+  const ratio = (tpCur && tpCur.ratio) || el.ratio.value;
+  const c = tpGet('export2k') ? tpSized(el.canvas, ratio) : el.canvas;
+  tpDownloadCanvas(c, tpName(tpCur, c.width, c.height, tpCur && tpCur.kind === 'bg' ? 'BG' : ''));
+}
+function tpKeyModal(res, base) {
+  let m = document.getElementById('tp-key-modal');
+  if (!m) { m = document.createElement('div'); m.id = 'tp-key-modal'; document.body.appendChild(m); }
+  const i = res.info, url = res.canvas.toDataURL('image/png');
+  m.innerHTML = `<div class="tpk-box"><div class="tpk-img"><img src="${url}"></div>
+    <div class="tpk-side"><b>${trR('PNG شفاف', 'Transparent PNG')}</b>
+      <p>${trR('پرده', 'screen')}: <span class="tpk-sw" style="background:rgb(${i.key.join(',')})"></span> ${i.kind}${i.border ? '' : trR(' (لبه‌ی تصویر پرده نبود!)', ' (border was not a screen!)')}</p>
+      <p>${trR('پس‌زمینه', 'background')}: ${Math.round(i.bg_share * 100)}% · ${trR('لبه‌ی نیمه‌شفاف', 'soft edge')}: ${(i.semi * 100).toFixed(1)}%</p>
+      <p class="${i.ok ? 'tpk-ok' : 'tpk-bad'}">${i.ok ? trR('✓ کی تمیز است', '✓ clean key') : trR('⚠ کی مطمئن نیست: پرده یکدست نبود یا سوژه رنگ پرده دارد. «پس‌زمینه → پرده‌ی سبز» در ویرایش سریع را بزن یا رنگ پرده را عوض کن.', '⚠ uncertain key: uneven screen or the subject has the screen colour. Use the quick edit «background → chroma screen» or change the screen colour.')}</p>
+      <button class="tpk-btn" id="tpk-dl">${trR('دانلود PNG', 'Download PNG')}</button>
+      <button class="tpk-btn ghost" id="tpk-dl2k">${trR('دانلود PNG در کادر ۱۴۴۰×۲۵۶۰', 'PNG in a 1440×2560 frame')}</button>
+      <button class="tpk-btn ghost" id="tpk-x">${trR('بستن', 'Close')}</button></div></div>`;
+  m.style.display = 'flex';
+  m.onclick = e => { if (e.target === m || e.target.id === 'tpk-x') m.style.display = 'none'; };
+  m.querySelector('#tpk-dl').onclick = () => tpDownloadCanvas(res.canvas, tpName(base, res.canvas.width, res.canvas.height, 'CUT'));
+  m.querySelector('#tpk-dl2k').onclick = () => { const c = tpSized(res.canvas, (base && base.ratio) || el.ratio.value); tpDownloadCanvas(c, tpName(base, c.width, c.height, 'CUT')); };
+}
+function tpKeyCurrent() {
+  if (!currentBase64Image) return showToast(trR('تصویری در بوم نیست', 'No image on canvas'), 'error');
+  const res = tpChromaKey(el.canvas, tpCur && tpCur.screen); tpKeyModal(res, tpCur);
+}
+function tpToRef() {
+  if (!currentBase64Image) return;
+  if (refImages.length >= MAX_REFS) return showToast(trR(`حداکثر ${MAX_REFS} رفرنس`, `Maximum ${MAX_REFS} references`), 'error');
+  refImages.push({b64: currentBase64Image, src: 'data:image/jpeg;base64,' + currentBase64Image, role: tpCur && tpCur.kind === 'bg' ? 'background' : tpCur && tpCur.kind === 'sheet' ? 'subject' : 'auto'});
+  syncRefs(); showToast(trR('تصویر بوم به رفرنس‌ها اضافه شد (برای یکدستی شات‌های بعدی)', 'Canvas added to the references'), 'success');
+}
+
+/* ---------------------------------------------------------------- quick edits for our work */
+const TP_EDITS = [
+  ['k', 'پس‌زمینه → پرده‌ی رنگی (برای کی)', 'Background → chroma screen', 'Edit the attached image: keep the subject(s) and their props exactly as they are - same pose, expression, framing, size and position, nothing redrawn - and replace everything else (background, floor, scenery, sky) with a perfectly flat uniform solid {SCREEN} chroma screen ({HEX}). No shadow on the screen, no {SCREEN} spill on the subject, crisp edges.'],
+  ['empty', 'سوژه را بردار (پس‌زمینه‌ی خالی)', 'Remove the subject (empty plate)', 'Remove every person, animal and character from this image and fill the space naturally with the background. Keep the camera, framing, light, colours and everything else exactly identical.'],
+  ['plain', 'صورت ساده (برای چشم و دهان انیمیشنی)', 'Plain face (for animated eyes/mouth)', 'Keep everything in this image exactly identical (pose, body, colours, light, background) except the face. ' + TP_PLAIN],
+  ['full', 'تمام‌قد کن / گسترش به ۹:۱۶', 'Extend to full 9:16', 'Outpaint: extend this scene outward into a complete vertical 9:16 frame. Keep every existing pixel of the subject unchanged, continue the background naturally, show the full figure with margin, nothing cropped.', '9:16'],
+  ['studio', 'نور یکنواخت استودیو', 'Even studio light', 'Keep the subject and composition exactly the same but relight it with soft, even, shadowless studio light from the front-left, true-to-life colours, no colour cast.'],
+  ['real', 'واقعی‌تر (بدون حس AI)', 'More real (less AI look)', 'Make this look like a real, unedited wildlife / documentary photograph: natural fur / skin / feather texture, real imperfections, true-to-life colours and contrast, no plastic or CGI look, no over-sharpening, no glow. Keep the content and composition identical.'],
+  ['night', 'همین صحنه، شب', 'Same scene at night', 'Same exact scene, camera and composition, but at night: moonlight and natural night ambience, realistic low-light photography.'],
+  ['golden', 'همین صحنه، غروب طلایی', 'Same scene at golden hour', 'Same exact scene, camera and composition, but at golden hour: warm low sun, long soft shadows, realistic.'],
+  ['closer', 'نمای نزدیک‌تر', 'Closer framing', 'Same subject, same look and light, but a closer camera: a medium close-up of the head and shoulders, realistic shallow depth of field.']];
+function tpEdit(id) {
+  const e = TP_EDITS.find(x => x[0] === id); if (!e) return;
+  const scr = tpScreenFor((tpCur && tpCur.core) || el.prompt.value);
+  const ins = e[3].replace(/\{SCREEN\}/g, scr).replace(/\{HEX\}/g, TP_HEX[scr]);
+  if (e[4]) el.ratio.value = e[4];
+  executeImageEdit(ins, trR(e[1], e[2]) + '...', e[4] || null).then(() => { if (id === 'k') tpCur = Object.assign({}, tpCur || {}, {kind: 'char', screen: scr}); if (id === 'empty') tpCur = Object.assign({}, tpCur || {}, {kind: 'bg'}); tpActions(); });
+}
+
+/* ---------------------------------------------------------------- batch shot list + ZIP */
+const TPB = {items: [], running: false, stop: false};
+const TP_KIND_WORDS = {char: 'char', character: 'char', 'کاراکتر': 'char', bg: 'bg', background: 'bg', 'پس‌زمینه': 'bg', 'پسزمینه': 'bg', shot: 'shot', 'شات': 'shot',
+                       sheet: 'sheet', 'برگه': 'sheet', thumb: 'thumb', cover: 'thumb', 'کاور': 'thumb', free: 'free', 'آزاد': 'free', green: 'char'};
+function tpParseBatch(txt) {
+  txt = String(txt || '').trim(); if (!txt) return [];
+  if (/^[\[{]/.test(txt)) {
+    try {
+      let j = JSON.parse(txt); if (!Array.isArray(j)) j = j.shots || j.items || j.storyboard || [j];
+      return j.map((x, i) => ({label: String(x.label || x.n || x.id || String(i + 1).padStart(2, '0')),
+        kind: TP_KIND_WORDS[String(x.kind || x.type || '').toLowerCase()] || (x.char_prompt && !x.image_prompt ? 'char' : x.bg_prompt && !x.image_prompt ? 'bg' : tpGet('kind')),
+        prompt: String(x.prompt || x.image_prompt || x.char_prompt || x.bg_prompt || x.text || '')})).filter(x => x.prompt.trim());
+    } catch (_) {}
+  }
+  return txt.split(/\n+/).map(l => l.trim()).filter(Boolean).map((l, i) => {
+    const m = l.match(/^([A-Za-z\u0600-\u06FF\u200c]+)\s*[:：]\s*(.+)$/), k = m && TP_KIND_WORDS[m[1].toLowerCase()];
+    return {label: String(i + 1).padStart(2, '0'), kind: k || tpGet('kind'), prompt: k ? m[2] : l};
+  });
+}
+async function tpBatchRun() {
+  if (TPB.running) return;
+  const list = tpParseBatch(document.getElementById('tp-batch-in').value);
+  if (!list.length) return showToast(trR('هر خط یک شات بنویس', 'Write one shot per line'), 'error');
+  const vars = Math.max(1, Math.min(4, +tpGet('vars') || 1)), par = Math.max(1, Math.min(3, +tpGet('par') || 2));
+  const jobs = [];
+  list.forEach(it => { for (let v = 0; v < vars; v++) jobs.push(Object.assign({}, it, {v, label: vars > 1 ? `${it.label}${String.fromCharCode(97 + v)}` : it.label})); });
+  TPB.running = true; TPB.stop = false; let done = 0, fail = 0; tpBatchUI();
+  const q = jobs.slice();
+  const worker = async () => {
+    while (q.length && !TPB.stop) {
+      const j = q.shift();
+      const card = {label: j.label, kind: j.kind, prompt: j.prompt, status: 'run'}; TPB.items.push(card); tpTray();
+      try { Object.assign(card, await tpRender({prompt: j.prompt, kind: j.kind}), {status: 'ok', label: j.label}); done++; }
+      catch (e) { card.status = 'err'; card.err = String(e && e.message || e).slice(0, 160); fail++; }
+      tpBatchMsg(trR(`${done + fail} از ${jobs.length} · ${fail} خطا`, `${done + fail} of ${jobs.length} · ${fail} failed`)); tpTray();
+    }
+  };
+  tpBatchMsg(trR(`شروع ${jobs.length} تصویر...`, `Starting ${jobs.length} images...`));
+  await Promise.all(Array.from({length: Math.min(par, jobs.length)}, worker));
+  TPB.running = false; tpBatchUI();
+  tpBatchMsg((TPB.stop ? trR('متوقف شد · ', 'Stopped · ') : '✓ ') + trR(`${done} تصویر ساخته شد${fail ? ' · ' + fail + ' خطا' : ''}`, `${done} made${fail ? ' · ' + fail + ' failed' : ''}`));
+  showToast(trR(`دسته‌ای تمام شد: ${done} تصویر`, `Batch done: ${done} images`), done ? 'success' : 'error');
+}
+async function tpRedo(i) {
+  const c = TPB.items[i]; if (!c || c.status === 'run') return;
+  c.status = 'run'; tpTray();
+  try { Object.assign(c, await tpRender({prompt: c.prompt, kind: c.kind}), {status: 'ok'}); } catch (e) { c.status = 'err'; c.err = String(e.message || e).slice(0, 160); }
+  tpTray();
+}
+const TP_CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+function tpCrc(u8) { let c = 0xFFFFFFFF; for (let i = 0; i < u8.length; i++) c = TP_CRC[(c ^ u8[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+function tpZip(files) {                            // store-only ZIP, UTF-8 names
+  const enc = new TextEncoder(), chunks = [], central = []; let off = 0;
+  for (const f of files) {
+    const name = enc.encode(f.name), data = f.data, crc = tpCrc(data);
+    const h = new DataView(new ArrayBuffer(30));
+    h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(6, 0x0800, true); h.setUint16(8, 0, true);
+    h.setUint16(10, 0, true); h.setUint16(12, 0x21, true); h.setUint32(14, crc, true); h.setUint32(18, data.length, true); h.setUint32(22, data.length, true);
+    h.setUint16(26, name.length, true); h.setUint16(28, 0, true);
+    chunks.push(new Uint8Array(h.buffer), name, data);
+    const c = new DataView(new ArrayBuffer(46));
+    c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint16(8, 0x0800, true); c.setUint16(10, 0, true);
+    c.setUint16(12, 0, true); c.setUint16(14, 0x21, true); c.setUint32(16, crc, true); c.setUint32(20, data.length, true); c.setUint32(24, data.length, true);
+    c.setUint16(28, name.length, true); c.setUint16(30, 0, true); c.setUint16(32, 0, true); c.setUint16(34, 0, true); c.setUint16(36, 0, true);
+    c.setUint32(38, 0, true); c.setUint32(42, off, true);
+    central.push(new Uint8Array(c.buffer), name);
+    off += 30 + name.length + data.length;
+  }
+  const csize = central.reduce((s, x) => s + x.length, 0);
+  const e = new DataView(new ArrayBuffer(22));
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, csize, true); e.setUint32(16, off, true);
+  return new Blob([...chunks, ...central, new Uint8Array(e.buffer)], {type: 'application/zip'});
+}
+const tpCanvasBytes = c => new Promise(r => c.toBlob(b => b.arrayBuffer().then(a => r(new Uint8Array(a))), 'image/png'));
+async function tpZipAll() {
+  const ok = TPB.items.filter(c => c.status === 'ok'); if (!ok.length) return;
+  setLoading(true, trR('ساخت ZIP...', 'Building ZIP...'));
+  try {
+    const files = [], manifest = [];
+    for (const c of ok) {
+      let cv = await tpCanvasFromB64(c.b64);
+      if (tpGet('export2k')) cv = tpSized(cv, c.ratio);
+      const base = `${c.label}_${tpSlug(c.core || c.prompt)}${c.kind === 'bg' ? '_BG' : ''}`;
+      files.push({name: base + '.png', data: await tpCanvasBytes(cv)});
+      let cut = null;
+      if (c.kind === 'char') { const k = tpChromaKey(cv, c.screen); cut = k.info.ok; files.push({name: base + '_CUT.png', data: await tpCanvasBytes(k.canvas)}); }
+      manifest.push({label: c.label, kind: c.kind, file: base + '.png', cut: c.kind === 'char' ? base + '_CUT.png' : null, clean_key: cut, model: c.model, prompt: c.prompt});
+    }
+    files.push({name: 'prompts.json', data: new TextEncoder().encode(JSON.stringify(manifest, null, 1))});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(tpZip(files)); a.download = `Atelier_batch_${tpStamp()}.zip`; document.body.appendChild(a); a.click(); a.remove();
+    showToast(trR(`${ok.length} تصویر در ZIP (کاراکترها با نسخه‌ی شفاف _CUT)`, `${ok.length} images zipped (characters also as _CUT)`), 'success');
+  } catch (e) { showToast('ZIP: ' + e.message, 'error'); } finally { setLoading(false); }
+}
+
+/* ---------------------------------------------------------------- UI */
+function tpStatus() {
+  const s = document.getElementById('tp-status'); if (!s) return;
+  s.textContent = trR('آخرین موتور تصویر: ', 'last image engine: ') + (tpLast.IMG || MS.good.IMG || '—') + ' · ' + trR('متن: ', 'text: ') + (tpLast.TXT || MS.good.TXT || '—');
+}
+function tpMount() {
+  const design = document.getElementById('panel-design');
+  if (!document.getElementById('tp-kind')) { const d = document.createElement('div'); d.id = 'tp-kind'; design.insertBefore(d, design.firstChild); }
+  const aes = document.getElementById('panel-aesthetics');
+  if (!document.getElementById('tp-engine')) { const d = document.createElement('div'); d.id = 'tp-engine'; aes.insertBefore(d, aes.firstChild); }
+  const por = document.getElementById('panel-portals');
+  if (!document.getElementById('tp-edits')) {
+    const d = document.createElement('div'); d.id = 'tp-edits'; por.insertBefore(d, por.firstChild);
+    const old = [...por.children].filter(x => x !== d), det = document.createElement('details'); det.id = 'tp-old-portals';
+    det.innerHTML = '<summary></summary>'; old.forEach(x => det.appendChild(x)); por.appendChild(det);
+  }
+  const pro = document.getElementById('panel-pro');
+  if (!document.getElementById('tp-batch')) { const d = document.createElement('div'); d.id = 'tp-batch'; pro.insertBefore(d, pro.firstChild); }
+  if (!document.getElementById('tp-actions')) { const d = document.createElement('div'); d.id = 'tp-actions'; el.historySection.parentElement.insertBefore(d, el.historySection); }
+  tpRenderAll();
+}
+function tpRenderAll() { tpKindUI(); tpEngineUI(); tpEditsUI(); tpBatchUI(); tpActions(); tpStatus(); }
+function tpKindUI() {
+  const box = document.getElementById('tp-kind'); if (!box) return;
+  const k = TP.kind;
+  box.innerHTML = `<div class="tp-lbl">${trR('نوع تصویر (ورک‌فلوی کانال)', 'Image type (channel workflow)')}</div>
+    <div class="tp-kinds">${TP_KINDS.map(r => `<button class="tp-kind ${r[0] === k ? 'on' : ''}" data-tp-kind="${r[0]}"><i class="fa-solid ${r[3]}"></i>${trR(r[1], r[2])}</button>`).join('')}</div>
+    <div class="tp-opts">
+      ${k === 'char' ? `<label>${trR('رنگ پرده', 'Screen')} <select data-tp="screen">${['auto', 'green', 'blue', 'magenta'].map(s => `<option value="${s}" ${TP.screen === s ? 'selected' : ''}>${s === 'auto' ? trR('خودکار', 'auto') : s}</option>`).join('')}</select></label>` : ''}
+      ${k === 'bg' ? `<label>${trR('جای خالی برای کاراکتر', 'Space for the character')} <select data-tp="pos">${['left', 'center', 'right'].map(s => `<option value="${s}" ${TP.pos === s ? 'selected' : ''}>${trR({left: 'چپ', center: 'وسط', right: 'راست'}[s], s)}</option>`).join('')}</select></label>` : ''}
+      ${k === 'char' || k === 'sheet' ? `<label class="tp-chk"><input type="checkbox" data-tp="plain" ${TP.plain ? 'checked' : ''}> ${trR('صورت ساده (چشم و دهان بعداً انیمیت می‌شوند)', 'Plain face (eyes/mouth animated later)')}</label>` : ''}
+    </div>
+    <p class="tp-hint">${{char: trR('سوژه تنها، تمام‌قد، روی پرده‌ی یکدست؛ بعد «✂ PNG شفاف».', 'Subject alone on a flat screen; then «✂ transparent PNG».'),
+      bg: trR('جای خالی، بدون حیوان و آدم، با فضای خالی برای کاراکتر.', 'Empty place, no animals or people, space left for the character.'),
+      shot: trR('شات کامل واقع‌گرا به سبک مستند.', 'Realistic documentary full shot.'),
+      sheet: trR('۴ نما از یک کاراکتر (۱۶:۹). بعد «📌 به رفرنس» تا همه‌ی شات‌ها یکدست شوند.', '4 views of one character (16:9). Then «📌 to reference» for consistent shots.'),
+      thumb: trR('کاور پرکنتراست برای شورتس، بدون متن.', 'High-contrast Shorts cover, no text.'),
+      free: trR('پرامپت تو، دست‌نخورده.', 'Your prompt, untouched.')}[k]}</p>`;
+}
+function tpEngineUI() {
+  const box = document.getElementById('tp-engine'); if (!box) return;
+  box.innerHTML = `<div class="tp-lbl">${trR('موتور و کیفیت', 'Engine & quality')}</div>
+    <div class="tp-opts col">
+      <label>${trR('مدل تصویر', 'Image model')} <select data-tp="model"><option value="auto" ${TP.model === 'auto' ? 'selected' : ''}>${trR('خودکار (بهترین در دسترس)', 'Auto (best available)')}</option>${IMG_MODELS.map(m => `<option value="${m}" ${TP.model === m ? 'selected' : ''}>${m}</option>`).join('')}</select></label>
+      <label>${trR('اندازه‌ی ساخت', 'Render size')} <select data-tp="size">${[['2K', '2K'], ['4K', '4K'], ['1K', '1K'], ['', trR('پیش‌فرض مدل', 'model default')]].map(s => `<option value="${s[0]}" ${TP.size === s[0] ? 'selected' : ''}>${s[1]}</option>`).join('')}</select></label>
+      <label class="tp-chk"><input type="checkbox" data-tp="export2k" ${TP.export2k ? 'checked' : ''}> ${trR('خروجی در اندازه‌ی کانال (۱۴۴۰×۲۵۶۰)', 'Export at channel size (1440×2560)')}</label>
+      <label class="tp-chk"><input type="checkbox" data-tp="translate" ${TP.translate ? 'checked' : ''}> ${trR('ترجمه‌ی دقیق فارسی به انگلیسی (بدون آرایش)', 'Faithful Persian → English')}</label>
+      <label class="tp-chk"><input type="checkbox" data-tp="rewrite" ${TP.rewrite ? 'checked' : ''}> ${trR('بازنویسی هنری پرامپت (حالت قدیم)', 'Art-director rewrite (old mode)')}</label>
+    </div><p class="tp-hint" id="tp-status"></p>`;
+  tpStatus();
+}
+function tpEditsUI() {
+  const box = document.getElementById('tp-edits'); if (!box) return;
+  box.innerHTML = `<div class="tp-lbl">${trR('ویرایش سریع کانال (روی تصویر بوم)', 'Channel quick edits (on the canvas)')}</div>
+    <div class="grid grid-cols-1 gap-2">${TP_EDITS.map(e => `<button class="micro-btn tp-edit" data-tp-edit="${e[0]}"><span>${trR(e[1], e[2])}</span><i class="fa-solid fa-arrow-right"></i></button>`).join('')}</div>`;
+  const s = document.querySelector('#tp-old-portals summary'); if (s) s.textContent = trR('سبک‌های تفننی قدیمی (لگو، اوریگامی، …)', 'Old fun styles (Lego, origami, …)');
+}
+function tpBatchMsg(t) { const m = document.getElementById('tp-batch-msg'); if (m) m.textContent = t; }
+function tpBatchUI() {
+  const box = document.getElementById('tp-batch'); if (!box) return;
+  const keep = document.getElementById('tp-batch-in'), val = keep ? keep.value : (localStorage.getItem('atelier-batch') || '');
+  box.innerHTML = `<div class="tp-lbl">${trR('ساخت دسته‌ای (لیست شات‌ها)', 'Batch (shot list)')}</div>
+    <textarea id="tp-batch-in" rows="6" placeholder="${trR('هر خط یک شات. با رفرنس‌ها و تنظیمات فعلی ساخته می‌شود.\nمی‌توانی اول خط نوع را بنویسی:\nchar: a pangolin curled into a ball\nbg: dry savanna at dawn\nshot: ...  ·  sheet: ...\nیا JSON شات‌های Trilomo را بچسبان.', 'One shot per line, made with the current references and settings.\nOptional type prefix:\nchar: a pangolin curled into a ball\nbg: dry savanna at dawn\nor paste Trilomo shots JSON.')}">${val.replace(/</g, '&lt;')}</textarea>
+    <div class="tp-opts">
+      <label>${trR('نسخه از هر شات', 'Takes per shot')} <select data-tp="vars">${[1, 2, 3, 4].map(n => `<option ${+TP.vars === n ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+      <label>${trR('هم‌زمان', 'Parallel')} <select data-tp="par">${[1, 2, 3].map(n => `<option ${+TP.par === n ? 'selected' : ''}>${n}</option>`).join('')}</select></label></div>
+    <div class="tp-row">${TPB.running ? `<button class="tp-btn" id="tp-batch-stop">${trR('توقف', 'Stop')}</button>` : `<button class="tp-btn pri" id="tp-batch-go">${trR('شروع ساخت دسته‌ای', 'Start batch')}</button>`}
+      <button class="tp-btn" id="tp-batch-zip" ${TPB.items.some(c => c.status === 'ok') ? '' : 'disabled'}>ZIP</button>
+      <button class="tp-btn ghost" id="tp-batch-clear" ${TPB.items.length && !TPB.running ? '' : 'disabled'}>${trR('پاک', 'Clear')}</button></div>
+    <p class="tp-hint" id="tp-batch-msg"></p><div id="tp-tray"></div>`;
+  tpTray();
+}
+function tpTray() {
+  const t = document.getElementById('tp-tray'); if (!t) return;
+  t.innerHTML = TPB.items.map((c, i) => `<div class="tp-card ${c.status}">
+    ${c.status === 'ok' ? `<img src="data:image/png;base64,${c.b64}" data-tp-open="${i}" title="${trR('به بوم', 'to canvas')}">` : `<div class="tp-ph">${c.status === 'run' ? '<span class="tp-spin"></span>' : '⚠'}</div>`}
+    <div class="tp-cl"><b>${c.label}</b> · ${tpKindName(c.kind)}</div>
+    ${c.status === 'err' ? `<div class="tp-err" title="${String(c.err || '').replace(/"/g, '&quot;')}">${String(c.err || '').slice(0, 60)}</div>` : ''}
+    <div class="tp-cb">${c.status === 'ok' ? `<button data-tp-dl="${i}" title="PNG">⬇</button>${c.kind === 'char' ? `<button data-tp-cut="${i}" title="${trR('PNG شفاف', 'transparent PNG')}">✂</button>` : ''}` : ''}
+      ${c.status !== 'run' ? `<button data-tp-redo="${i}" title="${trR('دوباره', 'redo')}">↻</button><button data-tp-del="${i}" title="${trR('حذف', 'remove')}">✕</button>` : ''}</div></div>`).join('');
+}
+function tpActions() {
+  const b = document.getElementById('tp-actions'); if (!b) return;
+  const on = !!currentBase64Image;
+  b.innerHTML = `<button class="tp-act" data-tp-act="save" ${on ? '' : 'disabled'}><i class="fa-solid fa-download"></i> ${TP.export2k ? 'PNG 1440×2560' : 'PNG'}</button>
+    <button class="tp-act" data-tp-act="key" ${on ? '' : 'disabled'}><i class="fa-solid fa-scissors"></i> ${trR('PNG شفاف', 'Transparent PNG')}</button>
+    <button class="tp-act" data-tp-act="ref" ${on ? '' : 'disabled'}><i class="fa-solid fa-thumbtack"></i> ${trR('به رفرنس', 'To reference')}</button>
+    <button class="tp-act" data-tp-act="again" ${tpCur ? '' : 'disabled'}><i class="fa-solid fa-rotate"></i> ${trR('یک نسخه‌ی دیگر', 'Another take')}</button>
+    ${tpCur ? `<span class="tp-meta">${tpKindName(tpCur.kind)} · ${tpCur.model || ''}</span>` : ''}`;
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-tp-kind],[data-tp-edit],[data-tp-act],#tp-batch-go,#tp-batch-stop,#tp-batch-zip,#tp-batch-clear,[data-tp-open],[data-tp-dl],[data-tp-cut],[data-tp-redo],[data-tp-del]');
+  if (!t) return;
+  e.preventDefault();
+  if (t.dataset.tpKind) { TP.kind = t.dataset.tpKind; if (TP.kind === 'sheet') el.ratio.value = '16:9'; else if (el.ratio.value === '16:9' && TP.kind !== 'free') el.ratio.value = '9:16'; TP.ratio = el.ratio.value; tpSave(); tpKindUI(); return; }
+  if (t.dataset.tpEdit) return tpEdit(t.dataset.tpEdit);
+  const a = t.dataset.tpAct;
+  if (a === 'save') return tpSaveCurrent();
+  if (a === 'key') return tpKeyCurrent();
+  if (a === 'ref') return tpToRef();
+  if (a === 'again') return tpCur && generateMain({prompt: el.prompt.value || tpCur.core, kind: tpCur.kind});
+  if (t.id === 'tp-batch-go') return tpBatchRun();
+  if (t.id === 'tp-batch-stop') { TPB.stop = true; tpBatchMsg(trR('بعد از تصویرهای در حال ساخت می‌ایستد...', 'Stopping after the running images...')); return; }
+  if (t.id === 'tp-batch-zip') return tpZipAll();
+  if (t.id === 'tp-batch-clear') { TPB.items = []; tpBatchUI(); return; }
+  const i = +(t.dataset.tpOpen ?? t.dataset.tpDl ?? t.dataset.tpCut ?? t.dataset.tpRedo ?? t.dataset.tpDel), c = TPB.items[i];
+  if (t.dataset.tpOpen !== undefined && c) { pushUndo(); drawImageToCanvas(c.b64, c.ratio, true).then(() => { tpCur = c; tpActions(); }); return; }
+  if (t.dataset.tpDl !== undefined && c) { tpCanvasFromB64(c.b64).then(cv => { cv = tpGet('export2k') ? tpSized(cv, c.ratio) : cv; tpDownloadCanvas(cv, `${c.label}_` + tpName(c, cv.width, cv.height, c.kind === 'bg' ? 'BG' : '')); }); return; }
+  if (t.dataset.tpCut !== undefined && c) { tpCanvasFromB64(c.b64).then(cv => tpKeyModal(tpChromaKey(cv, c.screen), c)); return; }
+  if (t.dataset.tpRedo !== undefined) return tpRedo(i);
+  if (t.dataset.tpDel !== undefined) { TPB.items.splice(i, 1); tpBatchUI(); }
+});
+document.addEventListener('change', e => {
+  const k = e.target.dataset && e.target.dataset.tp; if (!k) return;
+  TP[k] = e.target.type === 'checkbox' ? e.target.checked : e.target.value; tpSave();
+  if (k === 'export2k') tpActions();
+  if (k === 'model' || k === 'size') tpStatus();
+});
+document.addEventListener('input', e => { if (e.target.id === 'tp-batch-in') { try { localStorage.setItem('atelier-batch', e.target.value); } catch (_) {} } });
+el.ratio.addEventListener('change', () => { TP.ratio = el.ratio.value; tpSave(); });
+
+/* hooks for Trilomo's robot (core/gemapp.py, UI mode) */
+window.ATELIER_CAPS = {v: 2, multiref: true, noref: true, exact: true, maxRefs: MAX_REFS};
+window.atelierClearRefs = () => { refImages = []; syncRefs(); return true; };
+window.atelierSetMode = o => { TPX = o ? Object.assign({}, o) : null; return true; };
+
+/* start */
+(function tpInit() {
+  if (TP.ratio && [...el.ratio.options].some(o => o.value === TP.ratio)) el.ratio.value = TP.ratio;
+  tpMount();
+})();
+
+</script>
+</body>
+</html>

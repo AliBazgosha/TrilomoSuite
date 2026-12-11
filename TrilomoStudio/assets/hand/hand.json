@@ -1,0 +1,244 @@
+{
+ "version": 1,
+ "note": "Narrator hand cut-outs (Trilomo 1.3.5). edge = the frame side the forearm comes from in the picture; tip = fingertip px in the picture; scale = size on a 1080-wide frame.",
+ "poses": {
+  "rest": {
+   "kind": "free",
+   "tone": "ignore",
+   "dur": 2.0,
+   "scale": 0.62,
+   "motion": "tap",
+   "fa": "دست آرام روی میز؛ با انگشت‌ها ضرب می‌گیرد (بی‌حوصلگی)",
+   "en": "rests flat and drums the fingers, impatient, waiting for Lumo to leave",
+   "file": "rest.png",
+   "w": 1286,
+   "h": 383,
+   "edge": "right",
+   "tip": [
+    0,
+    219
+   ]
+  },
+  "point": {
+   "kind": "lumo",
+   "tone": "cold",
+   "dur": 1.8,
+   "scale": 0.62,
+   "motion": "jab",
+   "fa": "با انگشت به لومو اشاره می‌کند: «تو. بیرون.»",
+   "en": "points straight at Lumo: \"you. out.\"",
+   "file": "point.png",
+   "w": 1234,
+   "h": 356,
+   "edge": "right",
+   "tip": [
+    0,
+    114
+   ]
+  },
+  "nudge": {
+   "kind": "lumo",
+   "tone": "cold",
+   "dur": 1.8,
+   "scale": 0.62,
+   "motion": "push",
+   "fa": "با لبه‌ی دست لومو را آرام از کادر کنار می‌زند",
+   "en": "gently pushes Lumo sideways out of the frame with the edge of the hand",
+   "file": "nudge.png",
+   "w": 1046,
+   "h": 538,
+   "edge": "right",
+   "tip": [
+    55,
+    308
+   ]
+  },
+  "pinch": {
+   "kind": "lumo",
+   "tone": "harsh",
+   "dur": 2.0,
+   "scale": 1.25,
+   "motion": "carry",
+   "fa": "لومو را از لاکش برمی‌دارد و بیرون کادر می‌برد",
+   "en": "picks Lumo up by the shell and carries him out of the frame (the one \"harsh\" moment; never rough)",
+   "file": "pinch.png",
+   "w": 242,
+   "h": 572,
+   "edge": "top",
+   "tip": [
+    124,
+    571
+   ]
+  },
+  "pat": {
+   "kind": "lumo",
+   "tone": "soft",
+   "dur": 1.7,
+   "scale": 1.25,
+   "motion": "pat",
+   "fa": "یک لحظه روی سر لومو دست می‌کشد و سریع پس می‌کشد (لحظه‌ی دل‌نازکی، کمیاب)",
+   "en": "pats Lumo on the head once and pulls back fast (the rare soft slip, denied right after)",
+   "file": "pat.png",
+   "w": 183,
+   "h": 674,
+   "edge": "top",
+   "tip": [
+    62,
+    673
+   ]
+  },
+  "stop": {
+   "kind": "free",
+   "tone": "cold",
+   "dur": 1.6,
+   "scale": 1.25,
+   "motion": "pop",
+   "fa": "کف دست رو به دوربین: «بس کن.»",
+   "en": "palm to the camera: \"stop.\"",
+   "file": "stop.png",
+   "w": 197,
+   "h": 633,
+   "edge": "bottom",
+   "tip": [
+    89,
+    0
+   ]
+  },
+  "one_sec": {
+   "kind": "free",
+   "tone": "cold",
+   "dur": 1.6,
+   "scale": 1.25,
+   "motion": "pop",
+   "fa": "انگشت بالا: «یک لحظه.» / «الان نه.»",
+   "en": "one finger up: \"one moment\" / \"not now\"",
+   "file": "one_sec.png",
+   "w": 189,
+   "h": 607,
+   "edge": "bottom",
+   "tip": [
+    43,
+    0
+   ]
+  },
+  "mug": {
+   "kind": "free",
+   "tone": "ignore",
+   "dur": 2.2,
+   "scale": 0.62,
+   "motion": "sip",
+   "fa": "فنجان قهوه را برمی‌دارد و بی‌اعتنا ادامه می‌دهد",
+   "en": "picks up the coffee mug and keeps narrating, ignoring Lumo",
+   "file": "mug.png",
+   "w": 1198,
+   "h": 330,
+   "edge": "right",
+   "tip": [
+    0,
+    169
+   ]
+  },
+  "present": {
+   "kind": "lumo",
+   "tone": "soft",
+   "dur": 1.8,
+   "scale": 0.62,
+   "motion": "offer",
+   "fa": "کف دست رو به بالا به سمت لومو: «بفرما، نوبت توست.» (فقط برای خط خود لومو)",
+   "en": "palm up toward Lumo: \"fine. your line.\" (only when the Narrator lets Lumo speak)",
+   "file": "present.png",
+   "w": 1284,
+   "h": 360,
+   "edge": "right",
+   "tip": [
+    0,
+    225
+   ]
+  },
+  "thumbs_up": {
+   "kind": "free",
+   "tone": "soft",
+   "dur": 1.6,
+   "scale": 0.7022,
+   "motion": "jab",
+   "fa": "شست بالا: «خوب بود.» (لحظه‌ی دل‌نازکی، کمیاب؛ راوی بلافاصله انکار می‌کند)",
+   "en": "a quick thumbs up: \"fine. that was good.\" (a rare soft slip, denied right after)",
+   "file": "thumbs_up.png",
+   "w": 355,
+   "h": 1125,
+   "edge": "bottom",
+   "tip": [
+    199,
+    6
+   ]
+  },
+  "shoo": {
+   "kind": "lumo",
+   "tone": "cold",
+   "dur": 1.8,
+   "scale": 0.5775,
+   "motion": "shoo",
+   "fa": "با پشت دست لومو را «کیش» می‌کند: «برو، برو.»",
+   "en": "shoos Lumo away with the back of the hand: \"go on. go.\"",
+   "file": "shoo.png",
+   "w": 1290,
+   "h": 374,
+   "edge": "right",
+   "tip": [
+    0,
+    216
+   ]
+  },
+  "cover": {
+   "kind": "lumo",
+   "tone": "harsh",
+   "dur": 1.8,
+   "scale": 1.25,
+   "motion": "press",
+   "fa": "کف دست از بالای قاب فشار می‌آید روی لب‌های لومو و صداش می‌میرد (سلاحِ تدوینی راوی؛ حداکثر یک بار در هر Short)",
+   "en": "the palm comes down from the top of the frame over Lumo's mouth and his voice dies mid-word (the Narrator's edit weapon; at most once per Short)",
+   "file": "cover.png",
+   "w": 656,
+   "h": 1401,
+   "edge": "top",
+   "tip": [
+    325,
+    1400
+   ]
+  },
+  "lift": {
+   "kind": "lumo",
+   "tone": "harsh",
+   "dur": 2.0,
+   "scale": 1.25,
+   "motion": "carry",
+   "fa": "لومو را از لاکش برمی‌دارد و بیرون کادر می‌برد (گگ «بردن بیرون»)",
+   "en": "picks Lumo up by the shell and lifts him out of the frame (the Narrator edit gag)",
+   "file": "pinch.png",
+   "w": 242,
+   "h": 572,
+   "edge": "top",
+   "tip": [
+    124,
+    571
+   ]
+  },
+  "shove": {
+   "kind": "lumo",
+   "tone": "harsh",
+   "dur": 1.8,
+   "scale": 0.7,
+   "motion": "push",
+   "fa": "با لبه‌ی دست لومو را از کادر بیرون می‌کوباند (گگ «کوباندن بیرون»)",
+   "en": "shoves Lumo out of the frame with the edge of the hand (the Narrator edit gag)",
+   "file": "nudge.png",
+   "w": 1046,
+   "h": 538,
+   "edge": "right",
+   "tip": [
+    55,
+    308
+   ]
+  }
+ }
+}

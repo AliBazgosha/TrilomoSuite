@@ -1,0 +1,37 @@
+# Python environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime / user data (projects, episodes, libraries, browser profiles, caches)
+*/TrilomoData/
+*/projects/
+*/library/
+*/episodes/
+*/data/
+*/backups/
+*/logs/
+*/tmp/
+*/tmp*/
+
+# Downloaded models (each app fetches them itself)
+*/models/*
+!MemeVault/models/_README.txt
+
+# Machine-specific settings and secrets
+*/config.json
+TrilomoStudio/lumo/paths.json
+
+# Installer payloads re-downloaded by pip
+TrilomoStudio/installer/wheels/
+TrilomoStudio/installer/_cache/
+*/unins000.dat
+*/unins000.exe
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Trilomo Lumo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/ui/avatar_photo.png">
+<link rel="stylesheet" href="/web/app.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand"><img src="/ui/avatar_photo.png" alt="" onerror="this.onerror=null;this.style.visibility='hidden'"><b>استودیو لومو</b><span id="ver" class="dim"></span></div>
+  <div class="pills">
+    <span id="pAE" class="pill bad" title="اتصال به پنل Trilomo Lumo در افترافکت">افتر: …</span>
+    <span id="pM" class="pill" title="لایه MASCOT در کامپ فعال">لومو: …</span>
+    <span id="qChip" class="pill warn hide"></span>
+  </div>
+  <div class="grow"></div>
+  <div class="btns">
+    <button id="bUndo" title="واگرد در افتر (Ctrl+Z)">↶ واگرد</button>
+    <button id="bRedo" title="ازنو در افتر (Ctrl+Shift+Z)">↷ ازنو</button>
+    <button id="bHist" class="icon" title="تاریخچه‌ی کارهای این برنامه (برگشتن چند قدم)">▾</button>
+    <button id="bPal" title="پالت دستورها — فارسی بنویسید (Ctrl+K)">⌘ دستور</button>
+    <span class="sep"></span>
+    <button id="bUpdate" class="primary" title="کشیدن دوباره‌ی نقاشی‌ها با انتخاب‌های تازه (U)">به‌روزرسانی <i id="pendN" class="badge hide">0</i></button>
+    <label class="chk" title="بعد از هر انتخاب خودش به‌روزرسانی کند (در پس‌زمینه)"><input type="checkbox" id="cAuto"> خودکار</label>
+    <button id="bBuild" title="ساخت لومو از صدای گوینده (اولین بار)">ساخت لومو</button>
+    <div id="job" class="job hide"><div class="bar"><i></i></div><span class="jl"></span><button id="bStop" class="small">توقف</button></div>
+    <span class="sep"></span>
+    <button id="bHelp" class="icon" title="راهنما و میانبرها (?)">?</button>
+  </div>
+</header>
+
+<main id="main">
+  <section id="left">
+    <div id="stage">
+      <canvas id="view"></canvas>
+      <div id="ovTL" class="ov"></div>
+      <div id="ovPend" class="ov chip hide"></div>
+      <div id="ovMsg" class="ov center hide"></div>
+      <div id="ovLight" class="ov light hide"></div>
+      <canvas id="ovScene" class="ov hide"></canvas>
+    </div>
+    <div id="transport" dir="ltr">
+      <button id="tHome" class="icon" title="شروع (Home)">⏮</button>
+      <button id="tPk" class="icon" title="انتخاب قبلی ([)">⇤</button>
+      <button id="tPf" class="icon" title="یک فریم عقب (←)">◀︎</button>
+      <button id="tPlay" class="icon big" title="پخش / توقف (Space)">▶</button>
+      <button id="tNf" class="icon" title="یک فریم جلو (→)">▶︎</button>
+      <button id="tNk" class="icon" title="انتخاب بعدی (])">⇥</button>
+      <button id="tEnd" class="icon" title="پایان (End)">⏭</button>
+      <input id="tTime" class="time" value="00:00.00" title="زمان (۱/۱۰۰ ثانیه) — بنویسید و Enter">
+      <span id="tDur" class="dim">/ 00:00.00</span>
+      <button id="tLoop" class="tog" title="تکرار ۶ ثانیه دور مکان‌نما (L)">⟲ تکرار</button>
+      <select id="tRate" title="سرعت پخش"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option></select>
+      <input id="tVol" type="range" min="0" max="1" step="0.05" value="1" title="صدا">
+      <div class="grow"></div>
+      <select id="bgMode" title="پس‌زمینه‌ی پیش‌نمایش">
+        <option value="auto">پس‌زمینه: ویدیوی شما (زنده)</option>
+        <option value="ae">پس‌زمینه: فریم دقیق افتر</option>
+        <option value="grey">پس‌زمینه: خاکستری</option>
+        <option value="check">پس‌زمینه: شطرنجی</option>
+      </select>
+      <button id="tAE" title="همین فریم را دقیقاً از افترافکت بگیر (با لومو واقعی)">📷 فریم افتر</button>
+      <button id="tZoom" class="tog" title="بزرگ‌نمایی روی لومو (Z)">🔍</button>
+    </div>
+    <div id="nowBar"></div>
+  </section>
+
+  <aside id="side">
+    <nav id="tabs">
+      <button data-t="face" class="on">چهره</button>
+      <button data-t="hand">دست</button>
+      <button data-t="mouth">دهان</button>
+      <button data-t="moods">حالت‌ها</button>
+      <button data-t="moments">لحظه‌ها</button>
+      <button data-t="light">نور</button>
+      <button data-t="scene" title="محیط هوشمند: جای ایستادن، نور صحنه، دانه و تاری، رد شدن از پشت اشیا">صحنه</button>
+      <button data-t="ai" title="کارگردان: دست‌ها و حالت‌ها برای حضورهای لومو (آفلاین یا Gemini)">کارگردان</button>
+      <button data-t="script">متن</button>
+      <button data-t="set">تنظیمات</button>
+    </nav>
+    <div id="panes">
+      <div class="pane on" id="pane-face"></div>
+      <div class="pane" id="pane-hand"></div>
+      <div class="pane" id="pane-mouth"></div>
+      <div class="pane" id="pane-moods"></div>
+      <div class="pane" id="pane-moments"></div>
+      <div class="pane" id="pane-light"></div>
+      <div class="pane" id="pane-scene"></div>
+      <div class="pane" id="pane-ai"></div>
+      <div class="pane" id="pane-script"></div>
+      <div class="pane" id="pane-set"></div>
+    </div>
+  </aside>
+</main>
+
+<section id="tlWrap">
+  <div id="tlBar">
+    <b>تایم‌لاین</b>
+    <span class="dim">کشیدن = جابه‌جایی · دابل‌کلیک = انتخاب در آن لحظه · Delete = حذف · Ctrl+چرخ = زوم</span>
+    <div class="grow"></div>
+    <label title="جابه‌جایی‌ها به کجا بچسبند">چسبیدن:
+      <select id="snap"><option value="frame">فریم</option><option value="word">کلمه</option><option value="off">آزاد (۰٫۰۱ ثانیه)</option></select>
+    </label>
+    <button id="tlFit" class="small" title="کل صدا (F)">همه</button>
+    <button id="tlZin" class="small" title="زوم +">＋</button>
+    <button id="tlZout" class="small" title="زوم −">－</button>
+    <label class="chk" title="تایم‌لاین همراه مکان‌نما حرکت کند"><input type="checkbox" id="tlFollow" checked> دنبال کردن</label>
+  </div>
+  <div id="tlBox"><canvas id="tl"></canvas><div id="tlTip" class="tip hide"></div></div>
+</section>
+
+<footer id="status"><span id="stMsg"></span><div class="grow"></div><span id="stAE" class="dim"></span></footer>
+
+<div id="pop" class="pop hide"></div>
+<div id="menu" class="menu hide"></div>
+<div id="toasts"></div>
+<div id="pal" class="modal hide"><div class="box pal"><input id="palIn" placeholder="چه کار کنم؟  مثلاً: چهره خوشحال · در ۱۲ ثانیه دست لایک · لومو بیاد · پین · به‌روزرسانی" autocomplete="off"><div id="palList"></div><p class="dim" id="palHint">↑↓ انتخاب · Enter اجرا · Esc بستن · عدد = زمان (۱۲ یا ۱:۰۵)</p></div></div>
+<div id="help" class="modal hide"><div class="box">
+  <h2>راهنمای استودیو لومو</h2>
+  <p>این برنامه کنار افترافکت کار می‌کند: هر کاری اینجا انجام دهید، همان لحظه در افتر (روی لایه MASCOT) ثبت می‌شود و با <b>Ctrl+Z</b> برمی‌گردد. پنل Trilomo Lumo در افتر باید باز باشد (داک‌شده هم کافی است).</p>
+  <ol>
+    <li>مکان‌نما را روی تایم‌لاین ببرید (یا پخش کنید و متوقف کنید).</li>
+    <li>از گالری‌ها (چهره، دست، دهان، حالت‌ها) یک تصویر را کلیک کنید ← از همان لحظه به بعد اعمال می‌شود.</li>
+    <li><b>به‌روزرسانی</b> (یا تیک «خودکار») ← نقاشی‌ها در پس‌زمینه کشیده می‌شوند و پیش‌نمایش عوض می‌شود.</li>
+    <li>نور: همه‌ی اسلایدرها زنده‌اند — پیش‌نمایش همین‌جا با نور ویدیوی خودتان عوض می‌شود.</li>
+  </ol>
+  <h3>میانبرها</h3>
+  <table class="keys">
+    <tr><td>Space</td><td>پخش / توقف</td><td>← / →</td><td>یک فریم</td></tr>
+    <tr><td>Shift + ← / →</td><td>یک ثانیه</td><td>[ / ]</td><td>انتخاب قبلی / بعدی</td></tr>
+    <tr><td>Home / End</td><td>شروع / پایان</td><td>L</td><td>تکرار ۶ ثانیه</td></tr>
+    <tr><td>U</td><td>به‌روزرسانی</td><td>Ctrl+Z / Ctrl+Shift+Z</td><td>واگرد / ازنو</td></tr>
+    <tr><td>Delete</td><td>حذف انتخاب‌شده در تایم‌لاین</td><td>F</td><td>کل تایم‌لاین</td></tr>
+    <tr><td>Ctrl + C / V</td><td>کپی / چسباندن «ظاهر» این لحظه</td><td>Z</td><td>بزرگ‌نمایی روی لومو</td></tr>
+    <tr><td>1 … 9</td><td>چهره‌های پرکاربرد</td><td>M</td><td>لحظه‌ی کارتونی انتخاب‌شده</td></tr>
+    <tr><td>Ctrl + K</td><td>پالت دستورها (فارسی)</td><td>Shift + ?</td><td>همین راهنما</td></tr>
+    <tr><td>Alt + کشیدن</td><td>بدون چسبیدن (۰٫۰۱ ثانیه)</td><td>Shift + کشیدن</td><td>چسبیدن به کلمه</td></tr>
+  </table>
+  <p class="dim">نام چهره‌ها، دست‌ها و کدها انگلیسی می‌مانند (همان کدهای اسکریپت: <code>[face=excited hand=wave]</code>).</p>
+  <button id="helpClose" class="primary">باشه</button>
+</div></div>
+
+<script src="/api/consts.js"></script>
+<script src="/web/relight.js"></script>
+<script src="/web/app.js"></script>
+</body>
+</html>

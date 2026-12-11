@@ -1,0 +1,404 @@
+{
+ "size": 1024,
+ "base": "_base.png",
+ "blink": "B_closed.png",
+ "faces": {
+  "normal": {
+   "file": "E_normal.png",
+   "mouthset": "neutral",
+   "mouthless": true
+  },
+  "grumpy": {
+   "file": "E_grumpy.png",
+   "mouthset": "upset",
+   "mouthless": true
+  },
+  "awkward": {
+   "file": "E_awkward.png",
+   "mouthset": "upset",
+   "mouthless": true
+  },
+  "disappointed": {
+   "file": "E_disappointed.png",
+   "mouthset": "upset",
+   "mouthless": true
+  },
+  "flattered": {
+   "file": "E_flattered.png",
+   "mouthset": "happy",
+   "blink": false,
+   "mouthless": true
+  },
+  "kawaii": {
+   "file": "E_kawaii.png",
+   "mouthset": "happy",
+   "mouthless": true
+  },
+  "scared": {
+   "file": "E_scared.png",
+   "mouthset": "upset",
+   "tremble": 0.6,
+   "mouthless": true
+  },
+  "creepy": {
+   "file": "E_creepy.png",
+   "mouthset": "upset",
+   "blink": false,
+   "look": false,
+   "mouthless": true
+  },
+  "sleepy": {
+   "file": "E_sleepy.png",
+   "mouthset": "neutral",
+   "blink_rate": 0.5,
+   "mouthless": true
+  },
+  "gigachad": {
+   "file": "E_gigachad.png",
+   "mouthset": "neutral",
+   "look": false,
+   "mask_bottom": 548,
+   "mouthless": true
+  },
+  "awkward_stare": {
+   "file": "E_awkward_stare.png",
+   "mouthset": "neutral",
+   "blink": false,
+   "mouthless": true
+  },
+  "shocked": {
+   "file": "E_shocked.png",
+   "mouthset": "neutral",
+   "mouthless": true
+  },
+  "excited": {
+   "file": "E_excited.png",
+   "mouthset": "happy",
+   "mouthless": true
+  },
+  "smug": {
+   "file": "E_smug.png",
+   "mouthset": "happy",
+   "mouthless": true
+  },
+  "angry": {
+   "file": "E_angry.png",
+   "mouthset": "upset",
+   "mouthless": true
+  },
+  "crying": {
+   "file": "E_crying.png",
+   "mouthset": "upset",
+   "blink": false,
+   "mouthless": true
+  },
+  "thinking": {
+   "file": "E_thinking.png",
+   "mouthset": "neutral",
+   "mouthless": true
+  },
+  "eyeroll": {
+   "file": "E_eyeroll.png",
+   "mouthset": "neutral",
+   "blink": false,
+   "mouthless": true
+  },
+  "proud": {
+   "file": "E_proud.png",
+   "mouthset": "happy",
+   "mouthless": true,
+   "blink": false,
+   "look": false
+  },
+  "adoring": {
+   "file": "E_adoring.png",
+   "mouthset": "happy",
+   "mouthless": true
+  },
+  "beaming": {
+   "file": "E_beaming.png",
+   "mouthset": "happy",
+   "mouthless": true,
+   "blink": false,
+   "look": false
+  },
+  "curious": {
+   "file": "E_curious.png",
+   "mouthset": "neutral",
+   "mouthless": true,
+   "look": false
+  },
+  "caught": {
+   "file": "E_caught.png",
+   "mouthset": "upset",
+   "mouthless": true,
+   "look": false
+  },
+  "scheming": {
+   "file": "E_scheming.png",
+   "mouthset": "happy",
+   "mouthless": true,
+   "blink": false,
+   "look": false
+  },
+  "ecstatic": {
+   "file": "E_ecstatic.png",
+   "mouthset": "happy",
+   "mouthless": true,
+   "blink": false,
+   "look": false
+  },
+  "confused": {
+   "file": "E_confused.png",
+   "mouthset": "neutral",
+   "mouthless": true,
+   "look": false
+  },
+  "nervous": {
+   "file": "E_nervous.png",
+   "mouthset": "upset",
+   "mouthless": true,
+   "tremble": 0.5
+  },
+  "cozy": {
+   "file": "E_cozy.png",
+   "mouthset": "neutral",
+   "mouthless": true,
+   "blink": false,
+   "look": false
+  },
+  "weary": {
+   "file": "E_weary.png",
+   "mouthset": "neutral",
+   "mouthless": false,
+   "blink": false,
+   "look": false
+  },
+  "skeptical": {
+   "file": "E_skeptical.png",
+   "mouthset": "neutral",
+   "mouthless": false,
+   "blink": false,
+   "look": false
+  },
+  "irritated": {
+   "file": "E_irritated.png",
+   "mouthset": "neutral",
+   "mouthless": false,
+   "blink": false,
+   "look": false
+  },
+  "defeated": {
+   "file": "E_defeated.png",
+   "mouthset": "neutral",
+   "mouthless": false,
+   "blink": false,
+   "look": false
+  },
+  "hurt": {
+   "file": "E_hurt.png",
+   "mouthset": "neutral",
+   "mouthless": false,
+   "blink": false,
+   "look": false
+  },
+  "fretful": {
+   "file": "E_fretful.png",
+   "mouthset": "neutral",
+   "mouthless": false,
+   "blink": false,
+   "look": false
+  }
+ },
+ "specials": {
+  "gigachad_meme": {
+   "file": "S_gigachad_meme.png",
+   "note": "full drawing, replaces body+face, no lip-sync"
+  },
+  "grossup": {
+   "file": "specials/S_grossup_hold.png",
+   "frames": {
+    "in": "specials/S_grossup_in.png",
+    "hold": "specials/S_grossup_hold.png",
+    "out": "specials/S_grossup_in.png"
+   },
+   "animated": true,
+   "photo_only": true,
+   "note": "gross-up: disgusting realistic close-up (Ren & Stimpy style)"
+  },
+  "eyepop": {
+   "file": "specials/S_eyepop_hold.png",
+   "frames": {
+    "in": "specials/S_eyepop_in.png",
+    "hold": "specials/S_eyepop_hold.png",
+    "out": "specials/S_eyepop_in.png"
+   },
+   "animated": true,
+   "photo_only": true,
+   "note": "eyes pop out + jaw drop (huge shock)"
+  },
+  "rage": {
+   "file": "specials/S_rage_hold.png",
+   "frames": {
+    "in": "specials/S_rage_in.png",
+    "hold": "specials/S_rage_hold.png",
+    "out": "specials/S_rage_in.png"
+   },
+   "animated": true,
+   "photo_only": true,
+   "note": "red face + steam from the head (anger)"
+  },
+  "melt": {
+   "file": "specials/S_melt_hold.png",
+   "frames": {
+    "in": "specials/S_melt_in.png",
+    "hold": "specials/S_melt_hold.png",
+    "out": "specials/S_melt_in.png"
+   },
+   "animated": true,
+   "photo_only": true,
+   "note": "melts into a puddle (exhausted / embarrassed)"
+  },
+  "squash": {
+   "file": "specials/S_squash_hold.png",
+   "frames": {
+    "in": "specials/S_squash_in.png",
+    "hold": "specials/S_squash_hold.png",
+    "out": "specials/S_squash_in.png"
+   },
+   "animated": true,
+   "photo_only": true,
+   "note": "flattened by an anvil (crushed / bad news)"
+  },
+  "hearts": {
+   "file": "specials/S_hearts_hold.png",
+   "frames": {
+    "in": "specials/S_hearts_in.png",
+    "hold": "specials/S_hearts_hold.png",
+    "out": "specials/S_hearts_in.png"
+   },
+   "animated": true,
+   "photo_only": true,
+   "note": "heart eyes (in love / wants it)"
+  },
+  "crack": {
+   "file": "specials/S_crack_hold.png",
+   "frames": {
+    "in": "specials/S_crack_in.png",
+    "hold": "specials/S_crack_hold.png",
+    "out": "specials/S_crack_in.png"
+   },
+   "animated": true,
+   "photo_only": true,
+   "note": "freezes and cracks like porcelain (speechless shock)"
+  },
+  "soul": {
+   "file": "specials/S_soul_hold.png",
+   "frames": {
+    "in": "specials/S_soul_in.png",
+    "hold": "specials/S_soul_hold.png",
+    "out": "specials/S_soul_in.png"
+   },
+   "animated": true,
+   "photo_only": true,
+   "note": "the soul leaves the body (dead inside / cringe)"
+  }
+ },
+ "hands": {
+  "crossed": {
+   "pose": "crossed"
+  },
+  "relaxed": {
+   "pose": "relaxed"
+  },
+  "wave": {
+   "pose": "wave"
+  },
+  "point_cam": {
+   "pose": "point_cam"
+  },
+  "point_side": {
+   "pose": "point_side"
+  },
+  "chin": {
+   "pose": "chin"
+  },
+  "shrug": {
+   "pose": "shrug"
+  },
+  "thumbs_up": {
+   "pose": "thumbs_up"
+  },
+  "facepalm": {
+   "pose": "facepalm"
+  },
+  "head_scratch": {
+   "pose": "head_scratch"
+  },
+  "both_up": {
+   "pose": "both_up"
+  },
+  "explain": {
+   "pose": "explain"
+  },
+  "point_left": {
+   "pose": "point_left"
+  },
+  "point_up": {
+   "pose": "point_up"
+  },
+  "point_down": {
+   "pose": "point_down"
+  },
+  "think": {
+   "pose": "think"
+  },
+  "count": {
+   "pose": "count"
+  },
+  "stop": {
+   "pose": "stop"
+  },
+  "fist_pump": {
+   "pose": "fist_pump"
+  },
+  "hips": {
+   "pose": "hips"
+  },
+  "come_here": {
+   "pose": "come_here"
+  },
+  "present_both": {
+   "pose": "present_both"
+  },
+  "shh": {
+   "pose": "shh"
+  },
+  "point_self": {
+   "pose": "point_self"
+  }
+ },
+ "mouths": {
+  "neutral": {
+   "A": "M_n_A.png",
+   "B": "M_n_Bs.png",
+   "C": "M_n_C.png",
+   "D": "M_n_D.png",
+   "Dm": "M_n_Dm.png",
+   "E": "M_n_E.png",
+   "F": "M_n_F.png",
+   "G": "M_n_G.png",
+   "H": "M_n_H.png",
+   "OO": "M_n_OO.png"
+  },
+  "happy": {
+   "C": "M_h_C.png",
+   "D": "M_h_D.png",
+   "Dm": "M_h_C.png"
+  },
+  "upset": {
+   "B": "M_n_B.png"
+  }
+ },
+ "fallback_mouthset": "neutral"
+}

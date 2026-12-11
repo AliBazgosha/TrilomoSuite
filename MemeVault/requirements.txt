@@ -1,0 +1,6 @@
+faster-whisper>=1.1.0
+numpy
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
+yt-dlp
+playwright>=1.48  # v8 Flow robot: drives your own Chrome (no extra browser download)

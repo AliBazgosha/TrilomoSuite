@@ -1,0 +1,26 @@
+# Python environment (recreated by INSTALL.bat)
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Speech model (378 MB) - downloaded by setup_models.py / INSTALL.bat
+models/
+*.part1
+*.part2
+*.part3
+*.part4
+*.crdownload
+
+# User work output (renders, passes, previews)
+projects/
+
+# Packaged release snapshot (duplicate of the source tree)
+MascotStudio_v1.0.1/
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/

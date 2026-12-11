@@ -1,0 +1,11 @@
+* text=auto
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.jsx text eol=crlf
+*.png binary
+*.jpg binary
+*.ico binary
+*.wav binary
+*.zip binary
+*.exe binary
+*.woff2 binary

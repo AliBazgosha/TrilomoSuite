@@ -1,0 +1,32 @@
+# Python environment (recreated by INSTALL_TRILOMO.bat)
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime data: projects, episodes, chrome profiles, downloaded models, caches
+TrilomoData/
+
+# Machine-specific settings (paths, active project, keys) - see config.example.json
+config.json
+lumo/paths.json
+
+# Local state
+backups/
+logs/
+tmp/
+tmp*/
+*.log
+
+# Installer payloads that are re-downloaded by pip / the installer
+installer/wheels/
+installer/_cache/
+unins000.dat
+unins000.exe
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/

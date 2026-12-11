@@ -1,0 +1,624 @@
+# Trilomo Studio: parity checklist ("nothing gets lost")
+
+Generated 2026-12-11 14:19 from:
+
+- content core: `F:\Projects\Youtube\TrilomoStudio\core`
+- Lumo reference (older folder): `F:\Projects\Youtube\MascotStudio`
+
+**571 of 571 items have a place in Trilomo.**
+
+## هسته‌ی محتوا: pages (8)
+
+- ✅ `credits`: native Trilomo page (credits)
+- ✅ `dash`: native Trilomo page (dash)
+- ✅ `finder`: native Trilomo page (finder)
+- ✅ `library`: native Trilomo page (library)
+- ✅ `saved`: native Trilomo page (saved)
+- ✅ `script`: native Trilomo page (script)
+- ✅ `settings`: native Trilomo page (settings)
+- ✅ `studio`: native Trilomo page (studio)
+
+## هسته‌ی محتوا: sidebar actions (4)
+
+- ✅ `guideOpen`: Trilomo tab / command (guideOpen)
+- ✅ `openAiTag`: Trilomo tab / command (openAiTag)
+- ✅ `openDl`: Trilomo tab / command (openDl)
+- ✅ `rescan`: Trilomo tab / command (rescan)
+
+## هسته‌ی محتوا: library filters (shelves, kinds, licences) (1)
+
+- ✅ `shelfbar/kinds/lics`: inside the native library page
+
+## هسته‌ی محتوا: buttons/controls (inside its pages) (1)
+
+- ✅ `410 controls`: ported with the pages (web/content.js)
+
+## هسته‌ی محتوا: API routes (122)
+
+- ✅ `/api/ai/stop`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/ai/tag`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/batch`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/batch/start`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/batch/stop`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/bookmark`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/bookmarks`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/bulk`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/copy`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/copyright`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/credits`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/download`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/ep/build`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/ep/check`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/ep/file`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/ep/open`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/ep/state`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/ep/upload`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/ep/voice`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/chrome`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/continue`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/export`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/export_dirs`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/file`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/gem`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/manual`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/pick`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/qc`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/redo`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/reset_selectors`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/retry`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/reveal`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/start`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/state`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/stop`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/xray`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/flow/xray_file`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/gap/`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/gap/pick`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/gap/status`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/item`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/keys`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/mine/upload`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/models`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/packs`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/packs/install`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/packs/stop`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/predict/feed`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/prompt`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/prompts`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/prompts/delete`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/prompts/star`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/refs`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/refs/add`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/refs/del`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/refs/refresh`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/rescan`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/reveal`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/route/info`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/route/save`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/scene/masks`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/script/`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/scripts`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/scripts/delete`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/scripts/import`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/search`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/settings`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/settings/test`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/shutdown`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/similar`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/skill/md`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/skill/state`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/skill/zip`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/stats`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/stats/refresh`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/stats/seen`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/status`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/story`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/story/lore`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/story/lore/delete`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/story/made`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/story/propose`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/story/set`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/tags`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/titles/score`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/version`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/auto`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/check`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/choose`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/choose_many`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/delete`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/file`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/install`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/ref`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/script`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/settings`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/status`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/tpl`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vox/upload`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vs/export`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vs/render`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vs/settings`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vs/status`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/vs/stop`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/web/download`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/web/have`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/web/search`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/web/ytprev`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/write`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/write/cats`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/write/factjury`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/write/formats`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/write/improve`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/write/jury`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/write/rewrite`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/write/variants`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/write/version`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/write/vox`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/yt/cookies`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/yt/import`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/yt/login`: passed through unchanged (/cx/ -> core)
+- ✅ `/api/ytdl`: passed through unchanged (/cx/ -> core)
+
+## لومو: studio tabs (10)
+
+- ✅ `ai`: Trilomo › Lumo (studio page)
+- ✅ `face`: Trilomo › Lumo (studio page)
+- ✅ `hand`: Trilomo › Lumo (studio page)
+- ✅ `light`: Trilomo › Lumo (studio page)
+- ✅ `moments`: Trilomo › Lumo (studio page)
+- ✅ `moods`: Trilomo › Lumo (studio page)
+- ✅ `mouth`: Trilomo › Lumo (studio page)
+- ✅ `scene`: Trilomo › Lumo (studio page)
+- ✅ `script`: Trilomo › Lumo (studio page)
+- ✅ `set`: Trilomo › Lumo (studio page)
+
+## لومو: studio buttons and controls (67)
+
+- ✅ `bBuild`: same control in the Lumo page
+- ✅ `bHelp`: same control in the Lumo page
+- ✅ `bHist`: same control in the Lumo page
+- ✅ `bPal`: same control in the Lumo page
+- ✅ `bRedo`: same control in the Lumo page
+- ✅ `bStop`: same control in the Lumo page
+- ✅ `bUndo`: same control in the Lumo page
+- ✅ `bUpdate`: same control in the Lumo page
+- ✅ `bgMode`: same control in the Lumo page
+- ✅ `cAuto`: same control in the Lumo page
+- ✅ `help`: same control in the Lumo page
+- ✅ `helpClose`: same control in the Lumo page
+- ✅ `job`: same control in the Lumo page
+- ✅ `left`: same control in the Lumo page
+- ✅ `main`: same control in the Lumo page
+- ✅ `menu`: same control in the Lumo page
+- ✅ `nowBar`: same control in the Lumo page
+- ✅ `ovLight`: same control in the Lumo page
+- ✅ `ovMsg`: same control in the Lumo page
+- ✅ `ovPend`: same control in the Lumo page
+- ✅ `ovScene`: same control in the Lumo page
+- ✅ `ovTL`: same control in the Lumo page
+- ✅ `pAE`: same control in the Lumo page
+- ✅ `pM`: same control in the Lumo page
+- ✅ `pal`: same control in the Lumo page
+- ✅ `palHint`: same control in the Lumo page
+- ✅ `palIn`: same control in the Lumo page
+- ✅ `palList`: same control in the Lumo page
+- ✅ `panes`: same control in the Lumo page
+- ✅ `pendN`: same control in the Lumo page
+- ✅ `pop`: same control in the Lumo page
+- ✅ `qChip`: same control in the Lumo page
+- ✅ `side`: same control in the Lumo page
+- ✅ `snap`: same control in the Lumo page
+- ✅ `stAE`: same control in the Lumo page
+- ✅ `stMsg`: same control in the Lumo page
+- ✅ `stage`: same control in the Lumo page
+- ✅ `status`: same control in the Lumo page
+- ✅ `tAE`: same control in the Lumo page
+- ✅ `tDur`: same control in the Lumo page
+- ✅ `tEnd`: same control in the Lumo page
+- ✅ `tHome`: same control in the Lumo page
+- ✅ `tLoop`: same control in the Lumo page
+- ✅ `tNf`: same control in the Lumo page
+- ✅ `tNk`: same control in the Lumo page
+- ✅ `tPf`: same control in the Lumo page
+- ✅ `tPk`: same control in the Lumo page
+- ✅ `tPlay`: same control in the Lumo page
+- ✅ `tRate`: same control in the Lumo page
+- ✅ `tTime`: same control in the Lumo page
+- ✅ `tVol`: same control in the Lumo page
+- ✅ `tZoom`: same control in the Lumo page
+- ✅ `tabs`: same control in the Lumo page
+- ✅ `tl`: same control in the Lumo page
+- ✅ `tlBar`: same control in the Lumo page
+- ✅ `tlBox`: same control in the Lumo page
+- ✅ `tlFit`: same control in the Lumo page
+- ✅ `tlFollow`: same control in the Lumo page
+- ✅ `tlTip`: same control in the Lumo page
+- ✅ `tlWrap`: same control in the Lumo page
+- ✅ `tlZin`: same control in the Lumo page
+- ✅ `tlZout`: same control in the Lumo page
+- ✅ `toasts`: same control in the Lumo page
+- ✅ `top`: same control in the Lumo page
+- ✅ `transport`: same control in the Lumo page
+- ✅ `ver`: same control in the Lumo page
+- ✅ `view`: same control in the Lumo page
+
+## لومو: studio API and director actions (29)
+
+- ✅ `/api/aeframe`: served by the Lumo studio inside Trilomo
+- ✅ `/api/ai`: served by the Lumo studio inside Trilomo
+- ✅ `/api/ai/`: served by the Lumo studio inside Trilomo
+- ✅ `/api/ai/command`: served by the Lumo studio inside Trilomo
+- ✅ `/api/audio`: served by the Lumo studio inside Trilomo
+- ✅ `/api/bg`: served by the Lumo studio inside Trilomo
+- ✅ `/api/bgprep`: served by the Lumo studio inside Trilomo
+- ✅ `/api/bye`: served by the Lumo studio inside Trilomo
+- ✅ `/api/cmd`: served by the Lumo studio inside Trilomo
+- ✅ `/api/consts.js`: served by the Lumo studio inside Trilomo
+- ✅ `/api/data`: served by the Lumo studio inside Trilomo
+- ✅ `/api/diag`: served by the Lumo studio inside Trilomo
+- ✅ `/api/file`: served by the Lumo studio inside Trilomo
+- ✅ `/api/pass`: served by the Lumo studio inside Trilomo
+- ✅ `/api/ping`: served by the Lumo studio inside Trilomo
+- ✅ `/api/scene/`: served by the Lumo studio inside Trilomo
+- ✅ `/api/scene/mask`: served by the Lumo studio inside Trilomo
+- ✅ `/api/script`: served by the Lumo studio inside Trilomo
+- ✅ `/api/state`: served by the Lumo studio inside Trilomo
+- ✅ `/api/thumb`: served by the Lumo studio inside Trilomo
+- ✅ `analyze`: served by the Lumo studio inside Trilomo
+- ✅ `blur`: served by the Lumo studio inside Trilomo
+- ✅ `command`: served by the Lumo studio inside Trilomo
+- ✅ `cut`: served by the Lumo studio inside Trilomo
+- ✅ `direct`: served by the Lumo studio inside Trilomo
+- ✅ `key`: served by the Lumo studio inside Trilomo
+- ✅ `mask`: served by the Lumo studio inside Trilomo
+- ✅ `send`: served by the Lumo studio inside Trilomo
+- ✅ `test`: served by the Lumo studio inside Trilomo
+
+## لومو: After Effects panel functions (264)
+
+- ✅ `B`: panel "Trilomo Lumo"
+- ✅ `Cc`: panel "Trilomo Lumo"
+- ✅ `D`: panel "Trilomo Lumo"
+- ✅ `P`: panel "Trilomo Lumo"
+- ✅ `S`: panel "Trilomo Lumo"
+- ✅ `ST_auto`: panel "Trilomo Lumo"
+- ✅ `ST_compose`: panel "Trilomo Lumo"
+- ✅ `ST_detectFace`: panel "Trilomo Lumo"
+- ✅ `ST_detectHand`: panel "Trilomo Lumo"
+- ✅ `ST_hasCodes`: panel "Trilomo Lumo"
+- ✅ `ST_parse`: panel "Trilomo Lumo"
+- ✅ `ST_parseTag`: panel "Trilomo Lumo"
+- ✅ `ST_tagText`: panel "Trilomo Lumo"
+- ✅ `ST_words`: panel "Trilomo Lumo"
+- ✅ `addEffect`: panel "Trilomo Lumo"
+- ✅ `addSpecialMarker`: panel "Trilomo Lumo"
+- ✅ `addText`: panel "Trilomo Lumo"
+- ✅ `allLightKeyTimes`: panel "Trilomo Lumo"
+- ✅ `applyLook`: panel "Trilomo Lumo"
+- ✅ `applyPreset`: panel "Trilomo Lumo"
+- ✅ `applyStyleLook`: panel "Trilomo Lumo"
+- ✅ `arFill`: panel "Trilomo Lumo"
+- ✅ `arIdx`: panel "Trilomo Lumo"
+- ✅ `arItem`: panel "Trilomo Lumo"
+- ✅ `arLabel`: panel "Trilomo Lumo"
+- ✅ `arLoad`: panel "Trilomo Lumo"
+- ✅ `arSave`: panel "Trilomo Lumo"
+- ✅ `arSource`: panel "Trilomo Lumo"
+- ✅ `arVoice`: panel "Trilomo Lumo"
+- ✅ `audioLayers`: panel "Trilomo Lumo"
+- ✅ `avatarImg`: panel "Trilomo Lumo"
+- ✅ `bakeLight`: panel "Trilomo Lumo"
+- ✅ `bindKind`: panel "Trilomo Lumo"
+- ✅ `bold`: panel "Trilomo Lumo"
+- ✅ `brAlive`: panel "Trilomo Lumo"
+- ✅ `brBeat`: panel "Trilomo Lumo"
+- ✅ `brBg`: panel "Trilomo Lumo"
+- ✅ `brBgLayer`: panel "Trilomo Lumo"
+- ✅ `brDo`: panel "Trilomo Lumo"
+- ✅ `brErr`: panel "Trilomo Lumo"
+- ✅ `brFindL`: panel "Trilomo Lumo"
+- ✅ `brKeyNames`: panel "Trilomo Lumo"
+- ✅ `brKeysOf`: panel "Trilomo Lumo"
+- ✅ `brMarkerAt`: panel "Trilomo Lumo"
+- ✅ `brNeedsUpdate`: panel "Trilomo Lumo"
+- ✅ `brNum`: panel "Trilomo Lumo"
+- ✅ `brOk`: panel "Trilomo Lumo"
+- ✅ `brRun`: panel "Trilomo Lumo"
+- ✅ `brSeq`: panel "Trilomo Lumo"
+- ✅ `brSlow`: panel "Trilomo Lumo"
+- ✅ `brSrcKind`: panel "Trilomo Lumo"
+- ✅ `brState`: panel "Trilomo Lumo"
+- ✅ `brStep`: panel "Trilomo Lumo"
+- ✅ `brTask`: panel "Trilomo Lumo"
+- ✅ `brVal`: panel "Trilomo Lumo"
+- ✅ `brVoiceMarkers`: panel "Trilomo Lumo"
+- ✅ `brWrite`: panel "Trilomo Lumo"
+- ✅ `buildRig`: panel "Trilomo Lumo"
+- ✅ `buildUI`: panel "Trilomo Lumo"
+- ✅ `c`: panel "Trilomo Lumo"
+- ✅ `catalog`: panel "Trilomo Lumo"
+- ✅ `changed`: panel "Trilomo Lumo"
+- ✅ `chosenVoice`: panel "Trilomo Lumo"
+- ✅ `cleanMaps`: panel "Trilomo Lumo"
+- ✅ `collectKeys`: panel "Trilomo Lumo"
+- ✅ `ctl`: panel "Trilomo Lumo"
+- ✅ `curStyle`: panel "Trilomo Lumo"
+- ✅ `dataDirFor`: panel "Trilomo Lumo"
+- ✅ `dataPathFor`: panel "Trilomo Lumo"
+- ✅ `detectLight`: panel "Trilomo Lumo"
+- ✅ `diagMixer`: panel "Trilomo Lumo"
+- ✅ `doUpdate`: panel "Trilomo Lumo"
+- ✅ `dotMixer`: panel "Trilomo Lumo"
+- ✅ `dragEnd`: panel "Trilomo Lumo"
+- ✅ `dropKeys`: panel "Trilomo Lumo"
+- ✅ `eff`: panel "Trilomo Lumo"
+- ✅ `ensureControls`: panel "Trilomo Lumo"
+- ✅ `ensureEntrances`: panel "Trilomo Lumo"
+- ✅ `ensureMatchFx`: panel "Trilomo Lumo"
+- ✅ `ensureSpecials`: panel "Trilomo Lumo"
+- ✅ `ensureWipeMatte`: panel "Trilomo Lumo"
+- ✅ `errText`: panel "Trilomo Lumo"
+- ✅ `esc`: panel "Trilomo Lumo"
+- ✅ `faceCol`: panel "Trilomo Lumo"
+- ✅ `facePickHere`: panel "Trilomo Lumo"
+- ✅ `fileAge`: panel "Trilomo Lumo"
+- ✅ `fill`: panel "Trilomo Lumo"
+- ✅ `fillBg`: panel "Trilomo Lumo"
+- ✅ `fillList`: panel "Trilomo Lumo"
+- ✅ `fillMy`: panel "Trilomo Lumo"
+- ✅ `findComp`: panel "Trilomo Lumo"
+- ✅ `findFolder`: panel "Trilomo Lumo"
+- ✅ `findMascot`: panel "Trilomo Lumo"
+- ✅ `findProp`: panel "Trilomo Lumo"
+- ✅ `findRec`: panel "Trilomo Lumo"
+- ✅ `finishPython`: panel "Trilomo Lumo"
+- ✅ `fitScroll`: panel "Trilomo Lumo"
+- ✅ `fixLightRig`: panel "Trilomo Lumo"
+- ✅ `flushLater`: panel "Trilomo Lumo"
+- ✅ `fmt`: panel "Trilomo Lumo"
+- ✅ `fx`: panel "Trilomo Lumo"
+- ✅ `fx1`: panel "Trilomo Lumo"
+- ✅ `g`: panel "Trilomo Lumo"
+- ✅ `geoNow`: panel "Trilomo Lumo"
+- ✅ `getS`: panel "Trilomo Lumo"
+- ✅ `grid`: panel "Trilomo Lumo"
+- ✅ `handPage`: panel "Trilomo Lumo"
+- ✅ `handles`: panel "Trilomo Lumo"
+- ✅ `has`: panel "Trilomo Lumo"
+- ✅ `header`: panel "Trilomo Lumo"
+- ✅ `healthLines`: panel "Trilomo Lumo"
+- ✅ `heardFiles`: panel "Trilomo Lumo"
+- ✅ `hit`: panel "Trilomo Lumo"
+- ✅ `holdKeyAt`: panel "Trilomo Lumo"
+- ✅ `idxOf`: panel "Trilomo Lumo"
+- ✅ `img`: panel "Trilomo Lumo"
+- ✅ `importBuild`: panel "Trilomo Lumo"
+- ✅ `importOrRefresh`: panel "Trilomo Lumo"
+- ✅ `isBaked`: panel "Trilomo Lumo"
+- ✅ `jobUI`: panel "Trilomo Lumo"
+- ✅ `jsonStr`: panel "Trilomo Lumo"
+- ✅ `jump`: panel "Trilomo Lumo"
+- ✅ `keyText`: panel "Trilomo Lumo"
+- ✅ `later`: panel "Trilomo Lumo"
+- ✅ `lbSel`: panel "Trilomo Lumo"
+- ✅ `levels`: panel "Trilomo Lumo"
+- ✅ `lightDef`: panel "Trilomo Lumo"
+- ✅ `lightMode`: panel "Trilomo Lumo"
+- ✅ `lightProps`: panel "Trilomo Lumo"
+- ✅ `linkMascot`: panel "Trilomo Lumo"
+- ✅ `lipReport`: panel "Trilomo Lumo"
+- ✅ `liveOk`: panel "Trilomo Lumo"
+- ✅ `lkEnd`: panel "Trilomo Lumo"
+- ✅ `lkVal`: panel "Trilomo Lumo"
+- ✅ `logMsg`: panel "Trilomo Lumo"
+- ✅ `lookAt`: panel "Trilomo Lumo"
+- ✅ `lookText`: panel "Trilomo Lumo"
+- ✅ `markPending`: panel "Trilomo Lumo"
+- ✅ `markersJSON`: panel "Trilomo Lumo"
+- ✅ `mascotLayerFor`: panel "Trilomo Lumo"
+- ✅ `mine`: panel "Trilomo Lumo"
+- ✅ `moveKeys`: panel "Trilomo Lumo"
+- ✅ `moveSel`: panel "Trilomo Lumo"
+- ✅ `moveTick`: panel "Trilomo Lumo"
+- ✅ `msDesk`: panel "Trilomo Lumo"
+- ✅ `msLog`: panel "Trilomo Lumo"
+- ✅ `myMoods`: panel "Trilomo Lumo"
+- ✅ `natH`: panel "Trilomo Lumo"
+- ✅ `newRow`: panel "Trilomo Lumo"
+- ✅ `nm`: panel "Trilomo Lumo"
+- ✅ `now`: panel "Trilomo Lumo"
+- ✅ `num`: panel "Trilomo Lumo"
+- ✅ `numKeys`: panel "Trilomo Lumo"
+- ✅ `ok`: panel "Trilomo Lumo"
+- ✅ `opts`: panel "Trilomo Lumo"
+- ✅ `orient`: panel "Trilomo Lumo"
+- ✅ `pad5`: panel "Trilomo Lumo"
+- ✅ `padEnd`: panel "Trilomo Lumo"
+- ✅ `padSnap`: panel "Trilomo Lumo"
+- ✅ `padValue`: panel "Trilomo Lumo"
+- ✅ `page`: panel "Trilomo Lumo"
+- ✅ `parseJSON`: panel "Trilomo Lumo"
+- ✅ `parseTime`: panel "Trilomo Lumo"
+- ✅ `pass`: panel "Trilomo Lumo"
+- ✅ `pathRow`: panel "Trilomo Lumo"
+- ✅ `pathVoice`: panel "Trilomo Lumo"
+- ✅ `pendingBadges`: panel "Trilomo Lumo"
+- ✅ `pick`: panel "Trilomo Lumo"
+- ✅ `place`: panel "Trilomo Lumo"
+- ✅ `pollJob`: panel "Trilomo Lumo"
+- ✅ `pollPython`: panel "Trilomo Lumo"
+- ✅ `presenceWindow`: panel "Trilomo Lumo"
+- ✅ `prop`: panel "Trilomo Lumo"
+- ✅ `propsOfCat`: panel "Trilomo Lumo"
+- ✅ `q`: panel "Trilomo Lumo"
+- ✅ `readFile`: panel "Trilomo Lumo"
+- ✅ `redrawEl`: panel "Trilomo Lumo"
+- ✅ `refresh`: panel "Trilomo Lumo"
+- ✅ `relayout`: panel "Trilomo Lumo"
+- ✅ `relinkRig`: panel "Trilomo Lumo"
+- ✅ `removeKeysAt`: panel "Trilomo Lumo"
+- ✅ `reportErr`: panel "Trilomo Lumo"
+- ✅ `resetLight`: panel "Trilomo Lumo"
+- ✅ `restoreSel`: panel "Trilomo Lumo"
+- ✅ `rigCurrent`: panel "Trilomo Lumo"
+- ✅ `rigKeys`: panel "Trilomo Lumo"
+- ✅ `rigOffGeo`: panel "Trilomo Lumo"
+- ✅ `rigReset`: panel "Trilomo Lumo"
+- ✅ `rigToggle`: panel "Trilomo Lumo"
+- ✅ `rollAssets`: panel "Trilomo Lumo"
+- ✅ `rowNames`: panel "Trilomo Lumo"
+- ✅ `runBuild`: panel "Trilomo Lumo"
+- ✅ `safeName`: panel "Trilomo Lumo"
+- ✅ `say`: panel "Trilomo Lumo"
+- ✅ `sc`: panel "Trilomo Lumo"
+- ✅ `scrollTo`: panel "Trilomo Lumo"
+- ✅ `scrubEnd`: panel "Trilomo Lumo"
+- ✅ `scrubTo`: panel "Trilomo Lumo"
+- ✅ `selIndex`: panel "Trilomo Lumo"
+- ✅ `setHoldKey`: panel "Trilomo Lumo"
+- ✅ `setKey`: panel "Trilomo Lumo"
+- ✅ `setLive`: panel "Trilomo Lumo"
+- ✅ `setLook`: panel "Trilomo Lumo"
+- ✅ `setMark`: panel "Trilomo Lumo"
+- ✅ `setP`: panel "Trilomo Lumo"
+- ✅ `setS`: panel "Trilomo Lumo"
+- ✅ `setScale`: panel "Trilomo Lumo"
+- ✅ `setStrength`: panel "Trilomo Lumo"
+- ✅ `setT`: panel "Trilomo Lumo"
+- ✅ `setTime`: panel "Trilomo Lumo"
+- ✅ `setVis`: panel "Trilomo Lumo"
+- ✅ `shortName`: panel "Trilomo Lumo"
+- ✅ `show`: panel "Trilomo Lumo"
+- ✅ `showAt`: panel "Trilomo Lumo"
+- ✅ `sliderRow`: panel "Trilomo Lumo"
+- ✅ `solverOf`: panel "Trilomo Lumo"
+- ✅ `special`: panel "Trilomo Lumo"
+- ✅ `specialWindow`: panel "Trilomo Lumo"
+- ✅ `startBuild`: panel "Trilomo Lumo"
+- ✅ `startPython`: panel "Trilomo Lumo"
+- ✅ `startTimer`: panel "Trilomo Lumo"
+- ✅ `step`: panel "Trilomo Lumo"
+- ✅ `stopPython`: panel "Trilomo Lumo"
+- ✅ `stretchHere`: panel "Trilomo Lumo"
+- ✅ `stripRange`: panel "Trilomo Lumo"
+- ✅ `stripTime`: panel "Trilomo Lumo"
+- ✅ `styleFor`: panel "Trilomo Lumo"
+- ✅ `styleNow`: panel "Trilomo Lumo"
+- ✅ `swatch`: panel "Trilomo Lumo"
+- ✅ `syncFaceExtras`: panel "Trilomo Lumo"
+- ✅ `syncLive`: panel "Trilomo Lumo"
+- ✅ `syncPaths`: panel "Trilomo Lumo"
+- ✅ `syncPlace`: panel "Trilomo Lumo"
+- ✅ `syncRigBox`: panel "Trilomo Lumo"
+- ✅ `tab`: panel "Trilomo Lumo"
+- ✅ `tagged`: panel "Trilomo Lumo"
+- ✅ `tbtn`: panel "Trilomo Lumo"
+- ✅ `tc`: panel "Trilomo Lumo"
+- ✅ `thumbImg`: panel "Trilomo Lumo"
+- ✅ `tickAt`: panel "Trilomo Lumo"
+- ✅ `tickList`: panel "Trilomo Lumo"
+- ✅ `toolDir`: panel "Trilomo Lumo"
+- ✅ `tr`: panel "Trilomo Lumo"
+- ✅ `u`: panel "Trilomo Lumo"
+- ✅ `uiDir`: panel "Trilomo Lumo"
+- ✅ `uiKey`: panel "Trilomo Lumo"
+- ✅ `updateNow`: panel "Trilomo Lumo"
+- ✅ `updatePadLab`: panel "Trilomo Lumo"
+- ✅ `updateStart`: panel "Trilomo Lumo"
+- ✅ `vGet`: panel "Trilomo Lumo"
+- ✅ `vRead`: panel "Trilomo Lumo"
+- ✅ `vSet`: panel "Trilomo Lumo"
+- ✅ `vWrite`: panel "Trilomo Lumo"
+- ✅ `valAt`: panel "Trilomo Lumo"
+- ✅ `voiceForMascot`: panel "Trilomo Lumo"
+- ✅ `voiceKey`: panel "Trilomo Lumo"
+- ✅ `voiceKeyFile`: panel "Trilomo Lumo"
+- ✅ `voiceKeyUnsaved`: panel "Trilomo Lumo"
+- ✅ `watchTimer`: panel "Trilomo Lumo"
+- ✅ `wordAt`: panel "Trilomo Lumo"
+- ✅ `wrapAll`: panel "Trilomo Lumo"
+- ✅ `wrapHandler`: panel "Trilomo Lumo"
+- ✅ `writeAllowed`: panel "Trilomo Lumo"
+- ✅ `writeFile`: panel "Trilomo Lumo"
+
+## لومو: panel settings (9)
+
+- ✅ `autoUpd`: kept (old values are read once)
+- ✅ `lastData`: kept (old values are read once)
+- ✅ `look_`: kept (old values are read once)
+- ✅ `margin`: kept (old values are read once)
+- ✅ `moods`: kept (old values are read once)
+- ✅ `tool`: kept (old values are read once)
+- ✅ `toolFromTxt`: kept (old values are read once)
+- ✅ `workers`: kept (old values are read once)
+- ✅ `zoom`: kept (old values are read once)
+
+## لومو: panel buttons (1)
+
+- ✅ `51 buttons (older: 51)`: panel "Trilomo Lumo"
+
+## لومو: render engine options (26)
+
+- ✅ `--ae`: lumo/lumo_app.py
+- ✅ `--ae2`: lumo/lumo_app.py
+- ✅ `--anim_fps`: lumo/lumo_app.py
+- ✅ `--audio`: lumo/lumo_app.py
+- ✅ `--blink_rate`: lumo/lumo_app.py
+- ✅ `--emph_min`: lumo/lumo_app.py
+- ✅ `--exaggeration`: lumo/lumo_app.py
+- ✅ `--fps`: lumo/lumo_app.py
+- ✅ `--hand_fps`: lumo/lumo_app.py
+- ✅ `--lip_fps`: lumo/lumo_app.py
+- ✅ `--lip_offset`: lumo/lumo_app.py
+- ✅ `--lumo_spk`: lumo/lumo_app.py
+- ✅ `--markers`: lumo/lumo_app.py
+- ✅ `--no_auto_emph`: lumo/lumo_app.py
+- ✅ `--no_png`: lumo/lumo_app.py
+- ✅ `--no_preview`: lumo/lumo_app.py
+- ✅ `--out`: lumo/lumo_app.py
+- ✅ `--overrides`: lumo/lumo_app.py
+- ✅ `--presence`: lumo/lumo_app.py
+- ✅ `--script`: lumo/lumo_app.py
+- ✅ `--size`: lumo/lumo_app.py
+- ✅ `--style`: lumo/lumo_app.py
+- ✅ `--timeline`: lumo/lumo_app.py
+- ✅ `--transition`: lumo/lumo_app.py
+- ✅ `--voices`: lumo/lumo_app.py
+- ✅ `--workers`: lumo/lumo_app.py
+
+## لومو: lip-sync engine modules (18)
+
+- ✅ `__init__.py`: lumo/mascot_lipsync
+- ✅ `ae_pack.py`: lumo/mascot_lipsync
+- ✅ `ae_parts.py`: lumo/mascot_lipsync
+- ✅ `align.py`: lumo/mascot_lipsync
+- ✅ `compose.py`: lumo/mascot_lipsync
+- ✅ `passes.py`: lumo/mascot_lipsync
+- ✅ `passlib.py`: lumo/mascot_lipsync
+- ✅ `photo.py`: lumo/mascot_lipsync
+- ✅ `pipeline.py`: lumo/mascot_lipsync
+- ✅ `puppet.py`: lumo/mascot_lipsync
+- ✅ `qc.py`: lumo/mascot_lipsync
+- ✅ `render.py`: lumo/mascot_lipsync
+- ✅ `scripttags.py`: lumo/mascot_lipsync
+- ✅ `speakers.py`: lumo/mascot_lipsync
+- ✅ `timeline.py`: lumo/mascot_lipsync
+- ✅ `ui_catalog.py`: lumo/mascot_lipsync
+- ✅ `views.py`: lumo/mascot_lipsync
+- ✅ `visemes.py`: lumo/mascot_lipsync
+
+## لومو: inside Trilomo (7)
+
+- ✅ `data copied once (copy, never move)`: lumo_bridge.migrate -> TrilomoData/lumo
+- ✅ `drawings + models (read in place or copied in)`: Settings › Lumo
+- ✅ `install the After Effects panel`: Settings › Lumo + Install health
+- ✅ `panel "Studio" button opens Trilomo`: bridge/open_ui.json -> Lumo page
+- ✅ `Gemini key + model per task`: Settings › Models › director
+- ✅ `render Lumo for the edit`: Director › Lumo render
+- ✅ `paths for the panel`: lumo/paths.json
+
+## VoiceStudio: API used (4)
+
+- ✅ `/health`: Trilomo quick voice + episode render
+- ✅ `/v1/audio/voices`: Trilomo quick voice + episode render
+- ✅ `/v1/models`: Trilomo quick voice + episode render
+- ✅ `/v1/audio/speech`: Trilomo quick voice + episode render

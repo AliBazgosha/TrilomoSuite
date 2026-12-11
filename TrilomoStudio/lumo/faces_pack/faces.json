@@ -1,0 +1,450 @@
+{
+ "version": 1,
+ "note": "Trilomo 1.3.5: ten faces made for Lumo's character. Each face = a patch over E_normal.png (P_<name>.png at xy, lossless). Installed into <lumo res>/assets + manifest.json + ui/catalog.json by lumo_bridge.install_faces() (Classic drawings; the Photo look re-skins them automatically).",
+ "view_map": {
+  "proud": "excited",
+  "adoring": "excited",
+  "beaming": "excited",
+  "curious": "thinking",
+  "caught": "shocked",
+  "scheming": "excited",
+  "ecstatic": "excited",
+  "confused": "thinking",
+  "nervous": "shocked",
+  "cozy": "normal",
+  "weary": "normal",
+  "skeptical": "thinking",
+  "irritated": "angry",
+  "defeated": "normal",
+  "hurt": "shocked",
+  "fretful": "shocked"
+ },
+ "faces": {
+  "proud": {
+   "manifest": {
+    "file": "E_proud.png",
+    "mouthset": "happy",
+    "mouthless": true,
+    "blink": false,
+    "look": false
+   },
+   "fa": "مغرور از یک فکت غلط — با چشم‌هایِ ظریفِ آرزوِ نادیدنِ بازی‌شدن",
+   "en": "proud of a (wrong) fact; eyes carry a subtle wishful yearning to be cast (never obvious)",
+   "patch": {
+    "file": "P_proud.png",
+    "xy": [
+     246,
+     138
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_proud.png",
+    "xy": [
+     403,
+     367
+    ],
+    "mouth_from": "flattered"
+   }
+  },
+  "adoring": {
+   "manifest": {
+    "file": "E_adoring.png",
+    "mouthset": "happy",
+    "mouthless": true
+   },
+   "fa": "عاشقانه به راوی",
+   "en": "adoring the Narrator",
+   "patch": {
+    "file": "P_adoring.png",
+    "xy": [
+     244,
+     98
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_adoring.png",
+    "xy": [
+     402,
+     361
+    ],
+    "mouth_from": "kawaii"
+   }
+  },
+  "beaming": {
+   "manifest": {
+    "file": "E_beaming.png",
+    "mouthset": "happy",
+    "mouthless": true,
+    "blink": false,
+    "look": false
+   },
+   "fa": "خوشحالِ بی‌خبر بعد از توهین",
+   "en": "beaming after an insult (thinks it was a compliment)",
+   "patch": {
+    "file": "P_beaming.png",
+    "xy": [
+     205,
+     129
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_beaming.png",
+    "xy": [
+     336,
+     345
+    ],
+    "mouth_from": "excited"
+   }
+  },
+  "curious": {
+   "manifest": {
+    "file": "E_curious.png",
+    "mouthset": "neutral",
+    "mouthless": true,
+    "look": false
+   },
+   "fa": "کنجکاو / سرک",
+   "en": "curious peek",
+   "patch": {
+    "file": "P_curious.png",
+    "xy": [
+     243,
+     133
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_curious.png",
+    "xy": [
+     385,
+     295
+    ],
+    "mouth_from": "thinking"
+   }
+  },
+  "caught": {
+   "manifest": {
+    "file": "E_caught.png",
+    "mouthset": "upset",
+    "mouthless": true,
+    "look": false
+   },
+   "fa": "لو رفت / خجالت",
+   "en": "caught sneaking in, embarrassed",
+   "patch": {
+    "file": "P_caught.png",
+    "xy": [
+     262,
+     136
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_caught.png",
+    "xy": [
+     380,
+     326
+    ],
+    "mouth_from": "awkward"
+   }
+  },
+  "scheming": {
+   "manifest": {
+    "file": "E_scheming.png",
+    "mouthset": "happy",
+    "mouthless": true,
+    "blink": false,
+    "look": false
+   },
+   "fa": "نقشه‌ی معصومانه",
+   "en": "eager innocent scheme to get on camera",
+   "patch": {
+    "file": "P_scheming.png",
+    "xy": [
+     242,
+     134
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_scheming.png",
+    "xy": [
+     439,
+     363
+    ],
+    "mouth_from": "smug"
+   }
+  },
+  "ecstatic": {
+   "manifest": {
+    "file": "E_ecstatic.png",
+    "mouthset": "happy",
+    "mouthless": true,
+    "blink": false,
+    "look": false
+   },
+   "fa": "ذوق‌مرگ",
+   "en": "ecstatic",
+   "patch": {
+    "file": "P_ecstatic.png",
+    "xy": [
+     173,
+     107
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_ecstatic.png",
+    "xy": [
+     336,
+     345
+    ],
+    "mouth_from": "excited"
+   }
+  },
+  "confused": {
+   "manifest": {
+    "file": "E_confused.png",
+    "mouthset": "neutral",
+    "mouthless": true,
+    "look": false
+   },
+   "fa": "گیج (حرف را تحت‌اللفظی گرفت)",
+   "en": "confused, took it literally",
+   "patch": {
+    "file": "P_confused.png",
+    "xy": [
+     245,
+     23
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_confused.png",
+    "xy": [
+     377,
+     367
+    ],
+    "mouth_from": "sleepy"
+   }
+  },
+  "nervous": {
+   "manifest": {
+    "file": "E_nervous.png",
+    "mouthset": "upset",
+    "mouthless": true,
+    "tremble": 0.5
+   },
+   "fa": "ترسیده از موضوع (نه از راوی)",
+   "en": "cute-scared of the TOPIC",
+   "patch": {
+    "file": "P_nervous.png",
+    "xy": [
+     198,
+     134
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_nervous.png",
+    "xy": [
+     369,
+     353
+    ],
+    "mouth_from": "scared"
+   }
+  },
+  "cozy": {
+   "manifest": {
+    "file": "E_cozy.png",
+    "mouthset": "neutral",
+    "mouthless": true,
+    "blink": false,
+    "look": false
+   },
+   "fa": "خواب‌آلود در خانه",
+   "en": "sleepy, cozy at home (After Hours)",
+   "patch": {
+    "file": "P_cozy.png",
+    "xy": [
+     246,
+     86
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_cozy.png",
+    "xy": [
+     389,
+     377
+    ],
+    "mouth_from": "normal"
+   }
+  },
+  "weary": {
+   "manifest": {
+    "file": "E_weary.png",
+    "mouthset": "neutral",
+    "mouthless": false,
+    "blink": false,
+    "look": false
+   },
+   "fa": "خسته و بی‌حوصلهٔ پیرمرد",
+   "en": "weary, tired old man: drooping lids, sagging brows",
+   "patch": {
+    "file": "P_weary.png",
+    "xy": [
+     184,
+     102
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_weary.png",
+    "xy": [
+     403,
+     367
+    ],
+    "mouth_from": "normal"
+   }
+  },
+  "skeptical": {
+   "manifest": {
+    "file": "E_skeptical.png",
+    "mouthset": "neutral",
+    "mouthless": false,
+    "blink": false,
+    "look": false
+   },
+   "fa": "حالِ سک‌بری و شک",
+   "en": "skeptical side-eye: narrowed left eye, raised right brow",
+   "patch": {
+    "file": "P_skeptical.png",
+    "xy": [
+     278,
+     122
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_skeptical.png",
+    "xy": [
+     403,
+     367
+    ],
+    "mouth_from": "normal"
+   }
+  },
+  "irritated": {
+   "manifest": {
+    "file": "E_irritated.png",
+    "mouthset": "neutral",
+    "mouthless": false,
+    "blink": false,
+    "look": false
+   },
+   "fa": "عصبانی که در لبه‌ی انفجار است",
+   "en": "irritated, holding in anger: V brows, glaring slits",
+   "patch": {
+    "file": "P_irritated.png",
+    "xy": [
+     286,
+     111
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_irritated.png",
+    "xy": [
+     403,
+     367
+    ],
+    "mouth_from": "normal"
+   }
+  },
+  "defeated": {
+   "manifest": {
+    "file": "E_defeated.png",
+    "mouthset": "neutral",
+    "mouthless": false,
+    "blink": false,
+    "look": false
+   },
+   "fa": "ناامید، به‌دل‌frustrated",
+   "en": "defeated, given up: sagging brows, eyes down",
+   "patch": {
+    "file": "P_defeated.png",
+    "xy": [
+     231,
+     121
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_defeated.png",
+    "xy": [
+     403,
+     367
+    ],
+    "mouth_from": "normal"
+   }
+  },
+  "hurt": {
+   "manifest": {
+    "file": "E_hurt.png",
+    "mouthset": "neutral",
+    "mouthless": false,
+    "blink": false,
+    "look": false
+   },
+   "fa": "آسیب‌دیده که پنهانش می‌کند",
+   "en": "hurt, hiding it: glassy eyes, pinched inner brows",
+   "patch": {
+    "file": "P_hurt.png",
+    "xy": [
+     210,
+     128
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_hurt.png",
+    "xy": [
+     403,
+     367
+    ],
+    "mouth_from": "normal"
+   }
+  },
+  "fretful": {
+   "manifest": {
+    "file": "E_fretful.png",
+    "mouthset": "neutral",
+    "mouthless": false,
+    "blink": false,
+    "look": false
+   },
+   "fa": "نامون و نگران",
+   "en": "fretful, anxious: knitted worried brows, tense eyes",
+   "patch": {
+    "file": "P_fretful.png",
+    "xy": [
+     230,
+     192
+    ],
+    "base": "E_normal.png"
+   },
+   "orig_patch": {
+    "file": "O_fretful.png",
+    "xy": [
+     403,
+     367
+    ],
+    "mouth_from": "normal"
+   }
+  }
+ }
+}

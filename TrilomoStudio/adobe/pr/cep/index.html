@@ -1,0 +1,62 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Trilomo Bridge</title>
+<style>
+ html,body{margin:0;background:#1d1d1d;color:#ddd;font:12px/1.5 "Segoe UI",sans-serif}
+ .w{padding:12px}.h{display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px}
+ .lg{width:26px;height:26px;border-radius:7px;background:linear-gradient(120deg,#ffc35c,#ff8a4c 45%,#ff5f8f);display:grid;place-items:center;color:#2a1200;font-weight:900}
+ .dot{width:9px;height:9px;border-radius:50%;background:#777;display:inline-block;margin-inline-end:6px}.on{background:#3ad7be}.bad{background:#ff6f5e}
+ #st{margin-top:10px}#last{margin-top:6px;color:#999;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ small{color:#888}
+</style></head>
+<body><div class="w">
+ <div class="h"><div class="lg">T</div>Trilomo Bridge <small>CEP · 0.4</small></div>
+ <div id="st"><span class="dot" id="dot"></span><span id="stt">connecting to Trilomo…</span></div>
+ <div id="last"></div>
+ <p><small>Keep this panel open (it can stay docked or hidden). Trilomo sends sequences, captions and exports through it.</small></p>
+</div>
+<script>
+(function () {
+  var VER = '0.4.0', HUBS = ['http://127.0.0.1:8700', 'http://localhost:8700'], HUB = HUBS[0];
+  var loaded = false, n = 0;
+  function $(id) { return document.getElementById(id); }
+  function status(ok, t) { $('dot').className = 'dot ' + (ok ? 'on' : 'bad'); $('stt').textContent = t; }
+  function ev(script) { return new Promise(function (res) { window.__adobe_cep__.evalScript(script, res); }); }
+  function post(u, b) { return fetch(HUB + u, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) }).then(function (r) { return r.json(); }); }
+  async function ensure() {
+    if (loaded) return true;
+    var info = await (await fetch(HUB + '/api/bridge/info')).json();
+    var r = await ev('try{$.evalFile(new File(' + JSON.stringify(info.pr_lib) + '))}catch(e){"ERR "+e}');
+    loaded = /loaded/.test(String(r));
+    if (!loaded) status(false, 'could not load ' + info.pr_lib + ': ' + r);
+    return loaded;
+  }
+  async function hello() {
+    var out = await ev('TRILOMO_PR.call("ping","")'), r = {};
+    try { r = JSON.parse(out); } catch (e) {}
+    await post('/api/bridge/pr/hello', { panel: 'cep', ver: VER, app: r.app, project: r.project, path: r.path, seq: r.seq });
+  }
+  async function loop() {
+    var wait = 1000;
+    try {
+      if (await ensure()) {
+        if (n++ % 8 === 0) await hello();
+        var r = await (await fetch(HUB + '/api/bridge/pr/next?panel=cep')).json();
+        status(true, 'connected to Trilomo');
+        if (r.cmd) {
+          $('last').textContent = '▶ ' + r.cmd.op + '…';
+          var out = await ev('TRILOMO_PR.call(' + JSON.stringify(r.cmd.op) + ',' + JSON.stringify(JSON.stringify(r.cmd.args || {})) + ')'), res;
+          try { res = JSON.parse(out); } catch (e) { res = { ok: false, err: 'jsx', msg: String(out).slice(0, 300) }; }
+          await post('/api/bridge/pr/done', { id: r.cmd.id, res: res });
+          $('last').textContent = (res.ok ? '✓ ' : '⚠ ') + r.cmd.op + (res.msg ? ' – ' + res.msg : '');
+          wait = 150; n = 0;
+        }
+      }
+    } catch (e) {
+      loaded = false; HUB = HUBS[(HUBS.indexOf(HUB) + 1) % HUBS.length];
+      status(false, 'Trilomo is not running (start Trilomo Studio)'); wait = 3000;
+    }
+    setTimeout(loop, wait);
+  }
+  loop();
+})();
+</script></body></html>

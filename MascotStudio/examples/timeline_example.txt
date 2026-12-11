@@ -1,0 +1,31 @@
+# Mascot timeline  -  time  key=value ...
+# time: ss.cc  or  mm:ss.cc  or  hh:mm:ss.cc   (1/100 s)
+# keys: face hand eyes emph look intensity trans tremble tilt mouthset blink
+#       v1.2: handL handR gloveL gloveR rigL rigR mouth   (L/R = screen left/right)
+00:00.00  face=normal hand=crossed
+00:01.50  hand=wave
+00:03.00  face=excited hand=crossed
+00:04.50  face=shocked hand=facepalm
+00:06.20  face=kawaii hand=thumbs_up look=0.6,0
+00:07.80  emph=ee                    # force the long-EE mouth near this time
+00:08.50  face=smug hand=point_cam
+00:10.50-00:12.00  face=thinking     # range: goes back to the previous face after
+00:12.00  trans=0.4                  # slower transition for the next change
+00:13.00-00:18.00  eyes=sleepy       # EYES ONLY: sleepy eyes+brows held; face/mouth keep changing
+00:14.50  face=excited               #   -> excited mouth under sleepy eyes
+00:19.00  eyes=crying                # eyes held from here...
+00:20.50  eyes=off                   # ...until here (off = back to the face's own eyes)
+
+# v1.2 - one hand at a time, gloves, free rig, held mouth
+00:22.50  handL=wave                 # only the screen-left arm waves, the other stays crossed
+00:23.50  gloveR=fist                # change just the glove of the right hand
+00:24.50  rigR=690,520,760,380       # rig: elbow x,y , wrist x,y  (1024 px image)
+00:25.00  rigR=700,500,800,300       #   next rig key -> the arm moves there (12 fps)
+00:26.00  rigR=off                   # back to the pose, smooth
+00:26.50  mouth=happy:C              # held smile (lip-sync paused)
+00:27.50  mouth=auto                 # lip-sync again
+00:28.00  hand=relaxed               # a whole pose resets handL/handR/glove picks
+
+# rare specials (live in After Effects)
+00:21.00-00:22.40  fx=camfix
+00:30.00  fx=wipe dir=left

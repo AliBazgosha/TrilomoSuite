@@ -1,0 +1,90 @@
+{
+ "crossed>relaxed": [
+  1,
+  40
+ ],
+ "crossed>wave": [
+  0,
+  0
+ ],
+ "crossed>point_cam": [
+  0,
+  0
+ ],
+ "crossed>point_side": [
+  1,
+  40
+ ],
+ "crossed>chin": [
+  0,
+  0
+ ],
+ "crossed>shrug": [
+  1,
+  40
+ ],
+ "crossed>thumbs_up": [
+  0,
+  0
+ ],
+ "crossed>facepalm": [
+  1,
+  40
+ ],
+ "crossed>head_scratch": [
+  0,
+  0
+ ],
+ "crossed>both_up": [
+  0,
+  0
+ ],
+ "crossed>explain": [
+  -1,
+  40
+ ],
+ "relaxed>crossed": [
+  1,
+  40
+ ],
+ "wave>crossed": [
+  0,
+  0
+ ],
+ "point_cam>crossed": [
+  0,
+  0
+ ],
+ "point_side>crossed": [
+  1,
+  40
+ ],
+ "chin>crossed": [
+  0,
+  0
+ ],
+ "shrug>crossed": [
+  1,
+  40
+ ],
+ "thumbs_up>crossed": [
+  0,
+  0
+ ],
+ "facepalm>crossed": [
+  1,
+  40
+ ],
+ "head_scratch>crossed": [
+  0,
+  0
+ ],
+ "both_up>crossed": [
+  0,
+  0
+ ],
+ "explain>crossed": [
+  -1,
+  40
+ ]
+}

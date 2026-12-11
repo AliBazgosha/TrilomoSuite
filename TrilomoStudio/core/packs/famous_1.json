@@ -1,0 +1,5395 @@
+{
+ "id": "famous_1",
+ "name": "کالکشن معروف 1",
+ "folder": "کالکشن معروف 1",
+ "version": 1,
+ "built": "2026-12-05",
+ "tags": [
+  "meme",
+  "famous1"
+ ],
+ "license": "red",
+ "note_fa": "میم‌های معروف دارای کپی‌رایت‌اند (برچسب قرمز): فقط تکه‌ی کوتاه، با تغییر و تفسیر خودت استفاده کن.",
+ "videos": [
+  {
+   "name": "Coffin Dance",
+   "id": "W7AwXVpnbsw",
+   "url": "https://www.youtube.com/watch?v=W7AwXVpnbsw",
+   "title": "Coffin Dance green screen",
+   "dur": 12,
+   "query": "coffin dance meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "classic",
+    "ending",
+    "death",
+    "fail",
+    "dance",
+    "happy",
+    "loop",
+    "punchline"
+   ],
+   "use": "Use: the end of the video or the loop point; death, extinction; something goes wrong, a mistake, a failed attempt; happy vibe, celebration, dancing."
+  },
+  {
+   "name": "Rick Roll",
+   "id": "hPr-Yc92qaY",
+   "url": "https://www.youtube.com/watch?v=hPr-Yc92qaY",
+   "title": "Rick Astley - Never Gonna Give You Up meme template",
+   "dur": 8,
+   "query": "rick astley never gonna give you up rickroll meme short",
+   "tags": [
+    "meme_video",
+    "classic",
+    "prank",
+    "no",
+    "refuse"
+   ],
+   "use": "Use: saying no; refusing, no way."
+  },
+  {
+   "name": "Emotional Damage",
+   "id": "bHb5CFGYz1A",
+   "url": "https://www.youtube.com/watch?v=bHb5CFGYz1A",
+   "title": "Steven He - EMOTIONAL DAMAGE",
+   "dur": 4,
+   "query": "emotional damage meme steven he",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "sfx",
+    "impact",
+    "pain",
+    "sad",
+    "punchline",
+    "hook"
+   ],
+   "use": "Use: a hard hit or a strong cut on a key word; pain, ouch; a sad, unlucky or tragic moment; the punchline beat of a joke."
+  },
+  {
+   "name": "Wide Putin Walking",
+   "id": "LB-iRdtYm7k",
+   "url": "https://www.youtube.com/watch?v=LB-iRdtYm7k",
+   "title": "Wide putin walking meme green screen template",
+   "dur": 17,
+   "query": "wide putin walking meme green screen",
+   "tags": [
+    "meme_video",
+    "walk",
+    "classic"
+   ],
+   "use": ""
+  },
+  {
+   "name": "John Cena Are You Sure About That",
+   "id": "6Lad7s-sLIU",
+   "url": "https://www.youtube.com/watch?v=6Lad7s-sLIU",
+   "title": "John Cena “Are you sure about that” meme ORIGINAL FULL VIDEO",
+   "dur": 60,
+   "query": "john cena are you sure about that meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "wrestling",
+    "sarcasm",
+    "punchline"
+   ],
+   "use": "Use: sarcastic or ironic comment; the punchline beat of a joke."
+  },
+  {
+   "name": "Surprise Doakes",
+   "id": "4lM6nxoS2to",
+   "url": "https://www.youtube.com/watch?v=4lM6nxoS2to",
+   "title": "Dexter Doakes Surprise Mofo Green Screen",
+   "dur": 3,
+   "query": "surprise motherfucker doakes meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "tv",
+    "surprise",
+    "shock",
+    "hook"
+   ],
+   "use": "Use: an unexpected turn; right after a shocking fact, twist or impossible number."
+  },
+  {
+   "name": "Oh No No No Laugh",
+   "id": "oBkD4oi-0OM",
+   "url": "https://www.youtube.com/watch?v=oBkD4oi-0OM",
+   "title": "The Famous Oh No No No Laugh Original Video",
+   "dur": 57,
+   "query": "oh no no no no laugh meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "sfx",
+    "fail",
+    "impact",
+    "laugh",
+    "punchline",
+    "no",
+    "refuse",
+    "hook"
+   ],
+   "use": "Use: something goes wrong, a mistake, a failed attempt; a hard hit or a strong cut on a key word; right after a joke or an absurd fact; the punchline beat of a joke."
+  },
+  {
+   "name": "To Be Continued",
+   "id": "bLGHyr4U11c",
+   "url": "https://www.youtube.com/watch?v=bLGHyr4U11c",
+   "title": "Roundabout - Jojo's Bizarre Adventure Ending Song - To Be Continued - Green Screen - Meme Source",
+   "dur": 15,
+   "query": "to be continued meme green screen",
+   "tags": [
+    "meme_video",
+    "ending",
+    "anime",
+    "classic",
+    "cliffhanger",
+    "loop"
+   ],
+   "use": "Use: the end of the video or the loop point; anime reference; cliffhanger, to be continued."
+  },
+  {
+   "name": "Directed By Robert B Weide",
+   "id": "AUUdJbWpQco",
+   "url": "https://www.youtube.com/watch?v=AUUdJbWpQco",
+   "title": "Never Trust Yourself, Trust Your Friends | Directed by Robert B. Weide",
+   "dur": 35,
+   "query": "directed by robert b weide meme",
+   "tags": [
+    "meme_video",
+    "ending",
+    "classic",
+    "loop",
+    "friends",
+    "tv",
+    "no",
+    "refuse"
+   ],
+   "use": "Use: the end of the video or the loop point; saying no; refusing, no way."
+  },
+  {
+   "name": "Mission Failed",
+   "id": "_lLJGvygENo",
+   "url": "https://www.youtube.com/watch?v=_lLJGvygENo",
+   "title": "Mission Failed, We'll Get Em' Next Time",
+   "dur": 8,
+   "query": "mission failed we'll get em next time meme",
+   "tags": [
+    "meme_video",
+    "ending",
+    "game",
+    "fail",
+    "punchline",
+    "waiting",
+    "time",
+    "transition",
+    "loop"
+   ],
+   "use": "Use: the end of the video or the loop point; video game reference, level up, game over; something goes wrong, a mistake, a failed attempt; the punchline beat of a joke."
+  },
+  {
+   "name": "Gigachad Walking",
+   "id": "bEoKUN-CLx4",
+   "url": "https://www.youtube.com/watch?v=bEoKUN-CLx4",
+   "title": "Gigachad Green Screen Meme Effect Free Download ",
+   "dur": 5,
+   "query": "gigachad meme green screen",
+   "tags": [
+    "meme_video",
+    "sigma",
+    "walk",
+    "wojak",
+    "strong"
+   ],
+   "use": "Use: cool confident flex; strength, power."
+  },
+  {
+   "name": "Patrick Bateman Walking",
+   "id": "nrCss0TFVOM",
+   "url": "https://www.youtube.com/watch?v=nrCss0TFVOM",
+   "title": "American Psycho Patrick Bateman Walking Meme Green Screen",
+   "dur": 6,
+   "query": "patrick bateman walking sigma meme green screen",
+   "tags": [
+    "meme_video",
+    "sigma",
+    "walk",
+    "movie",
+    "spongebob",
+    "cartoon"
+   ],
+   "use": "Use: cool confident flex; SpongeBob reference; cartoon humor."
+  },
+  {
+   "name": "Thomas Shelby Walking",
+   "id": "BDarAT5NFXk",
+   "url": "https://www.youtube.com/watch?v=BDarAT5NFXk",
+   "title": "Thomas Shelby \"Make People Listen to Me\" Green Screen",
+   "dur": 7,
+   "query": "thomas shelby walking meme green screen",
+   "tags": [
+    "meme_video",
+    "sigma",
+    "walk",
+    "tv"
+   ],
+   "use": "Use: cool confident flex."
+  },
+  {
+   "name": "Bully Maguire Dance",
+   "id": "9x-HFffS46g",
+   "url": "https://www.youtube.com/watch?v=9x-HFffS46g",
+   "title": "Bully Maguire green screen dancing",
+   "dur": 15,
+   "query": "bully maguire dance meme green screen",
+   "tags": [
+    "meme_video",
+    "dance",
+    "movie",
+    "happy"
+   ],
+   "use": "Use: happy vibe, celebration, dancing; happiness, joy."
+  },
+  {
+   "name": "Kenan Wait A Minute Who Are You",
+   "id": "YX3l3Pe66bk",
+   "url": "https://www.youtube.com/watch?v=YX3l3Pe66bk",
+   "title": "(Greenscreen) Wait a minute who are you - Kazoo Kid (Meme)",
+   "dur": 7,
+   "query": "wait a minute who are you meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "confused",
+    "kids"
+   ],
+   "use": "Use: a fact that makes no sense, a confusing rule or question; kids, school."
+  },
+  {
+   "name": "Dramatic Chipmunk",
+   "id": "mfhBM_Yay6w",
+   "url": "https://www.youtube.com/watch?v=mfhBM_Yay6w",
+   "title": "**Original** The Dramatic Chipmunk **Original**",
+   "dur": 6,
+   "query": "dramatic chipmunk original",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "animal",
+    "classic",
+    "dramatic",
+    "suspense",
+    "hook",
+    "escalation"
+   ],
+   "use": "Use: animals; dramatic reveal or tension right before a twist; building suspense, waiting for the reveal."
+  },
+  {
+   "name": "Cat Vibing Ievan Polkka",
+   "id": "6R6nmA1a27E",
+   "url": "https://www.youtube.com/watch?v=6R6nmA1a27E",
+   "title": "Cat Vibing Meme GREEN SCREEN [HQ FREE DOWNLOAD] - Cat Vibing To Ievan Polkka",
+   "dur": 7,
+   "query": "cat vibing ievan polkka green screen",
+   "tags": [
+    "meme_video",
+    "animal",
+    "dance",
+    "cat",
+    "happy"
+   ],
+   "use": "Use: animals; happy vibe, celebration, dancing; cats; happiness, joy."
+  },
+  {
+   "name": "Dancing Toothless",
+   "id": "-zxGTDiplKY",
+   "url": "https://www.youtube.com/watch?v=-zxGTDiplKY",
+   "title": "Toothless Dragon Dancing - Green Screen",
+   "dur": 11,
+   "query": "toothless dancing meme green screen",
+   "tags": [
+    "meme_video",
+    "dance",
+    "cartoon",
+    "happy"
+   ],
+   "use": "Use: happy vibe, celebration, dancing; cartoon humor; happiness, joy."
+  },
+  {
+   "name": "Dancing Polish Cow",
+   "id": "O7DQ8AV2TZo",
+   "url": "https://www.youtube.com/watch?v=O7DQ8AV2TZo",
+   "title": "Polish cow (English Lyrics)",
+   "dur": 33,
+   "query": "polish cow dancing meme original",
+   "tags": [
+    "meme_video",
+    "animal",
+    "dance",
+    "happy"
+   ],
+   "use": "Use: animals; happy vibe, celebration, dancing; happiness, joy."
+  },
+  {
+   "name": "The Rock Eyebrow Raise",
+   "id": "ujqg3jUJ_YI",
+   "url": "https://www.youtube.com/watch?v=ujqg3jUJ_YI",
+   "title": "the rock eyebrow raise green screen in 8K",
+   "dur": 5,
+   "query": "the rock eyebrow raise meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "sus"
+   ],
+   "use": "Use: suspicious, something is off."
+  },
+  {
+   "name": "Among Us Sus",
+   "id": "gi_o8EVCFR8",
+   "url": "https://www.youtube.com/watch?v=gi_o8EVCFR8",
+   "title": "AMONG US SUS SOUND EFFECT",
+   "dur": 5,
+   "query": "among us sus meme sound",
+   "tags": [
+    "meme_video",
+    "game",
+    "sus",
+    "sneak"
+   ],
+   "use": "Use: video game reference, level up, game over; suspicious, something is off; sneaking, stealth, secret."
+  },
+  {
+   "name": "Big Shaq Mans Not Hot",
+   "id": "3-Hjm3FnY5A",
+   "url": "https://www.youtube.com/watch?v=3-Hjm3FnY5A",
+   "title": "Learning Quick Maths with Big Shaq",
+   "dur": 31,
+   "query": "big shaq mans not hot quick maths meme",
+   "tags": [
+    "meme_video",
+    "music",
+    "classic",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Spongebob A Few Moments Later",
+   "id": "S3wsCRJVUyg",
+   "url": "https://www.youtube.com/watch?v=S3wsCRJVUyg",
+   "title": "A Few Moments Later | SpongeBob Time Card #8",
+   "dur": 2,
+   "query": "a few moments later spongebob meme",
+   "tags": [
+    "meme_video",
+    "timecard",
+    "cartoon",
+    "transition",
+    "waiting",
+    "time",
+    "spongebob"
+   ],
+   "use": "Use: cartoon humor; between two scenes, cut or time skip; waiting, boredom; time passing, time skip (later, years later)."
+  },
+  {
+   "name": "Spongebob 2000 Years Later",
+   "id": "vbb9MPYT23Y",
+   "url": "https://www.youtube.com/watch?v=vbb9MPYT23Y",
+   "title": "2000 Years Later | SpongeBob Time Card #2",
+   "dur": 3,
+   "query": "2000 years later spongebob meme",
+   "tags": [
+    "meme_video",
+    "timecard",
+    "cartoon",
+    "transition",
+    "waiting",
+    "time",
+    "spongebob"
+   ],
+   "use": "Use: cartoon humor; between two scenes, cut or time skip; waiting, boredom; time passing, time skip (later, years later)."
+  },
+  {
+   "name": "Spongebob Ight Imma Head Out",
+   "id": "F3d4kDeo_2I",
+   "url": "https://www.youtube.com/watch?v=F3d4kDeo_2I",
+   "title": "Original Episode of Spongebob Meme \"Ight Imma head out\"",
+   "dur": 23,
+   "query": "ight imma head out spongebob meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "cartoon",
+    "leave",
+    "spongebob"
+   ],
+   "use": "Use: cartoon humor; SpongeBob reference."
+  },
+  {
+   "name": "Monkey Puppet Looking Away",
+   "id": "3U1ItrP_gIA",
+   "url": "https://www.youtube.com/watch?v=3U1ItrP_gIA",
+   "title": "Monkey Puppet meme. Мем с обезьянкой",
+   "dur": 58,
+   "query": "monkey puppet side eye meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "awkward",
+    "animal",
+    "cringe",
+    "punchline"
+   ],
+   "use": "Use: awkward silence, cringe, an uncomfortable truth; animals; the punchline beat of a joke."
+  },
+  {
+   "name": "Side Eye Chloe",
+   "id": "jThX7ldOTO0",
+   "url": "https://www.youtube.com/watch?v=jThX7ldOTO0",
+   "title": "CHLOE WERE GOING TO DISNEY LAND MEME",
+   "dur": 10,
+   "query": "side eye chloe meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "awkward",
+    "cringe",
+    "punchline"
+   ],
+   "use": "Use: awkward silence, cringe, an uncomfortable truth; the punchline beat of a joke."
+  },
+  {
+   "name": "Cheems Bonk",
+   "id": "VsN_fbxUjCw",
+   "url": "https://www.youtube.com/watch?v=VsN_fbxUjCw",
+   "title": "Cheems Bonk Green Screen 4k/Ultra Hd || Bonking Cheems Green Screen",
+   "dur": 2,
+   "query": "cheems bonk meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "animal",
+    "dog",
+    "fail",
+    "punchline",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: animals; dogs; something goes wrong, a mistake, a failed attempt; the punchline beat of a joke."
+  },
+  {
+   "name": "Its Free Real Estate",
+   "id": "cd4-UnU8lWY",
+   "url": "https://www.youtube.com/watch?v=cd4-UnU8lWY",
+   "title": "Free House For You, Jim | Tim and Eric Awesome Show, Great Job! | Adult Swim",
+   "dur": 38,
+   "query": "it's free real estate meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "classic"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Obi Wan Hello There",
+   "id": "rEq1Z0bjdwc",
+   "url": "https://www.youtube.com/watch?v=rEq1Z0bjdwc",
+   "title": "Obi-Wan - \"Hello there.\"",
+   "dur": 15,
+   "query": "obi wan hello there meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "starwars"
+   ],
+   "use": "Use: Star Wars reference."
+  },
+  {
+   "name": "I Have The High Ground",
+   "id": "U8wLBOlCKPU",
+   "url": "https://www.youtube.com/watch?v=U8wLBOlCKPU",
+   "title": "Obi-Wan: \"It's Over Anakin! I have the high ground!\"",
+   "dur": 11,
+   "query": "i have the high ground meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "starwars"
+   ],
+   "use": "Use: Star Wars reference."
+  },
+  {
+   "name": "This Is Where The Fun Begins",
+   "id": "YLkZc0oKf28",
+   "url": "https://www.youtube.com/watch?v=YLkZc0oKf28",
+   "title": "“This Is Where the Fun Begins!” | Star Wars: Revenge of the Sith | Alternate Version",
+   "dur": 45,
+   "query": "this is where the fun begins meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "starwars",
+    "war"
+   ],
+   "use": "Use: Star Wars reference; war, battle, army."
+  },
+  {
+   "name": "Palpatine Do It",
+   "id": "k4pbfT5pupc",
+   "url": "https://www.youtube.com/watch?v=k4pbfT5pupc",
+   "title": "Palpatine - \"Do it\" full scene",
+   "dur": 42,
+   "query": "palpatine do it meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "starwars"
+   ],
+   "use": "Use: Star Wars reference."
+  },
+  {
+   "name": "Its A Trap",
+   "id": "piVnArp9ZE0",
+   "url": "https://www.youtube.com/watch?v=piVnArp9ZE0",
+   "title": "ITS A TRAP!",
+   "dur": 5,
+   "query": "it's a trap admiral ackbar meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "starwars"
+   ],
+   "use": "Use: Star Wars reference."
+  },
+  {
+   "name": "Dun Dun Dunnn",
+   "id": "_zrMykBnidM",
+   "url": "https://www.youtube.com/watch?v=_zrMykBnidM",
+   "title": "DUN DUN DUNNNNN!! | (SOUND EFFECT)DOWNLOAD",
+   "dur": 5,
+   "query": "dun dun dunnn dramatic sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "dramatic",
+    "impact",
+    "reveal",
+    "suspense",
+    "hook",
+    "escalation"
+   ],
+   "use": "Use: dramatic reveal or tension right before a twist; a hard hit or a strong cut on a key word; revealing the answer or the truth; building suspense, waiting for the reveal."
+  },
+  {
+   "name": "Illuminati Confirmed",
+   "id": "sahAbxq8WPw",
+   "url": "https://www.youtube.com/watch?v=sahAbxq8WPw",
+   "title": "ILLUMINATI CONFIRMED (The X-Files Theme) - Sound Effect (HD)",
+   "dur": 15,
+   "query": "illuminati confirmed meme",
+   "tags": [
+    "meme_video",
+    "conspiracy",
+    "classic"
+   ],
+   "use": "Use: conspiracy, aliens did it."
+  },
+  {
+   "name": "MLG Air Horn",
+   "id": "iZzCSk7QRno",
+   "url": "https://www.youtube.com/watch?v=iZzCSk7QRno",
+   "title": "MLG Air Horn Sound",
+   "dur": 3,
+   "query": "mlg air horn sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "mlg",
+    "impact",
+    "hype",
+    "hook"
+   ],
+   "use": "Use: over-the-top hype, MLG montage; a hard hit or a strong cut on a key word; hype, lets go."
+  },
+  {
+   "name": "Owen Wilson Wow",
+   "id": "vxiVYEjp0Ww",
+   "url": "https://www.youtube.com/watch?v=vxiVYEjp0Ww",
+   "title": "Every Owen Wilson Wow But It's Just the 'WOWs'",
+   "dur": 41,
+   "query": "owen wilson wow meme",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "reaction",
+    "impact",
+    "surprise",
+    "shock",
+    "hook"
+   ],
+   "use": "Use: a hard hit or a strong cut on a key word; an unexpected turn; right after a shocking fact, twist or impossible number."
+  },
+  {
+   "name": "Roblox Oof",
+   "id": "3w-2gUSus34",
+   "url": "https://www.youtube.com/watch?v=3w-2gUSus34",
+   "title": "Roblox Death Sound (Oof) - Sound Effect (HD)",
+   "dur": 3,
+   "query": "roblox oof sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "game",
+    "impact",
+    "fail",
+    "punchline",
+    "death",
+    "hook"
+   ],
+   "use": "Use: video game reference, level up, game over; a hard hit or a strong cut on a key word; something goes wrong, a mistake, a failed attempt; the punchline beat of a joke."
+  },
+  {
+   "name": "Bruh Sound",
+   "id": "Lo9NDIavsq4",
+   "url": "https://www.youtube.com/watch?v=Lo9NDIavsq4",
+   "title": "Bruh Sound Effect",
+   "dur": 8,
+   "query": "bruh sound effect meme",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "reaction",
+    "impact",
+    "awkward",
+    "disbelief",
+    "punchline",
+    "hook"
+   ],
+   "use": "Use: a hard hit or a strong cut on a key word; awkward silence, cringe, an uncomfortable truth; disbelief, no way; the punchline beat of a joke."
+  },
+  {
+   "name": "Omae Wa Mou Shindeiru",
+   "id": "dNQs_Bef_V8",
+   "url": "https://www.youtube.com/watch?v=dNQs_Bef_V8",
+   "title": "Omae wa mou shindeiru Original",
+   "dur": 13,
+   "query": "omae wa mou shindeiru nani meme",
+   "tags": [
+    "meme_video",
+    "anime",
+    "reaction"
+   ],
+   "use": "Use: anime reference."
+  },
+  {
+   "name": "Ah Shit Here We Go Again",
+   "id": "QK_Ro6fHNwI",
+   "url": "https://www.youtube.com/watch?v=QK_Ro6fHNwI",
+   "title": "Aw shit, here we go again (Original) Grand Theft Auto San Andreas",
+   "dur": 12,
+   "query": "ah shit here we go again cj meme",
+   "tags": [
+    "meme_video",
+    "game",
+    "reaction"
+   ],
+   "use": "Use: video game reference, level up, game over."
+  },
+  {
+   "name": "Follow The Damn Train CJ",
+   "id": "cF3GK_sfPVM",
+   "url": "https://www.youtube.com/watch?v=cF3GK_sfPVM",
+   "title": "ALL WE HAD TO DO WAS FOLLOW THE DAMN TRAIN CJ!",
+   "dur": 47,
+   "query": "all we had to do was follow the damn train cj meme",
+   "tags": [
+    "meme_video",
+    "game",
+    "fail",
+    "punchline"
+   ],
+   "use": "Use: video game reference, level up, game over; something goes wrong, a mistake, a failed attempt; the punchline beat of a joke."
+  },
+  {
+   "name": "Noot Noot",
+   "id": "bnmAi53H520",
+   "url": "https://www.youtube.com/watch?v=bnmAi53H520",
+   "title": "121 | Noot noot",
+   "dur": 10,
+   "query": "pingu noot noot meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "sfx",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: cartoon humor; a hard hit or a strong cut on a key word."
+  },
+  {
+   "name": "What Are Those",
+   "id": "uTXw5CKcKGo",
+   "url": "https://www.youtube.com/watch?v=uTXw5CKcKGo",
+   "title": "The Original 'What are those'",
+   "dur": 11,
+   "query": "what are those meme original",
+   "tags": [
+    "meme_video",
+    "classic",
+    "reaction",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Damn Daniel",
+   "id": "X3oDvz4YauE",
+   "url": "https://www.youtube.com/watch?v=X3oDvz4YauE",
+   "title": "DAMN DANIEL FULL VIDEO",
+   "dur": 35,
+   "query": "damn daniel back at it again meme",
+   "tags": [
+    "meme_video",
+    "classic",
+    "vine"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Road Work Ahead",
+   "id": "9sPthPleEKo",
+   "url": "https://www.youtube.com/watch?v=9sPthPleEKo",
+   "title": "Road work ahead? Uh yeah, I sure hope it does [Drew Gooden]",
+   "dur": 7,
+   "query": "road work ahead vine",
+   "tags": [
+    "meme_video",
+    "vine",
+    "classic",
+    "sarcasm",
+    "punchline",
+    "yes"
+   ],
+   "use": "Use: sarcastic or ironic comment; the punchline beat of a joke; agreeing, yes."
+  },
+  {
+   "name": "Two Number 9s",
+   "id": "zGuEzUPY0nI",
+   "url": "https://www.youtube.com/watch?v=zGuEzUPY0nI",
+   "title": "I'll have two number 9s, a number 9 large...",
+   "dur": 19,
+   "query": "i'll have two number 9s meme",
+   "tags": [
+    "meme_video",
+    "classic",
+    "food"
+   ],
+   "use": "Use: food, eating, cooking."
+  },
+  {
+   "name": "Hit Or Miss",
+   "id": "spgGBBviLnQ",
+   "url": "https://www.youtube.com/watch?v=spgGBBviLnQ",
+   "title": "I recreated the \"HIT OR MISS\" TikTok in LEGO",
+   "dur": 15,
+   "query": "hit or miss i guess they never miss huh meme",
+   "tags": [
+    "meme_video",
+    "music",
+    "classic",
+    "choice",
+    "comparison",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: choosing between two options, a hard decision; comparing two things, then vs now, weak vs strong; a hard hit or a strong cut on a key word."
+  },
+  {
+   "name": "Mr Krabs Violin",
+   "id": "VYlkgMz5k5M",
+   "url": "https://www.youtube.com/watch?v=VYlkgMz5k5M",
+   "title": "Oh boohoo. Let me play a sad song for ya on the world’s smallest violin. SpongeBob",
+   "dur": 9,
+   "query": "mr krabs smallest violin meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "sad",
+    "loss",
+    "spongebob"
+   ],
+   "use": "Use: cartoon humor; a sad, unlucky or tragic moment; losing something, a loss; SpongeBob reference."
+  },
+  {
+   "name": "Spongebob My Leg",
+   "id": "3xoEajclpDg",
+   "url": "https://www.youtube.com/watch?v=3xoEajclpDg",
+   "title": "SpongeBob \"My Leg!\" but only fred saying \"my leg\" or \"my legs\"",
+   "dur": 34,
+   "query": "spongebob my leg meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "sfx",
+    "pain",
+    "impact",
+    "choice",
+    "comparison",
+    "spongebob",
+    "hook"
+   ],
+   "use": "Use: cartoon humor; pain, ouch; a hard hit or a strong cut on a key word; choosing between two options, a hard decision."
+  },
+  {
+   "name": "Is Mayonnaise An Instrument",
+   "id": "e3fS1SOwLWU",
+   "url": "https://www.youtube.com/watch?v=e3fS1SOwLWU",
+   "title": "Spongebob Squarepants - Is Mayonnaise An Instrument?",
+   "dur": 25,
+   "query": "is mayonnaise an instrument meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "dumb",
+    "spongebob",
+    "punchline"
+   ],
+   "use": "Use: cartoon humor; a dumb idea or mistake; SpongeBob reference; the punchline beat of a joke."
+  },
+  {
+   "name": "Leonardo DiCaprio Pointing",
+   "id": "Qu4pYvGBp5s",
+   "url": "https://www.youtube.com/watch?v=Qu4pYvGBp5s",
+   "title": "Leonardo DiCaprio Pointing | Meme Origin | Once Upon A Time in Hollywood (2019),",
+   "dur": 5,
+   "query": "leonardo dicaprio pointing meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "movie",
+    "recognize",
+    "waiting",
+    "time",
+    "transition",
+    "pointing"
+   ],
+   "use": "Use: waiting, boredom; time passing, time skip (later, years later); between two scenes, cut or time skip; pointing at the thing, calling it out."
+  },
+  {
+   "name": "Leonardo DiCaprio Laughing",
+   "id": "eqKPfzgSzqE",
+   "url": "https://www.youtube.com/watch?v=eqKPfzgSzqE",
+   "title": "leoNardo DiCaprio laughing Meme Template Django Unchained",
+   "dur": 25,
+   "query": "leonardo dicaprio laughing django meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "movie",
+    "laugh",
+    "punchline"
+   ],
+   "use": "Use: right after a joke or an absurd fact; the punchline beat of a joke."
+  },
+  {
+   "name": "Leonardo DiCaprio Cheers",
+   "id": "r4xFh3GIExg",
+   "url": "https://www.youtube.com/watch?v=r4xFh3GIExg",
+   "title": "Leonardo DiCaprio - Cheers Scene - Green Screen",
+   "dur": 18,
+   "query": "leonardo dicaprio cheers great gatsby meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "movie",
+    "toast",
+    "win",
+    "celebration"
+   ],
+   "use": "Use: success, victory, a plan that worked; celebrating, hype."
+  },
+  {
+   "name": "Mr Bean Waiting",
+   "id": "uLhm4rblmLk",
+   "url": "https://www.youtube.com/watch?v=uLhm4rblmLk",
+   "title": "Mr bean waiting green screen",
+   "dur": 40,
+   "query": "mr bean waiting meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "waiting",
+    "time",
+    "transition"
+   ],
+   "use": "Use: waiting, boredom; time passing, time skip (later, years later); between two scenes, cut or time skip."
+  },
+  {
+   "name": "Spongebob Imagination",
+   "id": "j4QgprYx4f8",
+   "url": "https://www.youtube.com/watch?v=j4QgprYx4f8",
+   "title": "Spongebob's Imagination Rainbow #memes #meme #spongebob",
+   "dur": 5,
+   "query": "spongebob imagination rainbow meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "reaction",
+    "nature",
+    "spongebob"
+   ],
+   "use": "Use: cartoon humor; nature, weather, earth; SpongeBob reference."
+  },
+  {
+   "name": "Michael Scott No God Please No",
+   "id": "31g0YE61PLQ",
+   "url": "https://www.youtube.com/watch?v=31g0YE61PLQ",
+   "title": "The Office- Michael Scott  No God No",
+   "dur": 10,
+   "query": "michael scott no god please no meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "tv",
+    "office",
+    "theoffice",
+    "no",
+    "refuse"
+   ],
+   "use": "Use: saying no; refusing, no way."
+  },
+  {
+   "name": "Jim Looking At Camera",
+   "id": "z28NOlp0pP8",
+   "url": "https://www.youtube.com/watch?v=z28NOlp0pP8",
+   "title": "Michael's look towards the camera",
+   "dur": 16,
+   "query": "jim halpert looking at camera meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "tv",
+    "office",
+    "awkward",
+    "punchline"
+   ],
+   "use": "Use: awkward silence, cringe, an uncomfortable truth; the punchline beat of a joke."
+  },
+  {
+   "name": "Dwight Identity Theft",
+   "id": "6aG2ak2inUM",
+   "url": "https://www.youtube.com/watch?v=6aG2ak2inUM",
+   "title": "Identity Theft is not a Joke Jim! (The Office Meme) - Sound Effect for editing",
+   "dur": 5,
+   "query": "identity theft is not a joke jim meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "office",
+    "theoffice"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Michael Scott I Declare Bankruptcy",
+   "id": "HuGIgf-ICHM",
+   "url": "https://www.youtube.com/watch?v=HuGIgf-ICHM",
+   "title": "The Office - I declare bankruptcy! Michael Scott",
+   "dur": 26,
+   "query": "i declare bankruptcy michael scott meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "office",
+    "theoffice"
+   ],
+   "use": ""
+  },
+  {
+   "name": "That's What She Said",
+   "id": "6HSFtlH0C7c",
+   "url": "https://www.youtube.com/watch?v=6HSFtlH0C7c",
+   "title": "The Office - That's what she said - Pam",
+   "dur": 7,
+   "query": "that's what she said michael scott meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "office",
+    "confused",
+    "thinking",
+    "theoffice"
+   ],
+   "use": "Use: a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Gordon Ramsay Idiot Sandwich",
+   "id": "9AoIvLh-jVs",
+   "url": "https://www.youtube.com/watch?v=9AoIvLh-jVs",
+   "title": "Gordon Ramsay Idiot Sandwich { 4K RESOLUTION }",
+   "dur": 16,
+   "query": "gordon ramsay idiot sandwich meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "chef",
+    "dumb",
+    "punchline",
+    "food"
+   ],
+   "use": "Use: a dumb idea or mistake; the punchline beat of a joke; food, eating, cooking."
+  },
+  {
+   "name": "Gordon Ramsay Its Raw",
+   "id": "l2gEK64fc6c",
+   "url": "https://www.youtube.com/watch?v=l2gEK64fc6c",
+   "title": "[ORIGINAL] Gordon Ramsey - THE BASS IS F***ING RAW!!!!!!",
+   "dur": 11,
+   "query": "gordon ramsay it's raw meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "chef",
+    "food"
+   ],
+   "use": "Use: food, eating, cooking."
+  },
+  {
+   "name": "Gordon Ramsay Finally Some Good Food",
+   "id": "yWKeZe6ggJI",
+   "url": "https://www.youtube.com/watch?v=yWKeZe6ggJI",
+   "title": "Gordan Ramsay : Finally Some Good Fucking Food. [ORIGINAL]",
+   "dur": 11,
+   "query": "finally some good food gordon ramsay meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "chef",
+    "food"
+   ],
+   "use": "Use: food, eating, cooking."
+  },
+  {
+   "name": "Bernie Once Again Asking",
+   "id": "_eOnoK4hR7w",
+   "url": "https://www.youtube.com/watch?v=_eOnoK4hR7w",
+   "title": "Hi I'm Bernie Sanders I Am Asking Once Again For Your Financial Support",
+   "dur": 7,
+   "query": "bernie i am once again asking meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "politics"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Thanos Snap",
+   "id": "QgNJR4Wh6Ug",
+   "url": "https://www.youtube.com/watch?v=QgNJR4Wh6Ug",
+   "title": "Thanos snap effect in green screen",
+   "dur": 6,
+   "query": "thanos snap meme green screen",
+   "tags": [
+    "meme_video",
+    "movie",
+    "marvel"
+   ],
+   "use": "Use: Marvel / superhero reference."
+  },
+  {
+   "name": "Thanos I Dont Even Know Who You Are",
+   "id": "kUOtC4BCGgo",
+   "url": "https://www.youtube.com/watch?v=kUOtC4BCGgo",
+   "title": "HD- I Don't Even Know Who You Are - Avengers Endgame Favorite Clip HD",
+   "dur": 9,
+   "query": "thanos i don't even know who you are meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "marvel"
+   ],
+   "use": "Use: Marvel / superhero reference."
+  },
+  {
+   "name": "Captain America I Understood That Reference",
+   "id": "YIp-0V6YKfQ",
+   "url": "https://www.youtube.com/watch?v=YIp-0V6YKfQ",
+   "title": "Cap understands that reference",
+   "dur": 13,
+   "query": "i understood that reference meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "marvel"
+   ],
+   "use": "Use: Marvel / superhero reference."
+  },
+  {
+   "name": "Mr Stark I Dont Feel So Good",
+   "id": "IRB_iHmZP4M",
+   "url": "https://www.youtube.com/watch?v=IRB_iHmZP4M",
+   "title": "AVENGERS: INFINITY WAR ,Spider-Man death scene \"Mr Stark, I don't feel so good, I don't wanna go\" HD",
+   "dur": 28,
+   "query": "mr stark i don't feel so good meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "marvel",
+    "sad",
+    "war",
+    "death"
+   ],
+   "use": "Use: Marvel / superhero reference; a sad, unlucky or tragic moment; war, battle, army; death, extinction."
+  },
+  {
+   "name": "Spiderman Pizza Time",
+   "id": "TRgdA9_FsXM",
+   "url": "https://www.youtube.com/watch?v=TRgdA9_FsXM",
+   "title": "Pizza Time",
+   "dur": 3,
+   "query": "pizza time spiderman meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "spiderman",
+    "waiting",
+    "time",
+    "transition",
+    "food",
+    "marvel"
+   ],
+   "use": "Use: waiting, boredom; time passing, time skip (later, years later); between two scenes, cut or time skip; food, eating, cooking."
+  },
+  {
+   "name": "Something Of A Scientist Myself",
+   "id": "S2Um7EVjYNQ",
+   "url": "https://www.youtube.com/watch?v=S2Um7EVjYNQ",
+   "title": "i'm something of a scientist myself",
+   "dur": 31,
+   "query": "you know i'm something of a scientist myself meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "spiderman",
+    "science"
+   ],
+   "use": "Use: science, math, experiments."
+  },
+  {
+   "name": "Jack Sparrow Running",
+   "id": "RXdNgEbUWkY",
+   "url": "https://www.youtube.com/watch?v=RXdNgEbUWkY",
+   "title": "Jack Sparrow Runs and Screams Green Screen",
+   "dur": 12,
+   "query": "jack sparrow running away meme green screen",
+   "tags": [
+    "meme_video",
+    "movie",
+    "run",
+    "chase",
+    "scream"
+   ],
+   "use": "Use: running away, escaping; a chase; screaming."
+  },
+  {
+   "name": "Jack Sparrow But You Have Heard Of Me",
+   "id": "rfVbscfwMgk",
+   "url": "https://www.youtube.com/watch?v=rfVbscfwMgk",
+   "title": "Pirates of the Caribbean - But You Have Heard of Me",
+   "dur": 24,
+   "query": "but you have heard of me jack sparrow meme",
+   "tags": [
+    "meme_video",
+    "movie"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Gollum My Precious",
+   "id": "Iz-8CSa9xj8",
+   "url": "https://www.youtube.com/watch?v=Iz-8CSa9xj8",
+   "title": "My PRECIOUS!!!!",
+   "dur": 9,
+   "query": "gollum my precious meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "lotr"
+   ],
+   "use": ""
+  },
+  {
+   "name": "One Does Not Simply Video",
+   "id": "ctCwI9-mbPc",
+   "url": "https://www.youtube.com/watch?v=ctCwI9-mbPc",
+   "title": "One does not simply walk into mordor",
+   "dur": 58,
+   "query": "one does not simply walk into mordor scene",
+   "tags": [
+    "meme_video",
+    "movie",
+    "lotr"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Gandalf You Shall Not Pass",
+   "id": "3xYXUeSmb-Y",
+   "url": "https://www.youtube.com/watch?v=3xYXUeSmb-Y",
+   "title": "You Shall Not Pass!",
+   "dur": 8,
+   "query": "you shall not pass gandalf meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "lotr"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Epic Sax Guy",
+   "id": "RIBdm2YIhNM",
+   "url": "https://www.youtube.com/watch?v=RIBdm2YIhNM",
+   "title": "Epic Sax Guy Loop",
+   "dur": 60,
+   "query": "epic sax guy original",
+   "tags": [
+    "meme_video",
+    "music",
+    "classic",
+    "dramatic",
+    "suspense",
+    "hook",
+    "escalation"
+   ],
+   "use": "Use: dramatic reveal or tension right before a twist; building suspense, waiting for the reveal."
+  },
+  {
+   "name": "Nyan Cat",
+   "id": "HdEN2JinZVE",
+   "url": "https://www.youtube.com/watch?v=HdEN2JinZVE",
+   "title": "Nyan Cat Short Version",
+   "dur": 61,
+   "query": "nyan cat original short",
+   "tags": [
+    "meme_video",
+    "classic",
+    "animal",
+    "cat"
+   ],
+   "use": "Use: animals; cats."
+  },
+  {
+   "name": "Trololo",
+   "id": "0q6yphdZhUA",
+   "url": "https://www.youtube.com/watch?v=0q6yphdZhUA",
+   "title": "Eduard Khil - Trololo Song [HD]",
+   "dur": 166,
+   "query": "trololo eduard khil original",
+   "tags": [
+    "meme_video",
+    "music",
+    "classic"
+   ],
+   "end": 45,
+   "use": ""
+  },
+  {
+   "name": "Keyboard Cat",
+   "id": "J---aiyznGQ",
+   "url": "https://www.youtube.com/watch?v=J---aiyznGQ",
+   "title": "Keyboard Cat! - THE ORIGINAL!",
+   "dur": 55,
+   "query": "keyboard cat original",
+   "tags": [
+    "meme_video",
+    "classic",
+    "animal",
+    "cat",
+    "tech"
+   ],
+   "use": "Use: animals; cats; computers, phones, the internet."
+  },
+  {
+   "name": "Charlie Bit My Finger",
+   "id": "0EqSXDwTq6U",
+   "url": "https://www.youtube.com/watch?v=0EqSXDwTq6U",
+   "title": "Charlie bit my finger! ORIGINAL",
+   "dur": 56,
+   "query": "charlie bit my finger original",
+   "tags": [
+    "meme_video",
+    "classic",
+    "kids"
+   ],
+   "use": "Use: kids, school."
+  },
+  {
+   "name": "Harlem Shake",
+   "id": "8vJiSSAMNWw",
+   "url": "https://www.youtube.com/watch?v=8vJiSSAMNWw",
+   "title": "DO THE HARLEM SHAKE (ORIGINAL)",
+   "dur": 36,
+   "query": "harlem shake original meme",
+   "tags": [
+    "meme_video",
+    "classic",
+    "dance"
+   ],
+   "use": "Use: happy vibe, celebration, dancing."
+  },
+  {
+   "name": "Shooting Stars Meme",
+   "id": "fG-H5Zn5Coo",
+   "url": "https://www.youtube.com/watch?v=fG-H5Zn5Coo",
+   "title": "The BEST Shooting Stars Meme",
+   "dur": 60,
+   "query": "shooting stars meme",
+   "tags": [
+    "meme_video",
+    "classic",
+    "music",
+    "fall"
+   ],
+   "use": "Use: falling down."
+  },
+  {
+   "name": "Crab Rave",
+   "id": "eByhYbBvNWk",
+   "url": "https://www.youtube.com/watch?v=eByhYbBvNWk",
+   "title": "Crab Rave Meme Template",
+   "dur": 31,
+   "query": "crab rave meme",
+   "tags": [
+    "meme_video",
+    "music",
+    "dance",
+    "animal"
+   ],
+   "use": "Use: happy vibe, celebration, dancing; animals."
+  },
+  {
+   "name": "Bongo Cat",
+   "id": "_YSF5iHpGnU",
+   "url": "https://www.youtube.com/watch?v=_YSF5iHpGnU",
+   "title": "BONGO CAT - LETS GO",
+   "dur": 24,
+   "query": "bongo cat meme",
+   "tags": [
+    "meme_video",
+    "cat",
+    "music",
+    "animal",
+    "win",
+    "celebration",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: cats; animals; success, victory, a plan that worked; celebrating, hype."
+  },
+  {
+   "name": "Pedro Pedro Raccoon",
+   "id": "z8bEUNMEEhg",
+   "url": "https://www.youtube.com/watch?v=z8bEUNMEEhg",
+   "title": "Pedro Pedro Pedro Dancing Raccoon Meme | Green Screen",
+   "dur": 29,
+   "query": "pedro pedro pedro raccoon dancing meme green screen",
+   "tags": [
+    "meme_video",
+    "dance",
+    "animal",
+    "happy"
+   ],
+   "use": "Use: happy vibe, celebration, dancing; animals; happiness, joy."
+  },
+  {
+   "name": "Chipi Chipi Chapa Chapa Cat",
+   "id": "kYWFJzNz3Es",
+   "url": "https://www.youtube.com/watch?v=kYWFJzNz3Es",
+   "title": "Chipi Chipi Chapa Chapa Cat green screen",
+   "dur": 14,
+   "query": "chipi chipi chapa chapa cat green screen",
+   "tags": [
+    "meme_video",
+    "cat",
+    "dance",
+    "animal"
+   ],
+   "use": "Use: cats; happy vibe, celebration, dancing; animals."
+  },
+  {
+   "name": "Huh Cat",
+   "id": "lyrzrAZFZUE",
+   "url": "https://www.youtube.com/watch?v=lyrzrAZFZUE",
+   "title": "Huh Cat Meme Green Screen",
+   "dur": 10,
+   "query": "huh cat meme green screen",
+   "tags": [
+    "meme_video",
+    "cat",
+    "reaction",
+    "confused",
+    "thinking",
+    "animal"
+   ],
+   "use": "Use: cats; a fact that makes no sense, a confusing rule or question; thinking it over, doing the math; animals."
+  },
+  {
+   "name": "Banana Cat Crying",
+   "id": "nbM55YAaREk",
+   "url": "https://www.youtube.com/watch?v=nbM55YAaREk",
+   "title": "Banana cat crying green screen meme template",
+   "dur": 18,
+   "query": "banana cat crying meme green screen",
+   "tags": [
+    "meme_video",
+    "cat",
+    "sad",
+    "loss",
+    "food",
+    "animal"
+   ],
+   "use": "Use: cats; a sad, unlucky or tragic moment; losing something, a loss; food, eating, cooking."
+  },
+  {
+   "name": "Maxwell The Cat",
+   "id": "rXh8Hvo7gfs",
+   "url": "https://www.youtube.com/watch?v=rXh8Hvo7gfs",
+   "title": "Maxwell the Cat green screen (spin+dance)",
+   "dur": 15,
+   "query": "maxwell the cat spinning meme green screen",
+   "tags": [
+    "meme_video",
+    "cat",
+    "dance",
+    "happy",
+    "animal"
+   ],
+   "use": "Use: cats; happy vibe, celebration, dancing; happiness, joy; animals."
+  },
+  {
+   "name": "Oiia Cat Spinning",
+   "id": "ZHgyQGoeaB0",
+   "url": "https://www.youtube.com/watch?v=ZHgyQGoeaB0",
+   "title": "OIIAOIIA CAT but in 4K (Not Actually)",
+   "dur": 13,
+   "query": "oiia oiia cat spinning green screen",
+   "tags": [
+    "meme_video",
+    "cat",
+    "dance",
+    "sarcasm",
+    "punchline",
+    "animal"
+   ],
+   "use": "Use: cats; happy vibe, celebration, dancing; sarcastic or ironic comment; the punchline beat of a joke."
+  },
+  {
+   "name": "Happy Happy Happy Cat",
+   "id": "NSU2hJ5wT08",
+   "url": "https://www.youtube.com/watch?v=NSU2hJ5wT08",
+   "title": "Green Screen Happy Happy Happy Cat Meme",
+   "dur": 8,
+   "query": "happy happy happy cat meme green screen",
+   "tags": [
+    "meme_video",
+    "cat",
+    "dance",
+    "happy",
+    "animal"
+   ],
+   "use": "Use: cats; happy vibe, celebration, dancing; happiness, joy; animals."
+  },
+  {
+   "name": "Smurf Cat",
+   "id": "RwF0oFC6HW4",
+   "url": "https://www.youtube.com/watch?v=RwF0oFC6HW4",
+   "title": "We Live We Love We Lie🔵🐱 Smurf Cat Meme (+FREE Project FIle)",
+   "dur": 15,
+   "query": "smurf cat we live we love we lie meme",
+   "tags": [
+    "meme_video",
+    "cat",
+    "classic",
+    "animal"
+   ],
+   "use": "Use: cats; animals."
+  },
+  {
+   "name": "Moo Deng",
+   "id": "dAR7-D9mARo",
+   "url": "https://www.youtube.com/watch?v=dAR7-D9mARo",
+   "title": "Vtuber Clip: Chibidoki really likes Moo Deng the hippo",
+   "dur": 21,
+   "query": "moo deng hippo viral video",
+   "tags": [
+    "meme_video",
+    "animal",
+    "cute"
+   ],
+   "use": "Use: animals; a cute or wholesome moment."
+  },
+  {
+   "name": "John Travolta Confused",
+   "id": "AtarqnxH_ZY",
+   "url": "https://www.youtube.com/watch?v=AtarqnxH_ZY",
+   "title": "John Travolta Confused MEME - Green Screen Chroma",
+   "dur": 8,
+   "query": "confused travolta meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "confused",
+    "movie",
+    "thinking"
+   ],
+   "use": "Use: a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Say What Again",
+   "id": "yvEik9N_xWI",
+   "url": "https://www.youtube.com/watch?v=yvEik9N_xWI",
+   "title": "Say what again! I double dare you!",
+   "dur": 58,
+   "query": "say what again samuel l jackson meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "reaction",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Tony Stark Eye Roll",
+   "id": "03HKX86LAuc",
+   "url": "https://www.youtube.com/watch?v=03HKX86LAuc",
+   "title": "Tony Stark Eye Rolling Scene - The Avengers 2012",
+   "dur": 36,
+   "query": "tony stark eye roll meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "marvel",
+    "movie"
+   ],
+   "use": "Use: Marvel / superhero reference."
+  },
+  {
+   "name": "Robert Downey Jr Face",
+   "id": "syEoO3J0emo",
+   "url": "https://www.youtube.com/watch?v=syEoO3J0emo",
+   "title": "Robert Downey Jr. \"I smell meme\" green screen",
+   "dur": 3,
+   "query": "robert downey jr face you make meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "celebrity"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Jordan Peele Sweating",
+   "id": "GZkJsRAdcKU",
+   "url": "https://www.youtube.com/watch?v=GZkJsRAdcKU",
+   "title": "Sweating Jordan Peele - Green Screen",
+   "dur": 18,
+   "query": "jordan peele sweating meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "nervous",
+    "awkward",
+    "cringe",
+    "punchline"
+   ],
+   "use": "Use: nervous or sweating moment, pressure; awkward silence, cringe, an uncomfortable truth; the punchline beat of a joke."
+  },
+  {
+   "name": "Steve Harvey Shocked",
+   "id": "KZKo7iuNFqc",
+   "url": "https://www.youtube.com/watch?v=KZKo7iuNFqc",
+   "title": "Steve Harvey Shocked Meme | Meme Template | [4k 60fps]",
+   "dur": 8,
+   "query": "steve harvey shocked meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "surprise",
+    "shock",
+    "hook"
+   ],
+   "use": "Use: an unexpected turn; right after a shocking fact, twist or impossible number."
+  },
+  {
+   "name": "Patrick Wumbo",
+   "id": "--hsVknT1c0",
+   "url": "https://www.youtube.com/watch?v=--hsVknT1c0",
+   "title": "SpongeBob Squarepants - Wumbo",
+   "dur": 34,
+   "query": "patrick wumbo meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "dumb",
+    "spongebob",
+    "punchline"
+   ],
+   "use": "Use: cartoon humor; a dumb idea or mistake; SpongeBob reference; the punchline beat of a joke."
+  },
+  {
+   "name": "Elmo Rise Fire",
+   "id": "5i2VVTi-JMU",
+   "url": "https://www.youtube.com/watch?v=5i2VVTi-JMU",
+   "title": "Elmo on fire - green screen",
+   "dur": 10,
+   "query": "elmo rise meme green screen fire",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "evil",
+    "fire",
+    "chaos",
+    "escalation"
+   ],
+   "use": "Use: evil plan, villain moment; fire, heat; chaos and escalation."
+  },
+  {
+   "name": "Jim Carrey Typing",
+   "id": "45ejLH0NbLE",
+   "url": "https://www.youtube.com/watch?v=45ejLH0NbLE",
+   "title": "Jim Carrey Typing Fast meme - Bruce Almighty movie (Green Screen)",
+   "dur": 27,
+   "query": "jim carrey typing bruce almighty meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "typing",
+    "tech"
+   ],
+   "use": "Use: computers, phones, the internet."
+  },
+  {
+   "name": "Alrighty Then",
+   "id": "0tJGk4ofc18",
+   "url": "https://www.youtube.com/watch?v=0tJGk4ofc18",
+   "title": "Alrighty then",
+   "dur": 5,
+   "query": "alrighty then ace ventura meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "reaction"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Get To The Choppa",
+   "id": "JVp2AdSrtVQ",
+   "url": "https://www.youtube.com/watch?v=JVp2AdSrtVQ",
+   "title": "Family Guy - GET TO THE CHOPPA!",
+   "dur": 30,
+   "query": "get to the choppa meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "arnold",
+    "familyguy",
+    "cartoon"
+   ],
+   "use": "Use: cartoon humor."
+  },
+  {
+   "name": "I'll Be Back",
+   "id": "SZdVWKM1ILs",
+   "url": "https://www.youtube.com/watch?v=SZdVWKM1ILs",
+   "title": "Terminator - I'll be back",
+   "dur": 12,
+   "query": "i'll be back terminator meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "arnold"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Its Not A Tumor",
+   "id": "t_FRWUPcR7Y",
+   "url": "https://www.youtube.com/watch?v=t_FRWUPcR7Y",
+   "title": "Kindergarten Cop (1990) - It's Not a Tumor! Scene (6/10) | Movieclips",
+   "dur": 56,
+   "query": "it's not a tumor arnold meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "arnold"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Terminator Thumbs Up",
+   "id": "v23H7c149HM",
+   "url": "https://www.youtube.com/watch?v=v23H7c149HM",
+   "title": "Terminator 2 - Affirmative [HD]",
+   "dur": 60,
+   "query": "terminator thumbs up lava meme green screen",
+   "tags": [
+    "meme_video",
+    "movie",
+    "arnold",
+    "sad",
+    "ending",
+    "loop"
+   ],
+   "use": "Use: a sad, unlucky or tragic moment; the end of the video or the loop point."
+  },
+  {
+   "name": "Titanic Flute",
+   "id": "2QeNxiZzSuM",
+   "url": "https://www.youtube.com/watch?v=2QeNxiZzSuM",
+   "title": "Titanic sad flute meme",
+   "dur": 36,
+   "query": "titanic flute fail meme",
+   "tags": [
+    "meme_video",
+    "music",
+    "fail",
+    "sfx",
+    "impact",
+    "sad",
+    "loss",
+    "punchline",
+    "hook"
+   ],
+   "use": "Use: something goes wrong, a mistake, a failed attempt; a hard hit or a strong cut on a key word; a sad, unlucky or tragic moment; losing something, a loss."
+  },
+  {
+   "name": "Darth Vader Noooo",
+   "id": "Tim5nU3DwIE",
+   "url": "https://www.youtube.com/watch?v=Tim5nU3DwIE",
+   "title": "darth vader says NOOOOOOO",
+   "dur": 26,
+   "query": "darth vader noooo meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "starwars",
+    "sad"
+   ],
+   "use": "Use: Star Wars reference; a sad, unlucky or tragic moment."
+  },
+  {
+   "name": "I Am Your Father",
+   "id": "mwtaM0GC-js",
+   "url": "https://www.youtube.com/watch?v=mwtaM0GC-js",
+   "title": "The Empire Strikes Back \"No, I am your father\"",
+   "dur": 31,
+   "query": "no i am your father scene empire strikes back",
+   "tags": [
+    "meme_video",
+    "movie",
+    "starwars",
+    "reveal",
+    "no",
+    "refuse",
+    "hook"
+   ],
+   "use": "Use: Star Wars reference; revealing the answer or the truth; saying no; refusing, no way."
+  },
+  {
+   "name": "Anakin I Hate Sand",
+   "id": "2tLf1JO5bvE",
+   "url": "https://www.youtube.com/watch?v=2tLf1JO5bvE",
+   "title": "Star Wars Episode II - I don't like Sand",
+   "dur": 23,
+   "query": "anakin i don't like sand meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "starwars",
+    "war"
+   ],
+   "use": "Use: Star Wars reference; war, battle, army."
+  },
+  {
+   "name": "Shrek What Are You Doing In My Swamp",
+   "id": "ISlioWbzcJc",
+   "url": "https://www.youtube.com/watch?v=ISlioWbzcJc",
+   "title": "what are you doing in my swamp?!! (sound effect)",
+   "dur": 5,
+   "query": "what are you doing in my swamp meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "shrek",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Donkey Are We There Yet",
+   "id": "MqBKJqzeeEk",
+   "url": "https://www.youtube.com/watch?v=MqBKJqzeeEk",
+   "title": "Annoying Donkey",
+   "dur": 35,
+   "query": "donkey are we there yet meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "shrek",
+    "anger"
+   ],
+   "use": "Use: anger, rage, frustration."
+  },
+  {
+   "name": "Puss In Boots Eyes",
+   "id": "1Rt3Gsz2kD0",
+   "url": "https://www.youtube.com/watch?v=1Rt3Gsz2kD0",
+   "title": "Puss in Boots Cute Cat Eyes - Green Screen",
+   "dur": 9,
+   "query": "puss in boots eyes meme green screen",
+   "tags": [
+    "meme_video",
+    "movie",
+    "shrek",
+    "cute",
+    "cat",
+    "animal"
+   ],
+   "use": "Use: a cute or wholesome moment; cats; animals."
+  },
+  {
+   "name": "Some Of You May Die",
+   "id": "roNlgIY9QKw",
+   "url": "https://www.youtube.com/watch?v=roNlgIY9QKw",
+   "title": "Some of You May Die",
+   "dur": 7,
+   "query": "some of you may die but that's a sacrifice meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "shrek",
+    "death"
+   ],
+   "use": "Use: death, extinction."
+  },
+  {
+   "name": "Lightning McQueen Kachow",
+   "id": "16O-Nw1jiWo",
+   "url": "https://www.youtube.com/watch?v=16O-Nw1jiWo",
+   "title": "kachow",
+   "dur": 5,
+   "query": "kachow lightning mcqueen meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "cartoon"
+   ],
+   "use": "Use: cartoon humor."
+  },
+  {
+   "name": "You Are A Toy",
+   "id": "lQZYYLmW08s",
+   "url": "https://www.youtube.com/watch?v=lQZYYLmW08s",
+   "title": "ＹＯＵ ＡＲＥ Ａ ＴＯＹ",
+   "dur": 40,
+   "query": "you are a toy buzz meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "toystory"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Kung Fu Panda There Are No Accidents",
+   "id": "npgCzTcl1gc",
+   "url": "https://www.youtube.com/watch?v=npgCzTcl1gc",
+   "title": "There are no accidents | Meme",
+   "dur": 19,
+   "query": "oogway there are no accidents meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "wise",
+    "animal",
+    "no",
+    "refuse"
+   ],
+   "use": "Use: animals; saying no; refusing, no way."
+  },
+  {
+   "name": "Home Alone Scream",
+   "id": "8zzi8FEL1p4",
+   "url": "https://www.youtube.com/watch?v=8zzi8FEL1p4",
+   "title": "Home Alone 2 - Marv Gets Hit In The Face With A Brick - Green Screen",
+   "dur": 22,
+   "query": "home alone scream meme green screen",
+   "tags": [
+    "meme_video",
+    "movie",
+    "reaction",
+    "shock",
+    "sad",
+    "loss",
+    "impact",
+    "hook",
+    "scream"
+   ],
+   "use": "Use: right after a shocking fact, twist or impossible number; a sad, unlucky or tragic moment; losing something, a loss; a hard hit or a strong cut on a key word."
+  },
+  {
+   "name": "Sell Me This Pen",
+   "id": "nCfntaYBeqs",
+   "url": "https://www.youtube.com/watch?v=nCfntaYBeqs",
+   "title": "The Wolf of Wall Street - Sell me this pen",
+   "dur": 74,
+   "query": "sell me this pen wolf of wall street scene",
+   "tags": [
+    "meme_video",
+    "movie",
+    "wolfofwallstreet",
+    "animal"
+   ],
+   "use": "Use: animals."
+  },
+  {
+   "name": "Wolf Of Wall Street Chest Thump",
+   "id": "XYVXOky-j5g",
+   "url": "https://www.youtube.com/watch?v=XYVXOky-j5g",
+   "title": "Chest beat humming - the wolf of wall street",
+   "dur": 22,
+   "query": "wolf of wall street chest thump humming meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "wolfofwallstreet",
+    "animal"
+   ],
+   "use": "Use: animals."
+  },
+  {
+   "name": "Joker Stairs Dance",
+   "id": "MiGKYn2baCY",
+   "url": "https://www.youtube.com/watch?v=MiGKYn2baCY",
+   "title": "Joker staircase full dance scene - Greenscreen Template",
+   "dur": 52,
+   "query": "joker stairs dance meme green screen",
+   "tags": [
+    "meme_video",
+    "movie",
+    "dance",
+    "sigma",
+    "happy"
+   ],
+   "use": "Use: happy vibe, celebration, dancing; cool confident flex; happiness, joy."
+  },
+  {
+   "name": "We Live In A Society",
+   "id": "0Im_MEOxC7Y",
+   "url": "https://www.youtube.com/watch?v=0Im_MEOxC7Y",
+   "title": "\"WE LIVE IN A SOCIETY\" - Joker (Zack Snyder's Justice League 2021)",
+   "dur": 17,
+   "query": "we live in a society joker meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "joker"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Why So Serious",
+   "id": "24ZQYmXtfDk",
+   "url": "https://www.youtube.com/watch?v=24ZQYmXtfDk",
+   "title": "Why so serious? ORIGINAL vs MEME | Jonkler",
+   "dur": 34,
+   "query": "why so serious joker meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "joker",
+    "choice",
+    "comparison"
+   ],
+   "use": "Use: choosing between two options, a hard decision; comparing two things, then vs now, weak vs strong."
+  },
+  {
+   "name": "Say My Name",
+   "id": "dy_DASt7hDs",
+   "url": "https://www.youtube.com/watch?v=dy_DASt7hDs",
+   "title": "Heisenberg. You're Goddamn Right. Walter White, Say My Name Breaking Bad Season 5",
+   "dur": 16,
+   "query": "say my name breaking bad meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "breakingbad",
+    "dog",
+    "animal"
+   ],
+   "use": "Use: dogs; animals."
+  },
+  {
+   "name": "Yeah Science",
+   "id": "78ARkUuN5NQ",
+   "url": "https://www.youtube.com/watch?v=78ARkUuN5NQ",
+   "title": "Breaking Bad - YEAH BITCH! MAGNETS! OH!",
+   "dur": 75,
+   "query": "yeah science bitch jesse meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "breakingbad",
+    "science",
+    "yes"
+   ],
+   "use": "Use: science, math, experiments; agreeing, yes."
+  },
+  {
+   "name": "Better Call Saul",
+   "id": "gDjMZvYWUdo",
+   "url": "https://www.youtube.com/watch?v=gDjMZvYWUdo",
+   "title": "Saul goodman 3d",
+   "dur": 16,
+   "query": "better call saul meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "breakingbad"
+   ],
+   "use": ""
+  },
+  {
+   "name": "He Cant Keep Getting Away With It",
+   "id": "a3_PPdjD6mg",
+   "url": "https://www.youtube.com/watch?v=a3_PPdjD6mg",
+   "title": "He can't keep getting away with it [HQ]",
+   "dur": 12,
+   "query": "he can't keep getting away with it meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "breakingbad"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Walter White Falling",
+   "id": "QyQrVYr27P0",
+   "url": "https://www.youtube.com/watch?v=QyQrVYr27P0",
+   "title": "Walter White Falling On Ground (Green Screen Memes) 🟢",
+   "dur": 20,
+   "query": "walter white falling meme green screen",
+   "tags": [
+    "meme_video",
+    "tv",
+    "breakingbad",
+    "fall",
+    "fail",
+    "punchline",
+    "dog",
+    "animal"
+   ],
+   "use": "Use: falling down; something goes wrong, a mistake, a failed attempt; the punchline beat of a joke; dogs."
+  },
+  {
+   "name": "Offer He Cant Refuse",
+   "id": "SeldwfOwuL8",
+   "url": "https://www.youtube.com/watch?v=SeldwfOwuL8",
+   "title": "I'm gonna make him an offer he can't refuse",
+   "dur": 17,
+   "query": "i'm gonna make him an offer he can't refuse meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "godfather",
+    "agree",
+    "money",
+    "no",
+    "refuse"
+   ],
+   "use": "Use: agreement, two sides united; money, price, rich, cost; saying no; refusing, no way."
+  },
+  {
+   "name": "Say Hello To My Little Friend",
+   "id": "IxJjIQ8xBO0",
+   "url": "https://www.youtube.com/watch?v=IxJjIQ8xBO0",
+   "title": "Say hello to my little friend sound effect - download",
+   "dur": 5,
+   "query": "say hello to my little friend meme",
+   "tags": [
+    "meme_video",
+    "movie"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Game Of Thrones Shame",
+   "id": "1GiPcP30cFc",
+   "url": "https://www.youtube.com/watch?v=1GiPcP30cFc",
+   "title": "Shame Bell",
+   "dur": 24,
+   "query": "game of thrones shame bell meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "got",
+    "shame",
+    "correct",
+    "ding",
+    "game"
+   ],
+   "use": "Use: a correct answer; a correct answer, a good point; video game reference, level up, game over."
+  },
+  {
+   "name": "You Know Nothing Jon Snow",
+   "id": "Pkyy57iMaB0",
+   "url": "https://www.youtube.com/watch?v=Pkyy57iMaB0",
+   "title": "You Know Nothing Jon Snow Part 1",
+   "dur": 5,
+   "query": "you know nothing jon snow meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "got"
+   ],
+   "use": ""
+  },
+  {
+   "name": "I Drink And I Know Things",
+   "id": "GYh7smM6YpM",
+   "url": "https://www.youtube.com/watch?v=GYh7smM6YpM",
+   "title": "\"That's what I do. I drink and I know things..\" Game of Thrones quote S06E02 Tyrion Lannister",
+   "dur": 8,
+   "query": "i drink and i know things meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "got",
+    "confused",
+    "thinking",
+    "game"
+   ],
+   "use": "Use: a fact that makes no sense, a confusing rule or question; thinking it over, doing the math; video game reference, level up, game over."
+  },
+  {
+   "name": "Friends Pivot",
+   "id": "hWruEaP4ysI",
+   "url": "https://www.youtube.com/watch?v=hWruEaP4ysI",
+   "title": "Friends | Bloopers Couch Scene ''PIVOT'' [HD]",
+   "dur": 55,
+   "query": "pivot friends ross meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "friends"
+   ],
+   "use": ""
+  },
+  {
+   "name": "We Were On A Break",
+   "id": "Dvp83ENXoKY",
+   "url": "https://www.youtube.com/watch?v=Dvp83ENXoKY",
+   "title": "Ross and Rachel Take a Break | Friends",
+   "dur": 73,
+   "query": "we were on a break friends scene",
+   "tags": [
+    "meme_video",
+    "tv",
+    "friends"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Joey How You Doin",
+   "id": "tfKDHtnfeQ0",
+   "url": "https://www.youtube.com/watch?v=tfKDHtnfeQ0",
+   "title": "Joey Diaz - You got to do something",
+   "dur": 28,
+   "query": "joey how you doin meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "friends"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Bazinga",
+   "id": "csCUpDwEAWk",
+   "url": "https://www.youtube.com/watch?v=csCUpDwEAWk",
+   "title": "bazinga",
+   "dur": 15,
+   "query": "bazinga sheldon meme",
+   "tags": [
+    "meme_video",
+    "tv",
+    "science"
+   ],
+   "use": "Use: science, math, experiments."
+  },
+  {
+   "name": "Homer Backing Into Bushes",
+   "id": "_lPJ9J-6vDw",
+   "url": "https://www.youtube.com/watch?v=_lPJ9J-6vDw",
+   "title": "Homer disappears into bushes",
+   "dur": 7,
+   "query": "homer backing into bushes meme green screen",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "simpsons",
+    "leave"
+   ],
+   "use": "Use: cartoon humor; Simpsons reference."
+  },
+  {
+   "name": "Nelson Ha Ha",
+   "id": "TgDxL2e0iJw",
+   "url": "https://www.youtube.com/watch?v=TgDxL2e0iJw",
+   "title": "The Simpsons: Nelson's first \"Ha Ha\".",
+   "dur": 55,
+   "query": "nelson ha ha simpsons meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "simpsons",
+    "laugh",
+    "punchline"
+   ],
+   "use": "Use: cartoon humor; Simpsons reference; right after a joke or an absurd fact; the punchline beat of a joke."
+  },
+  {
+   "name": "Steamed Hams",
+   "id": "4jXEuIHY9ic",
+   "url": "https://www.youtube.com/watch?v=4jXEuIHY9ic",
+   "title": "Steamed Hams",
+   "dur": 169,
+   "query": "steamed hams simpsons",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "simpsons"
+   ],
+   "end": 45,
+   "use": "Use: cartoon humor; Simpsons reference."
+  },
+  {
+   "name": "Peter Griffin Knee",
+   "id": "ix1JYFrpR7M",
+   "url": "https://www.youtube.com/watch?v=ix1JYFrpR7M",
+   "title": "SSS...AHH family guy peter griffin original",
+   "dur": 48,
+   "query": "peter griffin knee ssss meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "familyguy",
+    "pain",
+    "heaven"
+   ],
+   "use": "Use: cartoon humor; pain, ouch; heavenly, perfect, blessed."
+  },
+  {
+   "name": "Surfin Bird Peter",
+   "id": "uSlB4eznXoA",
+   "url": "https://www.youtube.com/watch?v=uSlB4eznXoA",
+   "title": "Family Guy: The Bird's The Word (Clip) | TBS",
+   "dur": 71,
+   "query": "peter griffin bird is the word meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "familyguy",
+    "music",
+    "animal"
+   ],
+   "use": "Use: cartoon humor; animals."
+  },
+  {
+   "name": "Handsome Squidward",
+   "id": "LJYmX9Extck",
+   "url": "https://www.youtube.com/watch?v=LJYmX9Extck",
+   "title": "SpongeBob - Handsome Squidward",
+   "dur": 68,
+   "query": "handsome squidward meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "spongebob"
+   ],
+   "use": "Use: cartoon humor; SpongeBob reference."
+  },
+  {
+   "name": "Spongegar Caveman",
+   "id": "X7MpoKkZ174",
+   "url": "https://www.youtube.com/watch?v=X7MpoKkZ174",
+   "title": "Spongebob Squarepants - SpongeGar's Epiphany",
+   "dur": 26,
+   "query": "spongegar caveman spongebob meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "spongebob",
+    "shock",
+    "nature",
+    "dinosaur",
+    "hook"
+   ],
+   "use": "Use: cartoon humor; SpongeBob reference; right after a shocking fact, twist or impossible number; nature, weather, earth."
+  },
+  {
+   "name": "My Cabbages",
+   "id": "VpIlZFkJ3Q8",
+   "url": "https://www.youtube.com/watch?v=VpIlZFkJ3Q8",
+   "title": "mY cAbBaGeS",
+   "dur": 75,
+   "query": "my cabbages avatar meme",
+   "tags": [
+    "meme_video",
+    "cartoon"
+   ],
+   "use": "Use: cartoon humor."
+  },
+  {
+   "name": "Pickle Rick",
+   "id": "tZp8sY06Qoc",
+   "url": "https://www.youtube.com/watch?v=tZp8sY06Qoc",
+   "title": "Rick and Morty Season 3: I'M PICKLE RICK!",
+   "dur": 16,
+   "query": "i'm pickle rick scene",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "rickandmorty",
+    "choice",
+    "comparison"
+   ],
+   "use": "Use: cartoon humor; choosing between two options, a hard decision; comparing two things, then vs now, weak vs strong."
+  },
+  {
+   "name": "Tom Screaming",
+   "id": "UyCOEn6Cwpk",
+   "url": "https://www.youtube.com/watch?v=UyCOEn6Cwpk",
+   "title": "Tom Screaming (Tom & Jerry Meme) - Sound Effect",
+   "dur": 9,
+   "query": "tom cat scream meme green screen",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "reaction",
+    "scream"
+   ],
+   "use": "Use: cartoon humor; screaming."
+  },
+  {
+   "name": "Wile E Coyote Falling",
+   "id": "yXLXMe4njyk",
+   "url": "https://www.youtube.com/watch?v=yXLXMe4njyk",
+   "title": "(MOST VIEWED VIDEO) Wile E. Coyote Falling and Screaming",
+   "dur": 16,
+   "query": "wile e coyote falling meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "fall",
+    "fail",
+    "punchline",
+    "scream"
+   ],
+   "use": "Use: cartoon humor; falling down; something goes wrong, a mistake, a failed attempt; the punchline beat of a joke."
+  },
+  {
+   "name": "Thats All Folks",
+   "id": "0FHEeG_uq5Y",
+   "url": "https://www.youtube.com/watch?v=0FHEeG_uq5Y",
+   "title": "Thats all folks! Looney Tunes",
+   "dur": 14,
+   "query": "that's all folks looney tunes ending",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "ending",
+    "loop"
+   ],
+   "use": "Use: cartoon humor; the end of the video or the loop point."
+  },
+  {
+   "name": "Bugs Bunny No",
+   "id": "4e1ND_1_mvs",
+   "url": "https://www.youtube.com/watch?v=4e1ND_1_mvs",
+   "title": "Bugs Bunny NO Meme Origin",
+   "dur": 44,
+   "query": "bugs bunny no meme",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "reaction",
+    "no",
+    "refuse"
+   ],
+   "use": "Use: cartoon humor; saying no; refusing, no way."
+  },
+  {
+   "name": "Sonic Gotta Go Fast",
+   "id": "6pWVg6oWTB0",
+   "url": "https://www.youtube.com/watch?v=6pWVg6oWTB0",
+   "title": "gotta go fast",
+   "dur": 5,
+   "query": "gotta go fast sonic meme",
+   "tags": [
+    "meme_video",
+    "game",
+    "fast"
+   ],
+   "use": "Use: video game reference, level up, game over."
+  },
+  {
+   "name": "Minecraft Villager Hmm",
+   "id": "fiwRZ_j61Dc",
+   "url": "https://www.youtube.com/watch?v=fiwRZ_j61Dc",
+   "title": "Minecraft villager sound effect",
+   "dur": 5,
+   "query": "minecraft villager hmm sound effect",
+   "tags": [
+    "meme_video",
+    "game",
+    "sfx",
+    "thinking",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: video game reference, level up, game over; thinking it over, doing the math; a hard hit or a strong cut on a key word."
+  },
+  {
+   "name": "GTA Wasted",
+   "id": "U51HW_RYv4Q",
+   "url": "https://www.youtube.com/watch?v=U51HW_RYv4Q",
+   "title": "GTA 5 Wasted green screen Chroma key",
+   "dur": 12,
+   "query": "gta wasted meme green screen",
+   "tags": [
+    "meme_video",
+    "game",
+    "fail",
+    "ending",
+    "death",
+    "punchline",
+    "loop"
+   ],
+   "use": "Use: video game reference, level up, game over; something goes wrong, a mistake, a failed attempt; the end of the video or the loop point; death, extinction."
+  },
+  {
+   "name": "GTA Mission Passed",
+   "id": "AnxzOmjVSxM",
+   "url": "https://www.youtube.com/watch?v=AnxzOmjVSxM",
+   "title": "[Green screen 4K] Mission passed respect + GTA San Andreas",
+   "dur": 10,
+   "query": "gta mission passed respect meme green screen",
+   "tags": [
+    "meme_video",
+    "game",
+    "win",
+    "ending",
+    "celebration",
+    "loop"
+   ],
+   "use": "Use: video game reference, level up, game over; success, victory, a plan that worked; the end of the video or the loop point; celebrating, hype."
+  },
+  {
+   "name": "Dark Souls You Died",
+   "id": "sKJ5XI7SK9c",
+   "url": "https://www.youtube.com/watch?v=sKJ5XI7SK9c",
+   "title": "Dark Souls \"You Died\" Green Screen (30fps/1080p)",
+   "dur": 8,
+   "query": "you died dark souls meme green screen",
+   "tags": [
+    "meme_video",
+    "game",
+    "fail",
+    "ending",
+    "punchline",
+    "loop"
+   ],
+   "use": "Use: video game reference, level up, game over; something goes wrong, a mistake, a failed attempt; the end of the video or the loop point; the punchline beat of a joke."
+  },
+  {
+   "name": "Arrow In The Knee",
+   "id": "vncIBREXCwU",
+   "url": "https://www.youtube.com/watch?v=vncIBREXCwU",
+   "title": "Arrow in the knee",
+   "dur": 36,
+   "query": "i used to be an adventurer like you arrow to the knee meme",
+   "tags": [
+    "meme_video",
+    "game",
+    "classic",
+    "history"
+   ],
+   "use": "Use: video game reference, level up, game over; history, ancient times, old era."
+  },
+  {
+   "name": "Fortnite Default Dance",
+   "id": "6dck03SrEmM",
+   "url": "https://www.youtube.com/watch?v=6dck03SrEmM",
+   "title": "Fortnite Default Dance Greenscreen",
+   "dur": 8,
+   "query": "fortnite default dance green screen",
+   "tags": [
+    "meme_video",
+    "game",
+    "dance",
+    "happy"
+   ],
+   "use": "Use: video game reference, level up, game over; happy vibe, celebration, dancing; happiness, joy."
+  },
+  {
+   "name": "Among Us Emergency Meeting",
+   "id": "X8DaPZDOZd0",
+   "url": "https://www.youtube.com/watch?v=X8DaPZDOZd0",
+   "title": "Among Us All New Animations Green Screen - Chroma Key (15 Players Update)",
+   "dur": 43,
+   "query": "among us emergency meeting meme green screen",
+   "tags": [
+    "meme_video",
+    "game",
+    "sus",
+    "sneak"
+   ],
+   "use": "Use: video game reference, level up, game over; suspicious, something is off; sneaking, stealth, secret."
+  },
+  {
+   "name": "Metal Gear Alert",
+   "id": "An7ZD-s6aHY",
+   "url": "https://www.youtube.com/watch?v=An7ZD-s6aHY",
+   "title": "Metal Gear Solid Alert Sound Effect",
+   "dur": 2,
+   "query": "metal gear solid alert sound meme",
+   "tags": [
+    "meme_video",
+    "game",
+    "sfx",
+    "surprise",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: video game reference, level up, game over; an unexpected turn; a hard hit or a strong cut on a key word."
+  },
+  {
+   "name": "Curb Your Enthusiasm",
+   "id": "CdqMZ_s7Y6k",
+   "url": "https://www.youtube.com/watch?v=CdqMZ_s7Y6k",
+   "title": "Curb Your Enthusiasm - Larry David - Credits - Meme Source",
+   "dur": 16,
+   "query": "curb your enthusiasm meme ending",
+   "tags": [
+    "meme_video",
+    "ending",
+    "music",
+    "awkward",
+    "loop",
+    "punchline"
+   ],
+   "use": "Use: the end of the video or the loop point; awkward silence, cringe, an uncomfortable truth; the punchline beat of a joke."
+  },
+  {
+   "name": "Yakety Sax Chase",
+   "id": "xdmKzwkRbcY",
+   "url": "https://www.youtube.com/watch?v=xdmKzwkRbcY",
+   "title": "Jerma Plays Benny Hill and Gets Chased by the Cops",
+   "dur": 22,
+   "query": "yakety sax benny hill chase meme",
+   "tags": [
+    "meme_video",
+    "music",
+    "chase",
+    "run"
+   ],
+   "use": "Use: a chase; running away, escaping."
+  },
+  {
+   "name": "Law And Order Dun Dun",
+   "id": "cBI4YWcnQdc",
+   "url": "https://www.youtube.com/watch?v=cBI4YWcnQdc",
+   "title": "Law and Order - Dun Dun - Sound Effect - Download!",
+   "dur": 6,
+   "query": "law and order dun dun sound",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "dramatic",
+    "impact",
+    "suspense",
+    "hook",
+    "escalation"
+   ],
+   "use": "Use: dramatic reveal or tension right before a twist; a hard hit or a strong cut on a key word; building suspense, waiting for the reveal."
+  },
+  {
+   "name": "Windows XP Startup",
+   "id": "7nQ2oiVqKHw",
+   "url": "https://www.youtube.com/watch?v=7nQ2oiVqKHw",
+   "title": "Microsoft Windows XP Startup Sound",
+   "dur": 5,
+   "query": "windows xp startup sound",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "tech",
+    "impact",
+    "retro",
+    "nature",
+    "hook"
+   ],
+   "use": "Use: computers, phones, the internet; a hard hit or a strong cut on a key word; old tech, nostalgia; nature, weather, earth."
+  },
+  {
+   "name": "Windows XP Error",
+   "id": "kBNOZdXwzdg",
+   "url": "https://www.youtube.com/watch?v=kBNOZdXwzdg",
+   "title": "Windows XP Error Sound",
+   "dur": 1,
+   "query": "windows xp error sound meme",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "tech",
+    "fail",
+    "impact",
+    "wrong",
+    "error",
+    "retro",
+    "nature",
+    "punchline",
+    "hook"
+   ],
+   "use": "Use: computers, phones, the internet; something goes wrong, a mistake, a failed attempt; a hard hit or a strong cut on a key word; a wrong answer."
+  },
+  {
+   "name": "Taco Bell Bong",
+   "id": "kLvGB3Ol2p4",
+   "url": "https://www.youtube.com/watch?v=kLvGB3Ol2p4",
+   "title": "Taco Bell Bong sound effect",
+   "dur": 3,
+   "query": "taco bell bong sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "impact",
+    "hook",
+    "correct",
+    "ding",
+    "food"
+   ],
+   "use": "Use: a hard hit or a strong cut on a key word; a correct answer; a correct answer, a good point; food, eating, cooking."
+  },
+  {
+   "name": "Metal Pipe Falling",
+   "id": "iDLmYZ5HqgM",
+   "url": "https://www.youtube.com/watch?v=iDLmYZ5HqgM",
+   "title": "metal pipe falling sound effect",
+   "dur": 5,
+   "query": "metal pipe falling sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "fall",
+    "impact",
+    "fail",
+    "punchline",
+    "hook"
+   ],
+   "use": "Use: falling down; a hard hit or a strong cut on a key word; something goes wrong, a mistake, a failed attempt; the punchline beat of a joke."
+  },
+  {
+   "name": "Vine Boom",
+   "id": "Oc7Cin_87H4",
+   "url": "https://www.youtube.com/watch?v=Oc7Cin_87H4",
+   "title": "Vine boom sound effect",
+   "dur": 4,
+   "query": "vine boom sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "classic",
+    "impact",
+    "shock",
+    "hook"
+   ],
+   "use": "Use: a hard hit or a strong cut on a key word; right after a shocking fact, twist or impossible number."
+  },
+  {
+   "name": "Sad Trombone",
+   "id": "CQeezCdF4mk",
+   "url": "https://www.youtube.com/watch?v=CQeezCdF4mk",
+   "title": "Sad Trombone - Sound Effect (HD)",
+   "dur": 5,
+   "query": "sad trombone wah wah sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "fail",
+    "impact",
+    "sad",
+    "loss",
+    "punchline",
+    "hook"
+   ],
+   "use": "Use: something goes wrong, a mistake, a failed attempt; a hard hit or a strong cut on a key word; a sad, unlucky or tragic moment; losing something, a loss."
+  },
+  {
+   "name": "Record Scratch Freeze Frame",
+   "id": "PSTDHNNQ2qw",
+   "url": "https://www.youtube.com/watch?v=PSTDHNNQ2qw",
+   "title": "*record scratch* *freeze frame* Yup, that's me.",
+   "dur": 14,
+   "query": "record scratch freeze frame yep that's me meme",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "intro",
+    "impact",
+    "record_scratch",
+    "awkward",
+    "transition",
+    "hook",
+    "punchline"
+   ],
+   "use": "Use: a hard hit or a strong cut on a key word; stop, freeze frame, \"yep, that is me\"; awkward silence, cringe, an uncomfortable truth; between two scenes, cut or time skip."
+  },
+  {
+   "name": "Crickets",
+   "id": "CpGtBnVZLSk",
+   "url": "https://www.youtube.com/watch?v=CpGtBnVZLSk",
+   "title": "Crickets (Awkward Silence) - Sound Effect (HD)",
+   "dur": 10,
+   "query": "crickets awkward silence sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "awkward",
+    "impact",
+    "silence",
+    "cringe",
+    "punchline",
+    "hook"
+   ],
+   "use": "Use: awkward silence, cringe, an uncomfortable truth; a hard hit or a strong cut on a key word; dead silence after a bad joke; the punchline beat of a joke."
+  },
+  {
+   "name": "Inception Braam",
+   "id": "sZ8KWuI1p9w",
+   "url": "https://www.youtube.com/watch?v=sZ8KWuI1p9w",
+   "title": "BRAAAM! (a.k.a. the Inception sound)",
+   "dur": 33,
+   "query": "inception braam sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "dramatic",
+    "impact",
+    "suspense",
+    "hook",
+    "escalation"
+   ],
+   "use": "Use: dramatic reveal or tension right before a twist; a hard hit or a strong cut on a key word; building suspense, waiting for the reveal."
+  },
+  {
+   "name": "Anime Wow",
+   "id": "BnTdfA5aTpY",
+   "url": "https://www.youtube.com/watch?v=BnTdfA5aTpY",
+   "title": "Anime WOW - Sound Effect (HD)",
+   "dur": 5,
+   "query": "anime wow sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "anime",
+    "impact",
+    "shock",
+    "surprise",
+    "hook"
+   ],
+   "use": "Use: anime reference; a hard hit or a strong cut on a key word; right after a shocking fact, twist or impossible number; an unexpected turn."
+  },
+  {
+   "name": "Cash Register Ka Ching",
+   "id": "trR5YxZjfes",
+   "url": "https://www.youtube.com/watch?v=trR5YxZjfes",
+   "title": "Cash Register Cha-Ching | Sound Effect | (Kaching) - Sound - HD",
+   "dur": 6,
+   "query": "cash register ka ching sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "money",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: money, price, rich, cost; a hard hit or a strong cut on a key word."
+  },
+  {
+   "name": "Boing",
+   "id": "TLqL_68JPec",
+   "url": "https://www.youtube.com/watch?v=TLqL_68JPec",
+   "title": "Cartoon Boing (Spring Sound) - Sound Effects for Editing",
+   "dur": 4,
+   "query": "boing sound effect cartoon",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "cartoon",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: cartoon humor; a hard hit or a strong cut on a key word."
+  },
+  {
+   "name": "Correct Answer Ding",
+   "id": "boaUpTtZUgA",
+   "url": "https://www.youtube.com/watch?v=boaUpTtZUgA",
+   "title": "Correct Ding - Sound effect (HD)",
+   "dur": 6,
+   "query": "correct answer ding sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "win",
+    "impact",
+    "correct",
+    "ding",
+    "hook"
+   ],
+   "use": "Use: success, victory, a plan that worked; a hard hit or a strong cut on a key word; a correct answer; a correct answer, a good point."
+  },
+  {
+   "name": "Wrong Buzzer",
+   "id": "2naim9F4010",
+   "url": "https://www.youtube.com/watch?v=2naim9F4010",
+   "title": "Wrong Buzzer - Sound Effect",
+   "dur": 3,
+   "query": "wrong answer buzzer sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "fail",
+    "impact",
+    "punchline",
+    "wrong",
+    "error",
+    "hook"
+   ],
+   "use": "Use: something goes wrong, a mistake, a failed attempt; a hard hit or a strong cut on a key word; the punchline beat of a joke; a wrong answer."
+  },
+  {
+   "name": "Goofy Yell",
+   "id": "A7ZYFo1Lmdc",
+   "url": "https://www.youtube.com/watch?v=A7ZYFo1Lmdc",
+   "title": "Goofy Yell - Sound Effect",
+   "dur": 3,
+   "query": "goofy yell sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "fall",
+    "cartoon",
+    "impact",
+    "anger",
+    "scream",
+    "hook"
+   ],
+   "use": "Use: falling down; cartoon humor; a hard hit or a strong cut on a key word; anger, rage, frustration."
+  },
+  {
+   "name": "Wilhelm Scream",
+   "id": "PP7WJL2JtLs",
+   "url": "https://www.youtube.com/watch?v=PP7WJL2JtLs",
+   "title": "Wilhelm Scream - Sound Effect",
+   "dur": 3,
+   "query": "wilhelm scream sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "scream",
+    "impact",
+    "fall",
+    "hook"
+   ],
+   "use": "Use: screaming; a hard hit or a strong cut on a key word; falling down."
+  },
+  {
+   "name": "FBI Open Up",
+   "id": "FD8SgayyCv8",
+   "url": "https://www.youtube.com/watch?v=FD8SgayyCv8",
+   "title": "FBI open up (full meme)",
+   "dur": 45,
+   "query": "fbi open up meme",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "classic",
+    "impact",
+    "caught",
+    "hook"
+   ],
+   "use": "Use: a hard hit or a strong cut on a key word; getting caught, busted, the lie is exposed."
+  },
+  {
+   "name": "Rizz Sound",
+   "id": "VUfvRciny_Y",
+   "url": "https://www.youtube.com/watch?v=VUfvRciny_Y",
+   "title": "RIZZ Sound Effect",
+   "dur": 4,
+   "query": "rizz sound effect",
+   "tags": [
+    "meme_video",
+    "sfx",
+    "impact",
+    "smug",
+    "cool",
+    "brainrot",
+    "hook",
+    "punchline"
+   ],
+   "use": "Use: a hard hit or a strong cut on a key word; smug, cocky, told-you-so moment; cool, confident, sigma walk-away; gen-z brainrot humor."
+  },
+  {
+   "name": "Spiderman Pointing",
+   "id": "XtacCbkBcL0",
+   "url": "https://www.youtube.com/watch?v=XtacCbkBcL0",
+   "title": "Spider-Man(1967) pointing meme with Tom Holland’s Spider-Man",
+   "dur": 16,
+   "query": "spiderman pointing meme 1967 cartoon",
+   "tags": [
+    "meme_video",
+    "cartoon",
+    "same",
+    "spiderman",
+    "pointing",
+    "marvel",
+    "movie"
+   ],
+   "use": "Use: cartoon humor; pointing at the thing, calling it out; Marvel / superhero reference."
+  },
+  {
+   "name": "Baby Yoda Sipping",
+   "id": "tqLoPjLPy-8",
+   "url": "https://www.youtube.com/watch?v=tqLoPjLPy-8",
+   "title": "Baby Yoda Soup Scene | The Mandalorian S1E4 (Cute Scene) | 1080p |",
+   "dur": 24,
+   "query": "baby yoda sipping soup meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "starwars",
+    "cute",
+    "movie",
+    "kids"
+   ],
+   "use": "Use: Star Wars reference; a cute or wholesome moment; kids, school."
+  },
+  {
+   "name": "Kombucha Girl",
+   "id": "d9Ac0w5PccU",
+   "url": "https://www.youtube.com/watch?v=d9Ac0w5PccU",
+   "title": "*FULL* Kombucha Girl TikTok | Meme, Brittany Broski,",
+   "dur": 24,
+   "query": "kombucha girl meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "disgust"
+   ],
+   "use": "Use: disgust, gross."
+  },
+  {
+   "name": "Salt Bae",
+   "id": "63wqQUl5bHY",
+   "url": "https://www.youtube.com/watch?v=63wqQUl5bHY",
+   "title": "salt bae funny video 😂😂😂",
+   "dur": 22,
+   "query": "salt bae meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "chef",
+    "laugh",
+    "punchline"
+   ],
+   "use": "Use: right after a joke or an absurd fact; the punchline beat of a joke."
+  },
+  {
+   "name": "This Is Fine Dog",
+   "id": "0oBx7Jg4m-o",
+   "url": "https://www.youtube.com/watch?v=0oBx7Jg4m-o",
+   "title": "This is Fine",
+   "dur": 18,
+   "query": "this is fine dog meme animated",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "fire",
+    "cartoon",
+    "dog",
+    "animal",
+    "chaos",
+    "escalation"
+   ],
+   "use": "Use: fire, heat; cartoon humor; dogs; animals."
+  },
+  {
+   "name": "Ronaldo Siuuu",
+   "id": "3Qi1_nKAtas",
+   "url": "https://www.youtube.com/watch?v=3Qi1_nKAtas",
+   "title": "Cristiano Ronaldo Siuuu - Green Screen",
+   "dur": 6,
+   "query": "ronaldo siuuu celebration green screen",
+   "tags": [
+    "meme_video",
+    "sport",
+    "celebration"
+   ],
+   "use": "Use: celebrating, hype."
+  },
+  {
+   "name": "Khaby Lame Shrug",
+   "id": "Qkuv0nqMHZI",
+   "url": "https://www.youtube.com/watch?v=Qkuv0nqMHZI",
+   "title": "Khaby Lame Meme Green Screen",
+   "dur": 5,
+   "query": "khaby lame meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "obvious"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Hasbulla",
+   "id": "fwT6RaihzYI",
+   "url": "https://www.youtube.com/watch?v=fwT6RaihzYI",
+   "title": "Green Screen Hasbulla Eating Meme",
+   "dur": 10,
+   "query": "hasbulla meme green screen",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "celebrity",
+    "food"
+   ],
+   "use": "Use: food, eating, cooking."
+  },
+  {
+   "name": "Alright Alright Alright",
+   "id": "EuER2Puym4I",
+   "url": "https://www.youtube.com/watch?v=EuER2Puym4I",
+   "title": "Alright Alright Alright (Dazed and Confused)",
+   "dur": 37,
+   "query": "alright alright alright mcconaughey meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "celebrity",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Keanu Youre Breathtaking",
+   "id": "5F_Kj5xgAcg",
+   "url": "https://www.youtube.com/watch?v=5F_Kj5xgAcg",
+   "title": "You're breathtaking",
+   "dur": 25,
+   "query": "you're breathtaking keanu reeves meme",
+   "tags": [
+    "meme_video",
+    "reaction",
+    "celebrity",
+    "wholesome"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Not The Bees",
+   "id": "vhOgYN5SDQg",
+   "url": "https://www.youtube.com/watch?v=vhOgYN5SDQg",
+   "title": "NOT THE BEES! - Nicolas Cage",
+   "dur": 6,
+   "query": "nicolas cage not the bees meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "scream"
+   ],
+   "use": "Use: screaming."
+  },
+  {
+   "name": "Wednesday Dance",
+   "id": "W4Lx-ysmznc",
+   "url": "https://www.youtube.com/watch?v=W4Lx-ysmznc",
+   "title": "Wednesday Addams' Dance Green Screen 4k",
+   "dur": 56,
+   "query": "wednesday addams dance green screen",
+   "tags": [
+    "meme_video",
+    "tv",
+    "dance",
+    "happy"
+   ],
+   "use": "Use: happy vibe, celebration, dancing; happiness, joy."
+  },
+  {
+   "name": "Now I Am Become Death",
+   "id": "lb13ynu3Iac",
+   "url": "https://www.youtube.com/watch?v=lb13ynu3Iac",
+   "title": "J. Robert Oppenheimer: \"I am become Death, the destroyer of worlds.\"",
+   "dur": 54,
+   "query": "now i am become death oppenheimer",
+   "tags": [
+    "meme_video",
+    "movie",
+    "dramatic",
+    "death",
+    "hook"
+   ],
+   "use": "Use: dramatic reveal or tension right before a twist; death, extinction."
+  },
+  {
+   "name": "John Wick Im Back",
+   "id": "BSfpoSrCGsQ",
+   "url": "https://www.youtube.com/watch?v=BSfpoSrCGsQ",
+   "title": "John Wick: \"Yeah, I'm thinking I'm back!\"",
+   "dur": 10,
+   "query": "john wick yeah i'm thinking i'm back meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "sigma",
+    "confused",
+    "thinking",
+    "yes"
+   ],
+   "use": "Use: cool confident flex; a fact that makes no sense, a confusing rule or question; thinking it over, doing the math; agreeing, yes."
+  },
+  {
+   "name": "Morpheus What If I Told You",
+   "id": "L8H9DqkrkcY",
+   "url": "https://www.youtube.com/watch?v=L8H9DqkrkcY",
+   "title": "Matrix - What if i told you (meme origin)",
+   "dur": 19,
+   "query": "what if i told you morpheus meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "matrix",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Neo Dodging Bullets",
+   "id": "ODmhPsgqGgQ",
+   "url": "https://www.youtube.com/watch?v=ODmhPsgqGgQ",
+   "title": "Neo Dodging Bullets | The Matrix",
+   "dur": 42,
+   "query": "neo dodging bullets matrix meme green screen",
+   "tags": [
+    "meme_video",
+    "movie",
+    "matrix"
+   ],
+   "use": ""
+  },
+  {
+   "name": "Mr Anderson",
+   "id": "T5VeTPO_AJU",
+   "url": "https://www.youtube.com/watch?v=T5VeTPO_AJU",
+   "title": "Matrix - Agent Smith - Mr. Anderson",
+   "dur": 5,
+   "query": "mr anderson agent smith meme",
+   "tags": [
+    "meme_video",
+    "movie",
+    "matrix"
+   ],
+   "use": ""
+  }
+ ],
+ "images": [
+  {
+   "name": "Drake Hotline Bling",
+   "url": "https://i.imgflip.com/30b1gx.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "choice",
+    "comparison",
+    "refuse",
+    "yes",
+    "money"
+   ],
+   "use": "Use: image meme template; choosing between two options, a hard decision; comparing two things, then vs now, weak vs strong; refusing, no way."
+  },
+  {
+   "name": "Two Buttons",
+   "url": "https://i.imgflip.com/1g8my4.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "choice",
+    "nervous",
+    "comparison"
+   ],
+   "use": "Use: image meme template; choosing between two options, a hard decision; nervous or sweating moment, pressure; comparing two things, then vs now, weak vs strong."
+  },
+  {
+   "name": "Distracted Boyfriend",
+   "url": "https://i.imgflip.com/1ur9b0.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "choice",
+    "temptation",
+    "comparison"
+   ],
+   "use": "Use: image meme template; choosing between two options, a hard decision; temptation, distracted by something new; comparing two things, then vs now, weak vs strong."
+  },
+  {
+   "name": "Left Exit 12 Off Ramp",
+   "url": "https://i.imgflip.com/22bdq6.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "choice",
+    "plan",
+    "comparison"
+   ],
+   "use": "Use: image meme template; choosing between two options, a hard decision; a plan or scheme; comparing two things, then vs now, weak vs strong."
+  },
+  {
+   "name": "Change My Mind",
+   "url": "https://i.imgflip.com/24y43o.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "truth",
+    "smug",
+    "punchline"
+   ],
+   "use": "Use: image meme template; an uncomfortable truth; smug, cocky, told-you-so moment; the punchline beat of a joke."
+  },
+  {
+   "name": "Batman Slapping Robin",
+   "url": "https://i.imgflip.com/9ehk.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "anger",
+    "refuse",
+    "slap",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: image meme template; anger, rage, frustration; refusing, no way; a hard hit or a strong cut on a key word."
+  },
+  {
+   "name": "UNO Draw 25 Cards",
+   "url": "https://i.imgflip.com/3lmzyx.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "refuse",
+    "stubborn"
+   ],
+   "use": "Use: image meme template; refusing, no way; stubborn, would rather suffer."
+  },
+  {
+   "name": "Running Away Balloon",
+   "url": "https://i.imgflip.com/261o3j.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "loss",
+    "chase",
+    "run"
+   ],
+   "use": "Use: image meme template; losing something, a loss; a chase; running away, escaping."
+  },
+  {
+   "name": "Waiting Skeleton",
+   "url": "https://i.imgflip.com/2fm6x.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "waiting",
+    "time",
+    "death",
+    "fear",
+    "escalation",
+    "transition"
+   ],
+   "use": "Use: image meme template; waiting, boredom; time passing, time skip (later, years later); death, extinction."
+  },
+  {
+   "name": "One Does Not Simply",
+   "url": "https://i.imgflip.com/1bij.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "warning",
+    "lotr"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Expanding Brain",
+   "url": "https://i.imgflip.com/1jwhww.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "smart",
+    "idea",
+    "escalation",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: image meme template; an idea, a lightbulb moment; a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Mocking Spongebob",
+   "url": "https://i.imgflip.com/1otk96.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "mocking",
+    "sarcasm",
+    "punchline",
+    "spongebob",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; mocking someone; sarcastic or ironic comment; the punchline beat of a joke."
+  },
+  {
+   "name": "Disaster Girl",
+   "url": "https://i.imgflip.com/23ls.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "evil",
+    "fire",
+    "chaos",
+    "smug",
+    "fail",
+    "punchline",
+    "escalation"
+   ],
+   "use": "Use: image meme template; evil plan, villain moment; fire, heat; chaos and escalation."
+  },
+  {
+   "name": "X, X Everywhere",
+   "url": "https://i.imgflip.com/1ihzfe.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Woman Yelling At Cat",
+   "url": "https://i.imgflip.com/345v97.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "anger",
+    "argument",
+    "cat",
+    "scream",
+    "animal"
+   ],
+   "use": "Use: image meme template; anger, rage, frustration; cats; screaming."
+  },
+  {
+   "name": "Boardroom Meeting Suggestion",
+   "url": "https://i.imgflip.com/m78d.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "idea",
+    "fail",
+    "punchline"
+   ],
+   "use": "Use: image meme template; an idea, a lightbulb moment; something goes wrong, a mistake, a failed attempt; the punchline beat of a joke."
+  },
+  {
+   "name": "Gru's Plan",
+   "url": "https://i.imgflip.com/26jxvz.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "plan",
+    "fail",
+    "evil",
+    "punchline"
+   ],
+   "use": "Use: image meme template; a plan or scheme; something goes wrong, a mistake, a failed attempt; evil plan, villain moment."
+  },
+  {
+   "name": "Buff Doge vs. Cheems",
+   "url": "https://i.imgflip.com/43a45p.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "comparison",
+    "then_vs_now",
+    "strong",
+    "choice",
+    "dog",
+    "animal"
+   ],
+   "use": "Use: image meme template; comparing two things, then vs now, weak vs strong; then vs now, old times vs today; strength, power."
+  },
+  {
+   "name": "Ancient Aliens",
+   "url": "https://i.imgflip.com/26am.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "history",
+    "mystery",
+    "conspiracy",
+    "space"
+   ],
+   "use": "Use: image meme template; history, ancient times, old era; mystery, unexplained thing; conspiracy, aliens did it."
+  },
+  {
+   "name": "Bernie I Am Once Again Asking For Your Support",
+   "url": "https://i.imgflip.com/3oevdk.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Roll Safe Think About It",
+   "url": "https://i.imgflip.com/1h7in3.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "idea",
+    "smart",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: image meme template; an idea, a lightbulb moment; a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Futurama Fry",
+   "url": "https://i.imgflip.com/1bgw.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "suspicious",
+    "confused"
+   ],
+   "use": "Use: image meme template; a fact that makes no sense, a confusing rule or question."
+  },
+  {
+   "name": "Blank Nut Button",
+   "url": "https://i.imgflip.com/1yxkcp.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "choice",
+    "comparison"
+   ],
+   "use": "Use: image meme template; choosing between two options, a hard decision; comparing two things, then vs now, weak vs strong."
+  },
+  {
+   "name": "Tuxedo Winnie The Pooh",
+   "url": "https://i.imgflip.com/2ybua0.png",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Epic Handshake",
+   "url": "https://i.imgflip.com/28j0te.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "agree",
+    "dramatic",
+    "suspense",
+    "hook",
+    "escalation"
+   ],
+   "use": "Use: image meme template; agreement, two sides united; dramatic reveal or tension right before a twist; building suspense, waiting for the reveal."
+  },
+  {
+   "name": "Sad Pablo Escobar",
+   "url": "https://i.imgflip.com/1c1uej.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "lonely",
+    "waiting",
+    "sad",
+    "loss"
+   ],
+   "use": "Use: image meme template; loneliness; waiting, boredom; a sad, unlucky or tragic moment."
+  },
+  {
+   "name": "Always Has Been",
+   "url": "https://i.imgflip.com/46e43q.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "reveal",
+    "truth",
+    "space",
+    "hook"
+   ],
+   "use": "Use: image meme template; revealing the answer or the truth; an uncomfortable truth; space, planets, astronauts."
+  },
+  {
+   "name": "Inhaling Seagull",
+   "url": "https://i.imgflip.com/1w7ygt.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "animal"
+   ],
+   "use": "Use: image meme template; animals."
+  },
+  {
+   "name": "Leonardo Dicaprio Cheers",
+   "url": "https://i.imgflip.com/39t1o.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "win",
+    "celebration"
+   ],
+   "use": "Use: image meme template; success, victory, a plan that worked; celebrating, hype."
+  },
+  {
+   "name": "Surprised Pikachu",
+   "url": "https://i.imgflip.com/2kbn1e.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "shock",
+    "surprise",
+    "hook",
+    "anime"
+   ],
+   "use": "Use: image meme template; right after a shocking fact, twist or impossible number; an unexpected turn; anime reference."
+  },
+  {
+   "name": "Hide the Pain Harold",
+   "url": "https://i.imgflip.com/gk5el.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "awkward",
+    "pain",
+    "cringe",
+    "punchline"
+   ],
+   "use": "Use: image meme template; awkward silence, cringe, an uncomfortable truth; pain, ouch; the punchline beat of a joke."
+  },
+  {
+   "name": "Is This A Pigeon",
+   "url": "https://i.imgflip.com/1o00in.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "confused",
+    "wrong",
+    "animal",
+    "punchline"
+   ],
+   "use": "Use: image meme template; a fact that makes no sense, a confusing rule or question; a wrong answer; animals."
+  },
+  {
+   "name": "Marked Safe From",
+   "url": "https://i.imgflip.com/2odckz.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "The Scroll Of Truth",
+   "url": "https://i.imgflip.com/21tqf4.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "history",
+    "truth"
+   ],
+   "use": "Use: image meme template; history, ancient times, old era; an uncomfortable truth."
+  },
+  {
+   "name": "Y'all Got Any More Of That",
+   "url": "https://i.imgflip.com/21uy0f.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Monkey Puppet",
+   "url": "https://i.imgflip.com/2gnnjh.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "awkward",
+    "side_eye",
+    "cringe",
+    "punchline",
+    "animal"
+   ],
+   "use": "Use: image meme template; awkward silence, cringe, an uncomfortable truth; side eye, suspicious look; the punchline beat of a joke."
+  },
+  {
+   "name": "The Rock Driving",
+   "url": "https://i.imgflip.com/grr.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Oprah You Get A",
+   "url": "https://i.imgflip.com/gtj5t.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Panik Kalm Panik",
+   "url": "https://i.imgflip.com/3qqcim.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "panic",
+    "escalation",
+    "relief",
+    "fear"
+   ],
+   "use": "Use: image meme template; panic, chaos, everything is on fire; fear, danger, panic."
+  },
+  {
+   "name": "The Most Interesting Man In The World",
+   "url": "https://i.imgflip.com/1bh8.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Doge",
+   "url": "https://i.imgflip.com/4t0m5.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "dog",
+    "animal"
+   ],
+   "use": "Use: image meme template; dogs; animals."
+  },
+  {
+   "name": "Bad Luck Brian",
+   "url": "https://i.imgflip.com/1bip.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Third World Skeptical Kid",
+   "url": "https://i.imgflip.com/265k.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "kids"
+   ],
+   "use": "Use: image meme template; kids, school."
+  },
+  {
+   "name": "They're The Same Picture",
+   "url": "https://i.imgflip.com/2za3u1.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "comparison",
+    "same"
+   ],
+   "use": "Use: image meme template; comparing two things, then vs now, weak vs strong."
+  },
+  {
+   "name": "American Chopper Argument",
+   "url": "https://i.imgflip.com/2896ro.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "I Bet He's Thinking About Other Women",
+   "url": "https://i.imgflip.com/1tl71a.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: image meme template; a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "First World Problems",
+   "url": "https://i.imgflip.com/1bhf.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Grandma Finds The Internet",
+   "url": "https://i.imgflip.com/1bhw.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "old"
+   ],
+   "use": "Use: image meme template; old people, back in the day."
+  },
+  {
+   "name": "Finding Neverland",
+   "url": "https://i.imgflip.com/3pnmg.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "no",
+    "refuse"
+   ],
+   "use": "Use: image meme template; saying no; refusing, no way."
+  },
+  {
+   "name": "This Is Fine",
+   "url": "https://i.imgflip.com/wxica.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "fire",
+    "disaster",
+    "denial",
+    "chaos",
+    "escalation"
+   ],
+   "use": "Use: image meme template; fire, heat; a disaster or catastrophe; denial, pretending everything is fine."
+  },
+  {
+   "name": "Evil Kermit",
+   "url": "https://i.imgflip.com/1e7ql7.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "evil",
+    "temptation",
+    "plan"
+   ],
+   "use": "Use: image meme template; evil plan, villain moment; temptation, distracted by something new; a plan or scheme."
+  },
+  {
+   "name": "This Is Where I'd Put My Trophy If I Had One",
+   "url": "https://i.imgflip.com/1wz1x.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Unsettled Tom",
+   "url": "https://i.imgflip.com/2wifvo.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Anakin Padme 4 Panel",
+   "url": "https://i.imgflip.com/5c7lwq.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "starwars",
+    "movie"
+   ],
+   "use": "Use: image meme template; Star Wars reference."
+  },
+  {
+   "name": "Y U No",
+   "url": "https://i.imgflip.com/1bh3.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "no",
+    "refuse"
+   ],
+   "use": "Use: image meme template; saying no; refusing, no way."
+  },
+  {
+   "name": "Bike Fall",
+   "url": "https://i.imgflip.com/1b42wl.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "fail",
+    "self_sabotage",
+    "punchline"
+   ],
+   "use": "Use: image meme template; something goes wrong, a mistake, a failed attempt; self-sabotage, own fault; the punchline beat of a joke."
+  },
+  {
+   "name": "Star Wars Yoda",
+   "url": "https://i.imgflip.com/8k0sa.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "war",
+    "starwars",
+    "movie"
+   ],
+   "use": "Use: image meme template; war, battle, army; Star Wars reference."
+  },
+  {
+   "name": "Who Killed Hannibal",
+   "url": "https://i.imgflip.com/28s2gu.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Success Kid",
+   "url": "https://i.imgflip.com/1bhk.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "win",
+    "celebration",
+    "correct",
+    "ding",
+    "kids"
+   ],
+   "use": "Use: image meme template; success, victory, a plan that worked; celebrating, hype; a correct answer."
+  },
+  {
+   "name": "That Would Be Great",
+   "url": "https://i.imgflip.com/c2qn.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Brace Yourselves X is Coming",
+   "url": "https://i.imgflip.com/1bhm.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Grumpy Cat",
+   "url": "https://i.imgflip.com/8p0a.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "refuse",
+    "anger",
+    "cat",
+    "animal"
+   ],
+   "use": "Use: image meme template; refusing, no way; anger, rage, frustration; cats."
+  },
+  {
+   "name": "Trade Offer",
+   "url": "https://i.imgflip.com/54hjww.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "agree",
+    "deal",
+    "money"
+   ],
+   "use": "Use: image meme template; agreement, two sides united; money, price, rich, cost."
+  },
+  {
+   "name": "Spongebob Ight Imma Head Out",
+   "url": "https://i.imgflip.com/392xtu.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "spongebob",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; SpongeBob reference; cartoon humor."
+  },
+  {
+   "name": "But That's None Of My Business",
+   "url": "https://i.imgflip.com/9sw43.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Clown Applying Makeup",
+   "url": "https://i.imgflip.com/38el31.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "fail",
+    "escalation",
+    "dumb",
+    "punchline"
+   ],
+   "use": "Use: image meme template; something goes wrong, a mistake, a failed attempt; a dumb idea or mistake; the punchline beat of a joke."
+  },
+  {
+   "name": "Creepy Condescending Wonka",
+   "url": "https://i.imgflip.com/1bim.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "sarcasm",
+    "smug",
+    "fear",
+    "escalation",
+    "evil",
+    "plan",
+    "punchline"
+   ],
+   "use": "Use: image meme template; sarcastic or ironic comment; smug, cocky, told-you-so moment; fear, danger, panic."
+  },
+  {
+   "name": "X All The Y",
+   "url": "https://i.imgflip.com/1bh9.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Don't You Squidward",
+   "url": "https://i.imgflip.com/26br.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "spongebob",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; SpongeBob reference; cartoon humor."
+  },
+  {
+   "name": "Laughing Leo",
+   "url": "https://i.imgflip.com/4acd7j.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "laugh",
+    "punchline"
+   ],
+   "use": "Use: image meme template; right after a joke or an absurd fact; the punchline beat of a joke."
+  },
+  {
+   "name": "Sleeping Shaq",
+   "url": "https://i.imgflip.com/1nck6k.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "tired"
+   ],
+   "use": "Use: image meme template; tired, sleepy, exhausted."
+  },
+  {
+   "name": "Captain Picard Facepalm",
+   "url": "https://i.imgflip.com/wczz.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Philosoraptor",
+   "url": "https://i.imgflip.com/1bgs.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Matrix Morpheus",
+   "url": "https://i.imgflip.com/25w3.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Evil Toddler",
+   "url": "https://i.imgflip.com/51s5.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "evil",
+    "plan",
+    "kids"
+   ],
+   "use": "Use: image meme template; evil plan, villain moment; a plan or scheme; kids, school."
+  },
+  {
+   "name": "Third World Success Kid",
+   "url": "https://i.imgflip.com/265j.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "win",
+    "celebration",
+    "correct",
+    "ding",
+    "kids"
+   ],
+   "use": "Use: image meme template; success, victory, a plan that worked; celebrating, hype; a correct answer."
+  },
+  {
+   "name": "Megamind peeking",
+   "url": "https://i.imgflip.com/64sz4u.png",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Black Girl Wat",
+   "url": "https://i.imgflip.com/8h0c8.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Hard To Swallow Pills",
+   "url": "https://i.imgflip.com/271ps6.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "truth"
+   ],
+   "use": "Use: image meme template; an uncomfortable truth."
+  },
+  {
+   "name": "Who Would Win?",
+   "url": "https://i.imgflip.com/1ooaki.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "comparison",
+    "fight",
+    "win",
+    "celebration"
+   ],
+   "use": "Use: image meme template; comparing two things, then vs now, weak vs strong; a fight or competition; success, victory, a plan that worked."
+  },
+  {
+   "name": "Yo Dawg Heard You",
+   "url": "https://i.imgflip.com/26hg.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Laughing Men In Suits",
+   "url": "https://i.imgflip.com/jrj7.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "laugh",
+    "punchline"
+   ],
+   "use": "Use: image meme template; right after a joke or an absurd fact; the punchline beat of a joke."
+  },
+  {
+   "name": "Too Damn High",
+   "url": "https://i.imgflip.com/1bik.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Picard Wtf",
+   "url": "https://i.imgflip.com/59qi.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "shock",
+    "surprise",
+    "hook"
+   ],
+   "use": "Use: image meme template; right after a shocking fact, twist or impossible number; an unexpected turn."
+  },
+  {
+   "name": "Mother Ignoring Kid Drowning In A Pool",
+   "url": "https://i.imgflip.com/46hhvr.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "kids"
+   ],
+   "use": "Use: image meme template; kids, school."
+  },
+  {
+   "name": "10 Guy",
+   "url": "https://i.imgflip.com/269s.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Flex Tape",
+   "url": "https://i.imgflip.com/2reqtg.png",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Imagination Spongebob",
+   "url": "https://i.imgflip.com/3i7p.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "spongebob",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; SpongeBob reference; cartoon humor."
+  },
+  {
+   "name": "Dr Evil Laser",
+   "url": "https://i.imgflip.com/odluv.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "evil",
+    "plan"
+   ],
+   "use": "Use: image meme template; evil plan, villain moment; a plan or scheme."
+  },
+  {
+   "name": "Disappointed Black Guy",
+   "url": "https://i.imgflip.com/u0pf0.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "I'll Just Wait Here",
+   "url": "https://i.imgflip.com/2cp1.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "You Guys are Getting Paid",
+   "url": "https://i.imgflip.com/2xscjb.png",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Types of Headaches meme",
+   "url": "https://i.imgflip.com/1yz6z4.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Squidward window",
+   "url": "https://i.imgflip.com/145qvv.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "nature",
+    "spongebob",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; nature, weather, earth; SpongeBob reference; cartoon humor."
+  },
+  {
+   "name": "Am I The Only One Around Here",
+   "url": "https://i.imgflip.com/5kdc.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Put It Somewhere Else Patrick",
+   "url": "https://i.imgflip.com/1bil.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "spongebob",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; SpongeBob reference; cartoon humor."
+  },
+  {
+   "name": "Look At Me",
+   "url": "https://i.imgflip.com/hmt3v.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "A train hitting a school bus",
+   "url": "https://i.imgflip.com/434i5j.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "kids"
+   ],
+   "use": "Use: image meme template; kids, school."
+  },
+  {
+   "name": "Face You Make Robert Downey Jr",
+   "url": "https://i.imgflip.com/5mcpl.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "spiderman pointing at spiderman",
+   "url": "https://i.imgflip.com/1tkjq9.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "pointing",
+    "marvel",
+    "movie"
+   ],
+   "use": "Use: image meme template; pointing at the thing, calling it out; Marvel / superhero reference."
+  },
+  {
+   "name": "Be Like Bill",
+   "url": "https://i.imgflip.com/xh3me.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Bad Pun Dog",
+   "url": "https://i.imgflip.com/7dusq.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "dog",
+    "animal"
+   ],
+   "use": "Use: image meme template; dogs; animals."
+  },
+  {
+   "name": "where monkey",
+   "url": "https://i.imgflip.com/58eyvu.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "animal"
+   ],
+   "use": "Use: image meme template; animals."
+  },
+  {
+   "name": "Whisper and Goosebumps",
+   "url": "https://i.imgflip.com/1op9wy.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Mugatu So Hot Right Now",
+   "url": "https://i.imgflip.com/cv1y0.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Grant Gustin over grave",
+   "url": "https://i.imgflip.com/3nx72a.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "death"
+   ],
+   "use": "Use: image meme template; death, extinction."
+  },
+  {
+   "name": "I Should Buy A Boat Cat",
+   "url": "https://i.imgflip.com/tau4.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "cat",
+    "animal"
+   ],
+   "use": "Use: image meme template; cats; animals."
+  },
+  {
+   "name": "Anime Girl Hiding from Terminator",
+   "url": "https://i.imgflip.com/3po4m7.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "anime"
+   ],
+   "use": "Use: image meme template; anime reference."
+  },
+  {
+   "name": "Jack Sparrow Being Chased",
+   "url": "https://i.imgflip.com/9vct.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "run",
+    "chase"
+   ],
+   "use": "Use: image meme template; running away, escaping; a chase."
+  },
+  {
+   "name": "Sparta Leonidas",
+   "url": "https://i.imgflip.com/46rh.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "war"
+   ],
+   "use": "Use: image meme template; war, battle, army."
+  },
+  {
+   "name": "Pawn Stars Best I Can Do",
+   "url": "https://i.imgflip.com/19vcz0.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "All My Homies Hate",
+   "url": "https://i.imgflip.com/3kwur5.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "See Nobody Cares",
+   "url": "https://i.imgflip.com/3vzej.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Three-headed Dragon",
+   "url": "https://i.imgflip.com/33e92f.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Aaaaand Its Gone",
+   "url": "https://i.imgflip.com/gft6.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "fail",
+    "punchline",
+    "scream"
+   ],
+   "use": "Use: image meme template; something goes wrong, a mistake, a failed attempt; the punchline beat of a joke; screaming."
+  },
+  {
+   "name": "Maury Lie Detector",
+   "url": "https://i.imgflip.com/9iz9.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "caught"
+   ],
+   "use": "Use: image meme template; getting caught, busted, the lie is exposed."
+  },
+  {
+   "name": "They don't know",
+   "url": "https://i.imgflip.com/4pn1an.png",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Uncle Sam",
+   "url": "https://i.imgflip.com/1x6f.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Confession Bear",
+   "url": "https://i.imgflip.com/25wb.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "animal"
+   ],
+   "use": "Use: image meme template; animals."
+  },
+  {
+   "name": "0 days without (Lenny, Simpsons)",
+   "url": "https://i.imgflip.com/72epa9.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "simpsons",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; Simpsons reference; cartoon humor."
+  },
+  {
+   "name": "Bugs bunny communist",
+   "url": "https://i.imgflip.com/44eggm.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; cartoon humor."
+  },
+  {
+   "name": "Shut Up And Take My Money Fry",
+   "url": "https://i.imgflip.com/3si4.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "money"
+   ],
+   "use": "Use: image meme template; money, price, rich, cost."
+  },
+  {
+   "name": "Soldier protecting sleeping child",
+   "url": "https://i.imgflip.com/2tzo2k.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "war",
+    "kids",
+    "tired"
+   ],
+   "use": "Use: image meme template; war, battle, army; kids, school; tired, sleepy, exhausted."
+  },
+  {
+   "name": "Back In My Day",
+   "url": "https://i.imgflip.com/fecg.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "old"
+   ],
+   "use": "Use: image meme template; old people, back in the day."
+  },
+  {
+   "name": "AJ Styles & Undertaker",
+   "url": "https://i.imgflip.com/3vfrmx.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "What Gives People Feelings of Power",
+   "url": "https://i.imgflip.com/2xytmc.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "confused",
+    "thinking",
+    "strong"
+   ],
+   "use": "Use: image meme template; a fact that makes no sense, a confusing rule or question; thinking it over, doing the math; strength, power."
+  },
+  {
+   "name": "Spider Man Triple",
+   "url": "https://i.imgflip.com/3eqjd8.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "hype",
+    "mlg",
+    "marvel",
+    "movie"
+   ],
+   "use": "Use: image meme template; hype, lets go; over-the-top hype, MLG montage; Marvel / superhero reference."
+  },
+  {
+   "name": "Say That Again I Dare You",
+   "url": "https://i.imgflip.com/2nuc.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Simba Shadowy Place",
+   "url": "https://i.imgflip.com/7yk6.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Scared Cat",
+   "url": "https://i.imgflip.com/2hgfw.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "fear",
+    "escalation",
+    "cat",
+    "animal"
+   ],
+   "use": "Use: image meme template; fear, danger, panic; cats; animals."
+  },
+  {
+   "name": "Surprised Koala",
+   "url": "https://i.imgflip.com/ljk.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "shock",
+    "surprise",
+    "hook"
+   ],
+   "use": "Use: image meme template; right after a shocking fact, twist or impossible number; an unexpected turn."
+  },
+  {
+   "name": "I'm The Captain Now",
+   "url": "https://i.imgflip.com/hlmst.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Pepperidge Farm Remembers",
+   "url": "https://i.imgflip.com/qep4.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Charlie Conspiracy (Always Sunny in Philidelphia)",
+   "url": "https://i.imgflip.com/1itoun.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Conspiracy Keanu",
+   "url": "https://i.imgflip.com/1bin.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Spongebob Burning Paper",
+   "url": "https://i.imgflip.com/2bc2vf.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "spongebob",
+    "cartoon",
+    "fire",
+    "chaos",
+    "escalation"
+   ],
+   "use": "Use: image meme template; SpongeBob reference; cartoon humor; fire, heat."
+  },
+  {
+   "name": "Awkward Moment Sealion",
+   "url": "https://i.imgflip.com/86vlk.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "awkward",
+    "cringe",
+    "punchline"
+   ],
+   "use": "Use: image meme template; awkward silence, cringe, an uncomfortable truth; the punchline beat of a joke."
+  },
+  {
+   "name": "Good Fellas Hilarious",
+   "url": "https://i.imgflip.com/s4f1k.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "laugh",
+    "punchline"
+   ],
+   "use": "Use: image meme template; right after a joke or an absurd fact; the punchline beat of a joke."
+  },
+  {
+   "name": "Buddy Christ",
+   "url": "https://i.imgflip.com/dnn.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Gus Fring we are not the same",
+   "url": "https://i.imgflip.com/5o32tt.png",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "And everybody loses their minds",
+   "url": "https://i.imgflip.com/12dxv.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Squidward",
+   "url": "https://i.imgflip.com/64ku.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "spongebob",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; SpongeBob reference; cartoon humor."
+  },
+  {
+   "name": "No - Yes",
+   "url": "https://i.imgflip.com/24zoa8.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "no",
+    "refuse",
+    "yes"
+   ],
+   "use": "Use: image meme template; saying no; refusing, no way; agreeing, yes."
+  },
+  {
+   "name": "Marvel Civil War 1",
+   "url": "https://i.imgflip.com/govs4.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "war",
+    "marvel",
+    "movie"
+   ],
+   "use": "Use: image meme template; war, battle, army; Marvel / superhero reference."
+  },
+  {
+   "name": "Friendship ended",
+   "url": "https://i.imgflip.com/29v4rt.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Cute Cat",
+   "url": "https://i.imgflip.com/4xgqu.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "cat",
+    "animal"
+   ],
+   "use": "Use: image meme template; cats; animals."
+  },
+  {
+   "name": "Domino Effect",
+   "url": "https://i.imgflip.com/2oo7h0.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Bell Curve",
+   "url": "https://i.imgflip.com/8tw3vb.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "comparison",
+    "correct",
+    "ding"
+   ],
+   "use": "Use: image meme template; comparing two things, then vs now, weak vs strong; a correct answer; a correct answer, a good point."
+  },
+  {
+   "name": "Afraid To Ask Andy",
+   "url": "https://i.imgflip.com/emccr.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "fear",
+    "escalation"
+   ],
+   "use": "Use: image meme template; fear, danger, panic."
+  },
+  {
+   "name": "Math lady/Confused lady",
+   "url": "https://i.imgflip.com/1c81c1.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: image meme template; a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Ain't Nobody Got Time For That",
+   "url": "https://i.imgflip.com/9hhr.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "waiting",
+    "time",
+    "transition"
+   ],
+   "use": "Use: image meme template; waiting, boredom; time passing, time skip (later, years later); between two scenes, cut or time skip."
+  },
+  {
+   "name": "c'mon do something",
+   "url": "https://i.imgflip.com/bwu6w.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Brain Before Sleep",
+   "url": "https://i.imgflip.com/34vt4i.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "confused",
+    "thinking",
+    "tired"
+   ],
+   "use": "Use: image meme template; a fact that makes no sense, a confusing rule or question; thinking it over, doing the math; tired, sleepy, exhausted."
+  },
+  {
+   "name": "Both Buttons Pressed",
+   "url": "https://i.imgflip.com/4qntuo.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "choice",
+    "comparison",
+    "agree"
+   ],
+   "use": "Use: image meme template; choosing between two options, a hard decision; comparing two things, then vs now, weak vs strong; agreement, two sides united."
+  },
+  {
+   "name": "Teacher's Copy",
+   "url": "https://i.imgflip.com/59c1hh.png",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Car Salesman Slaps Roof Of Car",
+   "url": "https://i.imgflip.com/2d3al6.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: image meme template; a hard hit or a strong cut on a key word."
+  },
+  {
+   "name": "Me And The Boys",
+   "url": "https://i.imgflip.com/320xfw.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Scooby doo mask reveal",
+   "url": "https://i.imgflip.com/2eeunw.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "dramatic",
+    "suspense",
+    "hook",
+    "cartoon",
+    "escalation"
+   ],
+   "use": "Use: image meme template; dramatic reveal or tension right before a twist; building suspense, waiting for the reveal; cartoon humor."
+  },
+  {
+   "name": "is this butterfly",
+   "url": "https://i.imgflip.com/2cjr7j.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Absolute Cinema",
+   "url": "https://i.imgflip.com/8d317n.png",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Oh yeah! Oh no...",
+   "url": "https://i.imgflip.com/31n0zu.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "fail",
+    "punchline",
+    "no",
+    "refuse",
+    "yes"
+   ],
+   "use": "Use: image meme template; something goes wrong, a mistake, a failed attempt; the punchline beat of a joke; saying no."
+  },
+  {
+   "name": "Skeptical Baby",
+   "url": "https://i.imgflip.com/26hb.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "kids"
+   ],
+   "use": "Use: image meme template; kids, school."
+  },
+  {
+   "name": "Soyboy Vs Yes Chad",
+   "url": "https://i.imgflip.com/3umnr3.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "smug",
+    "cool",
+    "choice",
+    "comparison",
+    "wojak",
+    "yes",
+    "punchline"
+   ],
+   "use": "Use: image meme template; smug, cocky, told-you-so moment; cool, confident, sigma walk-away; choosing between two options, a hard decision."
+  },
+  {
+   "name": "say the line bart! simpsons",
+   "url": "https://i.imgflip.com/176h0h.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "simpsons",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; Simpsons reference; cartoon humor."
+  },
+  {
+   "name": "obama medal",
+   "url": "https://i.imgflip.com/1hhv9m.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Say it Again, Dexter",
+   "url": "https://i.imgflip.com/16iyn1.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Two guys on a bus",
+   "url": "https://i.imgflip.com/5v6gwj.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "the office congratulations",
+   "url": "https://i.imgflip.com/2ji8hx.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "win",
+    "celebration",
+    "theoffice",
+    "tv"
+   ],
+   "use": "Use: image meme template; success, victory, a plan that worked; celebrating, hype."
+  },
+  {
+   "name": "Mr. McMahon reaction",
+   "url": "https://i.imgflip.com/23znef.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "And Just Like That",
+   "url": "https://i.imgflip.com/we0ps.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Archer",
+   "url": "https://i.imgflip.com/6bt40.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Satisfied Seal",
+   "url": "https://i.imgflip.com/e8gx0.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "animal"
+   ],
+   "use": "Use: image meme template; animals."
+  },
+  {
+   "name": "Scumbag Steve",
+   "url": "https://i.imgflip.com/1bgy.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Keep Calm And Carry On Red",
+   "url": "https://i.imgflip.com/pry7.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Star Wars No",
+   "url": "https://i.imgflip.com/bfexh.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "war",
+    "starwars",
+    "movie",
+    "no",
+    "refuse"
+   ],
+   "use": "Use: image meme template; war, battle, army; Star Wars reference; saying no."
+  },
+  {
+   "name": "Kombucha Girl",
+   "url": "https://i.imgflip.com/39osmx.png",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "You know, I'm something of a scientist myself",
+   "url": "https://i.imgflip.com/27qxmb.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "science"
+   ],
+   "use": "Use: image meme template; science, math, experiments."
+  },
+  {
+   "name": "Two Paths",
+   "url": "https://i.imgflip.com/54d9lj.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "choice",
+    "comparison"
+   ],
+   "use": "Use: image meme template; choosing between two options, a hard decision; comparing two things, then vs now, weak vs strong."
+  },
+  {
+   "name": "whe i'm in a competition and my opponent is",
+   "url": "https://i.imgflip.com/5youx3.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Empty Stonks",
+   "url": "https://i.imgflip.com/372syy.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "win",
+    "celebration",
+    "money"
+   ],
+   "use": "Use: image meme template; success, victory, a plan that worked; celebrating, hype; money, price, rich, cost."
+  },
+  {
+   "name": "kermit window",
+   "url": "https://i.imgflip.com/lukr1.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "evil",
+    "plan",
+    "nature"
+   ],
+   "use": "Use: image meme template; evil plan, villain moment; a plan or scheme; nature, weather, earth."
+  },
+  {
+   "name": "Socially Awesome Awkward Penguin",
+   "url": "https://i.imgflip.com/1bio.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "awkward",
+    "cringe",
+    "punchline",
+    "animal"
+   ],
+   "use": "Use: image meme template; awkward silence, cringe, an uncomfortable truth; the punchline beat of a joke; animals."
+  },
+  {
+   "name": "undertaker",
+   "url": "https://i.imgflip.com/49gdf9.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Jackie Chan WTF",
+   "url": "https://i.imgflip.com/8u2b.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "shock",
+    "surprise",
+    "hook"
+   ],
+   "use": "Use: image meme template; right after a shocking fact, twist or impossible number; an unexpected turn."
+  },
+  {
+   "name": "The future world if",
+   "url": "https://i.imgflip.com/2ynjel.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Moe throws Barney",
+   "url": "https://i.imgflip.com/34eewo.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "simpsons",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; Simpsons reference; cartoon humor."
+  },
+  {
+   "name": "Who wants to be a millionaire?",
+   "url": "https://i.imgflip.com/2qkodw.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "money"
+   ],
+   "use": "Use: image meme template; money, price, rich, cost."
+  },
+  {
+   "name": "Happy Star Congratulations",
+   "url": "https://i.imgflip.com/vdz0.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "win",
+    "celebration"
+   ],
+   "use": "Use: image meme template; success, victory, a plan that worked; celebrating, hype."
+  },
+  {
+   "name": "Will Smith punching Chris Rock",
+   "url": "https://i.imgflip.com/6a9d61.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "impact",
+    "hook"
+   ],
+   "use": "Use: image meme template; a hard hit or a strong cut on a key word."
+  },
+  {
+   "name": "What Do We Want",
+   "url": "https://i.imgflip.com/bfq76.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "confused",
+    "thinking"
+   ],
+   "use": "Use: image meme template; a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Confused Gandalf",
+   "url": "https://i.imgflip.com/efmn.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "confused",
+    "thinking",
+    "lotr",
+    "movie"
+   ],
+   "use": "Use: image meme template; a fact that makes no sense, a confusing rule or question; thinking it over, doing the math."
+  },
+  {
+   "name": "Skinner Out Of Touch",
+   "url": "https://i.imgflip.com/1jgrgn.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "simpsons",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; Simpsons reference; cartoon humor."
+  },
+  {
+   "name": "Average Fan vs Average Enjoyer",
+   "url": "https://i.imgflip.com/58q6lo.png",
+   "tags": [
+    "template",
+    "image_meme",
+    "choice",
+    "comparison"
+   ],
+   "use": "Use: image meme template; choosing between two options, a hard decision; comparing two things, then vs now, weak vs strong."
+  },
+  {
+   "name": "Smudge the cat",
+   "url": "https://i.imgflip.com/39binw.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "cat",
+    "animal"
+   ],
+   "use": "Use: image meme template; cats; animals."
+  },
+  {
+   "name": "Smiling Cat",
+   "url": "https://i.imgflip.com/amuvy.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "cat",
+    "animal"
+   ],
+   "use": "Use: image meme template; cats; animals."
+  },
+  {
+   "name": "Arthur Fist",
+   "url": "https://i.imgflip.com/1866qe.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "Peter Griffin News",
+   "url": "https://i.imgflip.com/7n5z.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "familyguy",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; cartoon humor."
+  },
+  {
+   "name": "Liam Neeson Taken",
+   "url": "https://i.imgflip.com/4vy0.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "dave chappelle",
+   "url": "https://i.imgflip.com/k6jjl.jpg",
+   "tags": [
+    "template",
+    "image_meme"
+   ],
+   "use": "Use: image meme template."
+  },
+  {
+   "name": "spongebob rainbow",
+   "url": "https://i.imgflip.com/jafn4.jpg",
+   "tags": [
+    "template",
+    "image_meme",
+    "nature",
+    "spongebob",
+    "cartoon"
+   ],
+   "use": "Use: image meme template; nature, weather, earth; SpongeBob reference; cartoon humor."
+  }
+ ]
+}

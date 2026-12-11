@@ -1,0 +1,3 @@
+# optional: faster speech-to-text on an NVIDIA GPU (installed automatically when nvidia-smi is found; ~1 GB, needs internet)
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
