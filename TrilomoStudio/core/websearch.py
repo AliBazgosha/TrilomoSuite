@@ -1383,6 +1383,15 @@ Use only ids from that beat's list. visual may be [] when nothing fits well (fit
         look = str(opts.get('lumo_look') or self.cfg.get('lumo_look') or '').strip()
         look_rule = ('LUMO LOOK (fixed - identical in every episode; put it into his sheet_prompt word for word and never redesign him): '
                      + look[:1200] if (on_camera and look) else '')
+        try:
+            pres = int(float(opts.get('narrator_presence', self.cfg.get('narrator_presence', 80)) or 0))
+        except (TypeError, ValueError):
+            pres = 80
+        pres = max(0, min(100, pres))
+        pres_rule = ('NARRATOR SCREEN TIME (hard): Lumo is physically visible in about %d%% of the shots - roughly %d of the %d shots. '
+                     'The other shots are his point of view, a close detail, or an insert of the thing he is talking about. '
+                     'He is always in the hook and in the payoff shot.' % (pres, max(1, round(target * pres / 100.0)), target)
+                     if on_camera else '')
         p = f"""You are the director + prompt engineer of a faceless YouTube Shorts channel that generates every shot in GOOGLE FLOW
 (Nano Banana 2.1 for start frames, Veo 3.1 Lite 8s clips with native sound, Omni Flash up to 15s).
 Channel style guide (follow strictly): <<<{style}>>>
@@ -1390,6 +1399,7 @@ Turn this voice-over script into a shot-by-shot storyboard. {rhythm}
 {'The protagonist is Lumo himself: the "characters" list starts with him as "lead" (his sheet_prompt describes his cartoon design, materials and clothes) and the character sheet is HIS sheet.' if on_camera else 'Keep ONE consistent protagonist across all shots unless the script needs others.'}
 {lumo_rule}
 {look_rule}
+{pres_rule}
 Group the shots into 1-4 recurring LOCATIONS ("environments"). The character sheet and each environment plate are generated first and then
 attached to every shot as reference images, so each shot's image_prompt must describe the action/camera/expression and say
 "same character as the reference sheet, same location as the reference plate" instead of re-inventing them.
