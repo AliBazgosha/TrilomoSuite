@@ -1,0 +1,143 @@
+{
+ "frames": 1173,
+ "fps": 17.72,
+ "cuts": 9,
+ "cut_times": [
+  0.85,
+  2.48,
+  32.9,
+  36.06,
+  38.15,
+  43.17,
+  59.65,
+  60.27,
+  65.41
+ ],
+ "shot_seconds": [
+  0.85,
+  1.64,
+  30.42,
+  3.16,
+  2.09,
+  5.02,
+  16.48,
+  0.62,
+  5.14,
+  0.79
+ ],
+ "median_shot": 2.62,
+ "short_cuts": 3,
+ "mean_motion": 2.48,
+ "segments": [
+  {
+   "len": 15,
+   "motion": 2.9,
+   "bright": 157.5,
+   "palette": [
+    "#FFFFFF",
+    "#624D33",
+    "#A58F6D",
+    "#E6E2CF"
+   ]
+  },
+  {
+   "len": 29,
+   "motion": 1.12,
+   "bright": 171.4,
+   "palette": [
+    "#FFFFFF",
+    "#6E5540",
+    "#D0C9BA",
+    "#FEFEFE"
+   ]
+  },
+  {
+   "len": 539,
+   "motion": 2.44,
+   "bright": 166.1,
+   "palette": [
+    "#FFFFFF",
+    "#A88E74",
+    "#6C5346",
+    "#FFFFFE"
+   ]
+  },
+  {
+   "len": 56,
+   "motion": 1.42,
+   "bright": 161.4,
+   "palette": [
+    "#FFFFFF",
+    "#533D35",
+    "#AD9A88",
+    "#E8E6D7"
+   ]
+  },
+  {
+   "len": 37,
+   "motion": 1.07,
+   "bright": 175.9,
+   "palette": [
+    "#FFFFFF",
+    "#A5A6A4",
+    "#6A5A52",
+    "#FFFFFE"
+   ]
+  },
+  {
+   "len": 89,
+   "motion": 1.37,
+   "bright": 154.4,
+   "palette": [
+    "#FFFFFF",
+    "#563F36",
+    "#AC9682",
+    "#E7E6D5"
+   ]
+  },
+  {
+   "len": 292,
+   "motion": 1.78,
+   "bright": 171.4,
+   "palette": [
+    "#FFFFFF",
+    "#A3A2A0",
+    "#625755",
+    "#FEFFFE"
+   ]
+  },
+  {
+   "len": 11,
+   "motion": 7.71,
+   "bright": 183.7,
+   "palette": [
+    "#FFFFFF",
+    "#949AA2",
+    "#63585A",
+    "#FEFFFE"
+   ]
+  },
+  {
+   "len": 91,
+   "motion": 3.86,
+   "bright": 161.4,
+   "palette": [
+    "#FFFFFF",
+    "#5A383F",
+    "#998389",
+    "#FEFFFE"
+   ]
+  },
+  {
+   "len": 14,
+   "motion": 1.1,
+   "bright": 165.6,
+   "palette": [
+    "#FFFFFF",
+    "#8D94A0",
+    "#605152",
+    "#EAE7D4"
+   ]
+  }
+ ]
+}
