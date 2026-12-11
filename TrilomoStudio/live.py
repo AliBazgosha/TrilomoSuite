@@ -508,16 +508,56 @@ def _regions(mask):
     return [tuple(box) for box in boxes.values()]
 
 
+def _flat_bg_mask(rgb, tol=26):
+    """1.6: a character sheet is often a JPG on a plain white / grey / pastel backdrop, not a chroma screen.
+    -> boolean mask of everything that is NOT the backdrop, or None when the backdrop is not flat enough to trust."""
+    a = np.asarray(rgb)
+    if a.ndim != 3 or a.shape[0] < 16 or a.shape[1] < 16:
+        return None
+    step = max(1, int(max(a.shape[0], a.shape[1]) / 900))     # a big 4K sheet: read every n-th pixel
+    small = a[::step, ::step].astype(np.int16)
+    h, w = small.shape[:2]
+    edge = max(2, int(min(h, w) * 0.02))
+    border = np.concatenate([small[:edge].reshape(-1, 3), small[-edge:].reshape(-1, 3),
+                             small[:, :edge].reshape(-1, 3), small[:, -edge:].reshape(-1, 3)])
+    if not len(border):
+        return None
+    bg = np.median(border, axis=0)
+    spread = float(np.median(np.abs(border - bg)))            # a busy border (a drawn scene) is not a backdrop
+    if spread > tol:
+        return None
+    diff = np.abs(small - bg).max(axis=2)
+    mask = diff > tol
+    if step > 1:                                              # back to the sheet's own size (nearest is enough)
+        mask = np.repeat(np.repeat(mask, step, axis=0), step, axis=1)[:a.shape[0], :a.shape[1]]
+    return mask
+
+
 def _pose_boxes_local(image):
-    """fallback when no vision model is set: full-body blobs on a transparent / flat chroma sheet, left to right"""
+    """fallback when no vision model is set: full-body blobs on a transparent / flat-backdrop sheet, left to right"""
     rgba = np.asarray(image.convert('RGBA'))
     alpha = rgba[:, :, 3]
-    if float(np.mean(alpha > 96)) > 0.98:                 # an opaque sheet: the flat backdrop is the background
-        try:
-            _, alpha, _ = L.chroma_key(rgba[:, :, :3])
-        except Exception:
-            return []
     mask = alpha > 96
+    erode = 0
+    if float(np.mean(mask)) > 0.98:                       # an opaque sheet: the flat backdrop is the background
+        mask = _flat_bg_mask(rgba[:, :, :3])
+        if mask is None:
+            try:
+                _, alpha, _ = L.chroma_key(rgba[:, :, :3])
+                mask = alpha > 96
+            except Exception:
+                return []
+        else:
+            erode = max(2, int(mask.shape[1] * 0.007))    # a drawn sheet: cut the thin bridges between two figures
+        share = float(np.mean(mask))
+        if share < 0.02 or share > 0.95:                  # nothing separated: do not invent boxes
+            return []
+    if erode:
+        for _ in range(erode):
+            thin = mask.copy()
+            thin[1:, :] &= mask[:-1, :]; thin[:-1, :] &= mask[1:, :]
+            thin[:, 1:] &= mask[:, :-1]; thin[:, :-1] &= mask[:, 1:]
+            mask = thin
     height, width = mask.shape[:2]
     boxes = []
     for left, top, right, bottom, area in _regions(mask):
@@ -529,17 +569,50 @@ def _pose_boxes_local(image):
         if box_h < box_w * 1.15:                          # a head or a limb strip is wider than tall
             continue
         boxes.append((left, top, box_w, box_h))
-    boxes.sort(key=lambda box: box[0])
     pad = 0.015
     spans = []
     for left, top, box_w, box_h in boxes:
         spans.append([max(0.0, left / width - pad), max(0.0, top / height - pad),
                       min(1.0, (left + box_w) / width + pad), min(1.0, (top + box_h) / height + pad)])
-    for first, second in zip(spans, spans[1:]):           # two figures standing close: the margin stops halfway
-        if first[2] > second[0]:
-            middle = (first[2] + second[0]) / 2.0
-            first[2], second[0] = middle, middle
-    return [[round(x0, 4), round(y0, 4), round(x1 - x0, 4), round(y1 - y0, 4)] for x0, y0, x1, y1 in spans]
+    for index, first in enumerate(spans):                 # two figures standing close IN THE SAME ROW: the margin stops halfway
+        for second in spans[index + 1:]:
+            if first[3] <= second[1] or second[3] <= first[1]:   # another row: their x overlap means nothing
+                continue
+            if first[2] > second[0] and first[0] < second[2]:
+                middle = (first[2] + second[0]) / 2.0
+                if middle > first[0] + 0.004 and middle < second[2] - 0.004:
+                    first[2], second[0] = middle, middle
+    return [[round(x0, 4), round(y0, 4), round(x1 - x0, 4), round(y1 - y0, 4)]
+            for x0, y0, x1, y1 in spans if x1 - x0 > 0.035 and y1 - y0 > 0.01]
+
+
+def _row_views(boxes):
+    """1.6: a sheet is drawn in rows, one row per character; inside a row the views come in the order the sheet prompt
+    asks for (front, both 3/4, both profiles, back). -> [(view, box)] ; a row of another length keeps '' (unknown)."""
+    rows = []
+    for box in sorted(boxes, key=lambda b: (b[1], b[0])):
+        centre = box[1] + box[3] * 0.5
+        for row in rows:
+            if abs(row['c'] - centre) < max(box[3], row['h']) * 0.45:
+                row['boxes'].append(box)
+                row['c'] = (row['c'] + centre) / 2.0
+                row['h'] = max(row['h'], box[3])
+                break
+        else:
+            rows.append({'c': centre, 'h': box[3], 'boxes': [box]})
+    out = []
+    for row in rows:
+        line = sorted(row['boxes'], key=lambda b: b[0])
+        views = (POSE_VIEWS if len(line) >= 6 else ('front', '3q_left', '3q_right', 'profile_left', 'back') if len(line) == 5
+                 else POSE_VIEWS[:len(line)] if len(line) >= 2 else ())
+        for index, box in enumerate(line):
+            out.append((views[index] if index < len(views) else '', box))
+    seen, unique = set(), []                              # one pose per view: the top row wins (the local path knows no actors)
+    for view, box in out:
+        if view and view not in seen:
+            seen.add(view)
+            unique.append((view, box))
+    return unique
 
 
 def _clean_boxes(raw, cast):
@@ -605,10 +678,10 @@ def auto_poses(pid, say=None):
             log('auto poses: local', repr(e))
             local = []
         seen = {tuple(row['box']) for row in boxes}
-        for index, box in enumerate(local):
+        for view, box in _row_views(local):
             if tuple(box) in seen:
                 continue
-            boxes.append({'actor': next(iter(cast)), 'view': POSE_VIEWS[index] if index < len(POSE_VIEWS) else '', 'box': box})
+            boxes.append({'actor': next(iter(cast)), 'view': view, 'box': box})
     import sheet_rig
     existing = sheet_rig.approved(pl['p'], sheet)
     have = {(pose.get('actor', 'lead'), pose['view']) for pose in existing}
