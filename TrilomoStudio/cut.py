@@ -64,6 +64,17 @@ def log(*a):
     X['log']('cut', *a)
 
 
+def on_camera():
+    """1.7: Lumo is the narrator drawn inside the shots (Pinicore style). The old 2D overlay track - and the
+    photo hand that deals with it - only exist when this is off."""
+    try:
+        cfg = X.get('cfg')
+        cfg = cfg() if callable(cfg) else (cfg or {})
+        return bool((cfg or {}).get('narrator_on_camera', True))
+    except Exception:
+        return True
+
+
 def _mt(p):
     try:
         return os.path.getmtime(p)
@@ -426,7 +437,8 @@ def seed(pid):
     W, H = tl['w'], tl['h']
     edl = {'v': 1, 'pid': pid, 'title': tl['title'], 'w': W, 'h': H, 'fps': FPS, 'dur': round(tl['dur'] or 0, 3), '_n': 0,
            'voice': {'path': tl['voice'] or '', 'gain': 0}, 'music': {'path': '', 'gain': -20, 'duck': True},
-           'shots': [], 'ov': [], 'sfx': [], 'lumo': {'on': True, 'pos': 'br', 'scale': 0.5, 'cues': []},
+           'shots': [], 'ov': [], 'sfx': [],
+           'lumo': {'on': not on_camera(), 'pos': 'br', 'scale': 0.5, 'cues': []},   # 1.7: on-camera narrator -> no overlay
            'hand': {'on': True, 'cues': []},
            'cap': {'mode': 'word', 'size': 0.075, 'y': 0.68, 'color': '#FFFFFF', 'hl': '#F2A33A', 'stroke': 7, 'font': '', 'upper': True, 'pop': True, 'words': []},
            'dir': {'by': 'seed', 'at': time.time(), 'notes_fa': []}, 'created': time.time()}
@@ -719,11 +731,11 @@ def offline_direct(edl, c, opts=None):
             s['trans'] = 'whip'
         s['grade'] = s.get('grade') if s.get('grade') not in (None, 'none') else 'warm'
     # 3) Lumo first (memes never cover him)
-    if opts.get('lumo', True):
+    if opts.get('lumo', True) and not on_camera():      # 1.7: on-camera narrator -> no overlay cues at all
         user = [q for q in edl['lumo']['cues'] if q.get('lock') or q.get('by') == 'user']
         edl['lumo']['cues'] = user + plan_lumo(edl, c, [{'t': w['t'], 'e': w['e'], 'w': w['w']} for w in words])
         edl['dir'].setdefault('notes_fa', []).extend(lumo_policy(edl, c.get('script') or ''))
-    if opts.get('hand', True):                           # 1.3.5: the Narrator's hand, from the script's HAND: lines
+    if opts.get('hand', True) and not on_camera():        # 1.3.5/1.7: the photo hand only exists to deal with the overlay
         hd = edl.setdefault('hand', {'on': True, 'cues': []})
         keep = [q for q in hd.get('cues') or [] if q.get('lock') or q.get('by') == 'user']
         hq, hn = plan_hand(edl, c, [{'t': w['t'], 'e': w['e'], 'w': w['w']} for w in words])

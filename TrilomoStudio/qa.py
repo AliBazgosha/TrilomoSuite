@@ -1335,6 +1335,20 @@ def edit_checks(pid, o):
     cpm = cuts / dur * 60
     need = o['cpm_min'] if short else 6
     items.append({'k': 'cpm', 't': 'ریتم (کات در دقیقه)', 's': 'ok' if cpm >= need else 'bad', 'v': '%.1f (حداقل %d)' % (cpm, need), 'auto': 'rhythm'})
+    if short and CUT.on_camera():          # 1.7: the narrator stands in the picture - he must actually be in the coverage
+        shots = [s for s in (c.get('res') or {}).get('shots') or [] if isinstance(s, dict)]
+        def has_lead(s):
+            if s.get('uses_character') is False:
+                return False
+            actors = s.get('actors')
+            if not isinstance(actors, list) or not actors:
+                return True                      # no cast list -> the shot is the lead by default
+            return any((a.get('id') if isinstance(a, dict) else a) in ('lead', '') for a in actors)
+        lead = [s for s in shots if has_lead(s)]
+        share = len(lead) / max(1, len(shots))
+        items.append({'k': 'oncam', 't': 'راوی توی تصویر است', 's': 'ok' if share >= .6 else ('warn' if share >= .4 else 'bad'),
+                      'v': '%d از %d شات (%.0f%%)' % (len(lead), len(shots), share * 100),
+                      'fix': '' if share >= .6 else 'استوری‌بورد را دوباره بساز تا راوی در بیشتر شات‌ها دیده شود'})
     tl, _ = X['AD'].timeline(pid)
     words = CUT.words_of(tl, c['epd'])
     cw = edl['cap'].get('words') or []

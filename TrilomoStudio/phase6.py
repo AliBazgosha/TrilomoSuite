@@ -38,7 +38,7 @@ def init(**kw):
     common = dict(log=kw['log'], win=kw['win'], PJ=kw['PJ'], AD=kw['AD'], http_json=kw['http_json'], mv_port=kw['mv_port'],
                   inval=kw['inval'])
     AI.init(kw['memevault_dir'], kw['mv_cfg'], kw['log'])
-    CUT.init(**common, AI=AI, lumo_dir=kw['lumo_dir'], lumo_python=kw['lumo_python'], lumo_res=kw['lumo_res'], lumo_ready=kw['lumo_ready'])
+    CUT.init(**common, cfg=kw['cfg'], AI=AI, lumo_dir=kw['lumo_dir'], lumo_python=kw['lumo_python'], lumo_res=kw['lumo_res'], lumo_ready=kw['lumo_ready'])
     LIVE.init(**common, cfg=kw['cfg'], save_cfg=kw['save_cfg'], CUT=CUT, PS=kw['PS'], AI=AI, data_home=kw['data_home'])
     HAND.CACHE = os.path.join(kw['data_home'](), 'cache', 'hand')         # 1.3.5: turned / flipped narrator-hand pictures
     N.init(**common, cfg=kw['cfg'], memevault_dir=kw['memevault_dir'], CUT=CUT, LIVE=LIVE, HAND=HAND)
@@ -46,7 +46,7 @@ def init(**kw):
     BOARD.init(**common, CUT=CUT, PS=kw['PS'], mv_on=kw['mv_on'], active=kw['active'], LIVE=LIVE)
     QA.init(**common, CUT=CUT, NATIVE=N, QC=QC, AI=AI, mv_on=kw['mv_on'], active=kw['active'], cfg=kw['cfg'], save_cfg=kw['save_cfg'],
             data_home=kw['data_home'], mv_cfg=kw['mv_cfg'], auto_run=lambda pid: AUTO.RUN.get(pid))
-    AUTO.init(**common, CUT=CUT, NATIVE=N, QC=QC, AI=AI, mv_on=kw['mv_on'], eng_start=kw.get('eng_start') or (lambda k: {'ok': False}), BOARD=BOARD, QA=QA, LIVE=LIVE)
+    AUTO.init(**common, cfg=kw['cfg'], CUT=CUT, NATIVE=N, QC=QC, AI=AI, mv_on=kw['mv_on'], eng_start=kw.get('eng_start') or (lambda k: {'ok': False}), BOARD=BOARD, QA=QA, LIVE=LIVE)
     BOARD.X['QA'] = QA
     MUSIC.init(**common, cfg=kw['cfg'], save_cfg=kw['save_cfg'], data_home=kw['data_home'], CUT=CUT, AI=AI, NATIVE=N)     # 1.2
     MUSIC.X['proxy'] = lambda: str(((kw['mv_cfg']() or {}) if callable(kw.get('mv_cfg')) else {}).get('proxy') or '').strip()

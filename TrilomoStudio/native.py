@@ -35,6 +35,15 @@ def log(*a):
     X['log']('native', *a)
 
 
+def _on_camera():
+    """1.7: Lumo is the narrator inside the picture - the overlay/hand compositing is only for the old mode."""
+    try:
+        cut = X.get('CUT')
+        return bool(cut and cut.on_camera())
+    except Exception:
+        return False
+
+
 def _mt(p):
     try:
         return os.path.getmtime(p)
@@ -660,6 +669,8 @@ def measure_loud(path, json_mode=False):
 # ================================================================ 4. compose
 def lumo_seq(edl, p):
     d = os.path.join(p, '06_mascot', 'render', 'png')
+    if _on_camera():            # 1.7: he is drawn inside the shots; there is no overlay sequence to composite
+        return ''
     if edl['lumo'].get('on', True) and os.path.isfile(os.path.join(d, 'mascot_00000.png')):
         return os.path.join(d, 'mascot_%05d.png')
     return ''
@@ -787,7 +798,7 @@ def render(pid, q='preview', job=None):
     ls = lumo_seq(edl, p)
     # 1.3.5: the Narrator's hand (photo cut-outs with a ready motion; carrying / pushing moves Lumo too)
     hands = []
-    if (edl.get('hand') or {}).get('on', True):
+    if (edl.get('hand') or {}).get('on', True) and not _on_camera():
         HD = X.get('HAND')
         for hq in (edl.get('hand') or {}).get('cues') or []:
             try:

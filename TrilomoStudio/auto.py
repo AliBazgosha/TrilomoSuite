@@ -88,9 +88,22 @@ def mv(path, data=None, timeout=8):
     return X['http_json']('http://127.0.0.1:%d%s' % (X['mv_port'](), path), timeout, data)
 
 
+def _on_camera():
+    """1.7: Lumo is the narrator who stands in front of the camera. When this is on there is no separate overlay
+    render, no mascot station and no shot that gets skipped because Lumo speaks it."""
+    try:
+        cfg = X.get('cfg')
+        cfg = cfg() if callable(cfg) else (cfg or {})
+        return bool((cfg or {}).get('narrator_on_camera', True))
+    except Exception:
+        return True
+
+
 def _lumo_shot(x):
     """1.0.3: a shot that only carries Lumo's line never goes to an image engine (he is an overlay added in the edit;
     the storyboard merges such lines into the narrator shot - this is the defensive twin of core/lumoguard.skip_shot)"""
+    if _on_camera():        # 1.7: Lumo IS the narrator now - his shots are ordinary shots and must be drawn
+        return False
     return (str(x.get('speaker') or '').lower() == 'lumo' or bool(x.get('lumo_slot'))
             or bool(re.match(r"^[\s*_>#\-\"']*\(?\s*lumo\b\s*(?:\([^)\n]{0,30}\)|\[[^\]\n]{0,30}\]|,\s*[a-z ]{0,20})?\s*\)?\s*[*_]*\s*:", str(x.get('line') or ''), re.I)))
 
@@ -295,6 +308,8 @@ def is_done(pid, k, s=None):
         edl, _ = CUT.load(pid, seed_if_missing=False)
         return bool(r and edl and r.get('rev') == edl.get('rev'))
     if k == 'lumo':
+        if _on_camera():          # 1.7: nothing to composite - Lumo is drawn inside the shots
+            return True
         edl, _ = CUT.load(pid, seed_if_missing=False)
         if edl and not edl['lumo'].get('on', True):
             return True
@@ -507,6 +522,9 @@ def do(pid, k, s, say):
         say('سیاست یوتیوب: قرمزی نیست · %d مورد زرد برای نگاه' % r['warn'])
         return
     if k == 'lumo':
+        if _on_camera():          # 1.7: Lumo is animated inside the shots; there is no overlay render to wait for
+            say('لومو خودش توی تصویر است؛ رندر جدا لازم نیست')
+            return
         if not o.get('lumo', True):
             raise Skip()
         r = CUT.lumo_render(pid)
