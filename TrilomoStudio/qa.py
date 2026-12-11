@@ -42,6 +42,7 @@ DEFAULTS = {
     'script_fix_rounds': 2,
     'wer_max': 0.18,
     'cpm_min': 15,
+    'narrator_presence': 80,   # 1.7: share of shots the on-camera narrator should be visible in
     'lumo_min': 2, 'lumo_max': 3,
     'video_judge': True,
 }
@@ -65,7 +66,13 @@ def log(*a):
 
 def opts():
     o = dict(DEFAULTS)
-    o.update({k: v for k, v in ((X['cfg']() or {}).get('qa') or {}).items() if k in DEFAULTS})
+    cfg = X['cfg']() or {}
+    o.update({k: v for k, v in (cfg.get('qa') or {}).items() if k in DEFAULTS})
+    if 'narrator_presence' in cfg:
+        try:
+            o['narrator_presence'] = max(0, min(100, int(float(cfg['narrator_presence']))))
+        except (TypeError, ValueError):
+            pass
     return o
 
 
@@ -1346,9 +1353,23 @@ def edit_checks(pid, o):
             return any((a.get('id') if isinstance(a, dict) else a) in ('lead', '') for a in actors)
         lead = [s for s in shots if has_lead(s)]
         share = len(lead) / max(1, len(shots))
-        items.append({'k': 'oncam', 't': 'راوی توی تصویر است', 's': 'ok' if share >= .6 else ('warn' if share >= .4 else 'bad'),
-                      'v': '%d از %d شات (%.0f%%)' % (len(lead), len(shots), share * 100),
-                      'fix': '' if share >= .6 else 'استوری‌بورد را دوباره بساز تا راوی در بیشتر شات‌ها دیده شود'})
+        try:
+            want = max(0, min(100, int(float(o.get('narrator_presence', 80) or 0))))
+        except (TypeError, ValueError):
+            want = 80
+        got = share * 100
+        off = abs(got - want)
+        items.append({'k': 'oncam', 't': 'حضور فیزیکی راوی', 's': 'ok' if off <= 15 else ('warn' if off <= 25 else 'bad'),
+                      'v': '%d از %d شات (%.0f%%؛ هدف %d%%)' % (len(lead), len(shots), got, want),
+                      'fix': '' if off <= 15 else 'استوری‌بورد را دوباره بساز یا «مدت حضور راوی» را در تنظیمات عوض کن'})
+        try:
+            import refprofile as _RP
+        except ImportError:
+            _RP = None
+        if _RP:
+            ok, warn, text = _RP.check(CUT.cut_profile(), cuts, dur)
+            items.append({'k': 'refrhythm', 't': 'ریتم نزدیک به کانال مرجع', 's': 'ok' if ok else ('warn' if warn else 'bad'),
+                          'v': text, 'auto': '' if ok else 'rhythm'})
     tl, _ = X['AD'].timeline(pid)
     words = CUT.words_of(tl, c['epd'])
     cw = edl['cap'].get('words') or []

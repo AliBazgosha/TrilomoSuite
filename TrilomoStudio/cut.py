@@ -75,6 +75,16 @@ def on_camera():
         return True
 
 
+def cut_profile():
+    """1.7: which reference channel the edit imitates - 'pinicore' cuts every ~2 s, 'mack' holds ~4.5 s"""
+    try:
+        cfg = X.get('cfg')
+        cfg = cfg() if callable(cfg) else (cfg or {})
+        return str((cfg or {}).get('cut_profile') or 'pinicore')
+    except Exception:
+        return 'pinicore'
+
+
 def _mt(p):
     try:
         return os.path.getmtime(p)
@@ -713,7 +723,11 @@ def offline_direct(edl, c, opts=None):
     storyboard_directed = bool((c.get('res') or {}).get('production'))
     # 1.6: even a directed storyboard is only a handful of PICTURES - the reference channels cut every ~3 s, so a long
     # picture is turned into a wide + close cut-in of the SAME image here. No extra picture is generated for the rhythm.
-    _split_long(edl, 4.0 if c['fmt'] != 'long' else 7.0)
+    try:
+        import refprofile as _RP
+    except ImportError:
+        _RP = None
+    _split_long(edl, 7.0 if c['fmt'] == 'long' else (_RP.split_seconds(cut_profile()) if _RP else 4.0))
     # 2) moves / transitions / grade
     br = locate([b['line'] for b in beats], [{'t': w['t'], 'e': w['e'], 'w': w['w']} for w in words], dur) if beats else []
     hot = []                                   # hook / punchline moments
